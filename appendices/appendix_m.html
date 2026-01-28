@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Appendix M: Additional Documentation">
+    <meta name="keywords" content="Additional Documentation, CPU Comparison, GPU Comparison, SSD Comparison, PSU Efficiency, Network Equipment, Development Workflow, Build Checklist">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Appendix M: Additional Documentation | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#appendices">Appendices</a> &gt; Appendix M: Additional Documentation</small></p>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_l.html">← Previous: Appendix L (Cloud Strategy)</a> | 
+            <a href="../index.html">Back to Home →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#cpu-comparison">CPU Comparison Matrix</a></li>
+            <li><a href="#gpu-comparison">GPU Comparison Matrix</a></li>
+            <li><a href="#ssd-comparison">SSD Comparison Matrix</a></li>
+            <li><a href="#psu-efficiency">PSU Efficiency Comparison</a></li>
+            <li><a href="#network-comparison">Network Equipment Comparison</a></li>
+            <li><a href="#workflow">Development Workflow Diagram</a></li>
+            <li><a href="#checklist">Workstation Build Checklist</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Appendix M: Additional Documentation</h1>
+
+        <h2 id="cpu-comparison">CPU Comparison Matrix</h2>
+
+        <h3>AMD Ryzen 7 7700X vs. Intel Core i7-14700K</h3>
+
+        <table border="1">
+            <tr>
+                <th>Specification</th>
+                <th>AMD Ryzen 7 7700X</th>
+                <th>Intel Core i7-14700K</th>
+                <th>Winner</th>
+            </tr>
+            <tr>
+                <td>Architecture</td>
+                <td>Zen 4 (5nm)</td>
+                <td>Raptor Lake (Intel 7, 10nm)</td>
+                <td>AMD (smaller node)</td>
+            </tr>
+            <tr>
+                <td>Cores/Threads</td>
+                <td>8/16</td>
+                <td>20 (8P+12E) / 28</td>
+                <td>Intel (more cores)</td>
+            </tr>
+            <tr>
+                <td>Base Clock</td>
+                <td>4.5 GHz</td>
+                <td>3.4 GHz (P-cores)</td>
+                <td>AMD (higher base)</td>
+            </tr>
+            <tr>
+                <td>Boost Clock</td>
+                <td>5.4 GHz</td>
+                <td>5.6 GHz (P-cores)</td>
+                <td>Intel (slightly higher)</td>
+            </tr>
+            <tr>
+                <td>Cache</td>
+                <td>40 MB (L2+L3)</td>
+                <td>61 MB (L2+L3)</td>
+                <td>Intel (more cache)</td>
+            </tr>
+            <tr>
+                <td>TDP</td>
+                <td>105W</td>
+                <td>125W (253W max turbo)</td>
+                <td>AMD (lower power)</td>
+            </tr>
+            <tr>
+                <td>PassMark Score (Multi)</td>
+                <td>31,652</td>
+                <td>49,821</td>
+                <td>Intel (+57%)</td>
+            </tr>
+            <tr>
+                <td>PassMark Score (Single)</td>
+                <td>4,246</td>
+                <td>4,532</td>
+                <td>Intel (+7%)</td>
+            </tr>
+            <tr>
+                <td>Price (Jan 2026)</td>
+                <td>£224</td>
+                <td>£380</td>
+                <td>AMD (£156 cheaper)</td>
+            </tr>
+            <tr>
+                <td>Price/Performance</td>
+                <td>141 pts/£</td>
+                <td>131 pts/£</td>
+                <td>AMD (better value)</td>
+            </tr>
+            <tr>
+                <td>PCIe Support</td>
+                <td>PCIe 5.0</td>
+                <td>PCIe 5.0</td>
+                <td>Tie</td>
+            </tr>
+            <tr>
+                <td>Memory Support</td>
+                <td>DDR5-5200</td>
+                <td>DDR5-5600 / DDR4-3200</td>
+                <td>Intel (also DDR4)</td>
+            </tr>
+            <tr>
+                <td>Integrated Graphics</td>
+                <td>None (requires GPU)</td>
+                <td>Intel UHD 770</td>
+                <td>Intel</td>
+            </tr>
+        </table>
+
+        <h3>Decision Rationale:</h3>
+        <ul>
+            <li><strong>Chose AMD Ryzen 7 7700X:</strong> Best price-performance for software development workloads</li>
+            <li>Intel's extra cores (E-cores) benefit heavily multi-threaded workloads (video encoding, 3D rendering) - not our primary use case</li>
+            <li>AMD's lower TDP = less heat, quieter operation, lower electricity costs</li>
+            <li>£156 savings per workstation (£780 total across 5 units) reallocated to storage upgrades</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="gpu-comparison">GPU Comparison Matrix</h2>
+
+        <h3>NVIDIA RTX 4060 vs. RTX 3060 vs. AMD RX 7600</h3>
+
+        <table border="1">
+            <tr>
+                <th>Specification</th>
+                <th>RTX 4060 (Chosen)</th>
+                <th>RTX 3060</th>
+                <th>AMD RX 7600</th>
+            </tr>
+            <tr>
+                <td>Architecture</td>
+                <td>Ada Lovelace (5nm)</td>
+                <td>Ampere (8nm)</td>
+                <td>RDNA 3 (6nm)</td>
+            </tr>
+            <tr>
+                <td>CUDA/Stream Cores</td>
+                <td>3,072 CUDA</td>
+                <td>3,584 CUDA</td>
+                <td>2,048 Stream</td>
+            </tr>
+            <tr>
+                <td>VRAM</td>
+                <td>8GB GDDR6</td>
+                <td>12GB GDDR6</td>
+                <td>8GB GDDR6</td>
+            </tr>
+            <tr>
+                <td>Memory Bus</td>
+                <td>128-bit</td>
+                <td>192-bit</td>
+                <td>128-bit</td>
+            </tr>
+            <tr>
+                <td>TDP</td>
+                <td>115W</td>
+                <td>170W</td>
+                <td>165W</td>
+            </tr>
+            <tr>
+                <td>Ray Tracing</td>
+                <td>Gen 3 (excellent)</td>
+                <td>Gen 2 (good)</td>
+                <td>Gen 2 (good)</td>
+            </tr>
+            <tr>
+                <td>DLSS/FSR</td>
+                <td>DLSS 3 (frame gen)</td>
+                <td>DLSS 2</td>
+                <td>FSR 3</td>
+            </tr>
+            <tr>
+                <td>AI Performance (Tensor)</td>
+                <td>157 TOPS</td>
+                <td>102 TOPS</td>
+                <td>N/A (no Tensor cores)</td>
+            </tr>
+            <tr>
+                <td>3DMark Score</td>
+                <td>13,221</td>
+                <td>11,450</td>
+                <td>12,789</td>
+            </tr>
+            <tr>
+                <td>Price (Jan 2026)</td>
+                <td>£288</td>
+                <td>£275 (older stock)</td>
+                <td>£245</td>
+            </tr>
+            <tr>
+                <td>Price/Performance</td>
+                <td>45.9 pts/£</td>
+                <td>41.6 pts/£</td>
+                <td>52.2 pts/£</td>
+            </tr>
+        </table>
+
+        <h3>Decision Rationale:</h3>
+        <ul>
+            <li><strong>Chose RTX 4060:</strong> Best power efficiency (115W vs. 165-170W)</li>
+            <li>Latest architecture = longer driver support (5+ years vs. 3060's 3-4 years remaining)</li>
+            <li>DLSS 3 frame generation beneficial for AI development (machine learning frameworks leverage Tensor cores)</li>
+            <li>8GB VRAM adequate for dual 1080p monitors + development tools (12GB would benefit 4K video editing, not our use case)</li>
+            <li>AMD RX 7600 better raw performance/£, but lacks CUDA (essential for machine learning libraries like TensorFlow, PyTorch)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="ssd-comparison">SSD Comparison Matrix</h2>
+
+        <h3>WD Black SN770 vs. Samsung 980 PRO vs. Crucial P3 Plus</h3>
+
+        <table border="1">
+            <tr>
+                <th>Specification</th>
+                <th>WD Black SN770 (Chosen)</th>
+                <th>Samsung 980 PRO</th>
+                <th>Crucial P3 Plus</th>
+            </tr>
+            <tr>
+                <td>Capacity</td>
+                <td>1TB</td>
+                <td>1TB</td>
+                <td>1TB</td>
+            </tr>
+            <tr>
+                <td>Interface</td>
+                <td>PCIe 4.0 x4</td>
+                <td>PCIe 4.0 x4</td>
+                <td>PCIe 4.0 x4</td>
+            </tr>
+            <tr>
+                <td>NAND Type</td>
+                <td>BiCS5 TLC</td>
+                <td>Samsung V-NAND TLC</td>
+                <td>Micron TLC</td>
+            </tr>
+            <tr>
+                <td>DRAM Cache</td>
+                <td>None (HMB)</td>
+                <td>1GB DDR4</td>
+                <td>None (HMB)</td>
+            </tr>
+            <tr>
+                <td>Sequential Read</td>
+                <td>5,150 MB/s</td>
+                <td>7,000 MB/s</td>
+                <td>5,000 MB/s</td>
+            </tr>
+            <tr>
+                <td>Sequential Write</td>
+                <td>4,900 MB/s</td>
+                <td>5,100 MB/s</td>
+                <td>3,600 MB/s</td>
+            </tr>
+            <tr>
+                <td>Random Read (IOPS)</td>
+                <td>740,000</td>
+                <td>1,000,000</td>
+                <td>650,000</td>
+            </tr>
+            <tr>
+                <td>Random Write (IOPS)</td>
+                <td>800,000</td>
+                <td>1,000,000</td>
+                <td>700,000</td>
+            </tr>
+            <tr>
+                <td>Endurance (TBW)</td>
+                <td>600 TBW</td>
+                <td>600 TBW</td>
+                <td>440 TBW</td>
+            </tr>
+            <tr>
+                <td>Warranty</td>
+                <td>5 years</td>
+                <td>5 years</td>
+                <td>5 years</td>
+            </tr>
+            <tr>
+                <td>Price (Jan 2026)</td>
+                <td>£195</td>
+                <td>£140</td>
+                <td>£75</td>
+            </tr>
+            <tr>
+                <td>Price/Performance</td>
+                <td>26.4 MB/s per £</td>
+                <td>50.0 MB/s per £</td>
+                <td>66.7 MB/s per £</td>
+            </tr>
+        </table>
+
+        <h3>Decision Rationale:</h3>
+        <ul>
+            <li><strong>Chose WD Black SN770:</strong> Best balance of performance and reliability for our workload</li>
+            <li>Samsung 980 PRO faster but overkill (7000 MB/s vs. 5150 MB/s imperceptible in development tasks)</li>
+            <li>Crucial P3 Plus cheapest but lower write speeds (3600 MB/s) bottleneck for large file transfers, database writes</li>
+            <li>WD's 600 TBW endurance matches Samsung (Crucial only 440 TBW = shorter lifespan under heavy use)</li>
+            <li>No DRAM cache acceptable with HMB (Host Memory Buffer) - system RAM compensates, minimal real-world impact for our use case</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="psu-efficiency">PSU Efficiency Comparison and ROI Analysis</h2>
+
+        <h3>80 PLUS Certification Levels</h3>
+
+        <table border="1">
+            <tr>
+                <th>Certification</th>
+                <th>Efficiency @ 50% Load</th>
+                <th>Typical Price (650W)</th>
+                <th>Wasted Power (300W PC)</th>
+                <th>Annual Cost (£0.24/kWh)</th>
+            </tr>
+            <tr>
+                <td>80 PLUS (Basic)</td>
+                <td>80%</td>
+                <td>£45</td>
+                <td>75W</td>
+                <td>£157.68</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Bronze</td>
+                <td>85%</td>
+                <td>£55</td>
+                <td>53W</td>
+                <td>£111.38</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Silver</td>
+                <td>88%</td>
+                <td>£65</td>
+                <td>41W</td>
+                <td>£86.14</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Gold (Chosen)</td>
+                <td>90%</td>
+                <td>£54 (Seasonic on sale)</td>
+                <td>33W</td>
+                <td>£69.34</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Platinum</td>
+                <td>92%</td>
+                <td>£95</td>
+                <td>26W</td>
+                <td>£54.62</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Titanium</td>
+                <td>94%</td>
+                <td>£140</td>
+                <td>19W</td>
+                <td>£39.90</td>
+            </tr>
+        </table>
+
+        <h3>5-Year Total Cost of Ownership (per workstation):</h3>
+
+        <table border="1">
+            <tr>
+                <th>Certification</th>
+                <th>Initial Cost</th>
+                <th>5-Year Electricity</th>
+                <th>Total Cost</th>
+                <th>vs. Gold</th>
+            </tr>
+            <tr>
+                <td>80 PLUS Bronze</td>
+                <td>£55</td>
+                <td>£556.90</td>
+                <td>£611.90</td>
+                <td>+£247</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Gold</td>
+                <td>£54</td>
+                <td>£346.70</td>
+                <td>£400.70</td>
+                <td>Baseline</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Platinum</td>
+                <td>£95</td>
+                <td>£273.10</td>
+                <td>£368.10</td>
+                <td>-£32.60</td>
+            </tr>
+            <tr>
+                <td>80 PLUS Titanium</td>
+                <td>£140</td>
+                <td>£199.50</td>
+                <td>£339.50</td>
+                <td>-£61.20</td>
+            </tr>
+        </table>
+
+        <h3>Decision Rationale:</h3>
+        <ul>
+            <li><strong>Chose 80 PLUS Gold:</strong> Best ROI at current sale price (£54)</li>
+            <li>Platinum saves £32.60 over 5 years but costs £41 more upfront (ROI: 7.7 years - beyond PSU typical lifespan)</li>
+            <li>Titanium saves £61.20 but costs £86 more (ROI: 11.7 years - not economical)</li>
+            <li>If Seasonic Gold unavailable, Platinum acceptable if price ≤£75</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="network-comparison">Network Equipment Comparison</h2>
+
+        <h3>UniFi vs. TP-Link Omada vs. Netgear Orbi vs. Consumer Router</h3>
+
+        <table border="1">
+            <tr>
+                <th>Feature</th>
+                <th>UniFi (Chosen)</th>
+                <th>TP-Link Omada</th>
+                <th>Netgear Orbi</th>
+                <th>Consumer (TP-Link AX3000)</th>
+            </tr>
+            <tr>
+                <td>Management</td>
+                <td>Centralized (UDM)</td>
+                <td>Centralized (controller)</td>
+                <td>App-based</td>
+                <td>Web UI only</td>
+            </tr>
+            <tr>
+                <td>VLANs</td>
+                <td>Yes (unlimited)</td>
+                <td>Yes (up to 16)</td>
+                <td>No</td>
+                <td>No</td>
+            </tr>
+            <tr>
+                <td>IDS/IPS</td>
+                <td>Yes (built-in)</td>
+                <td>No</td>
+                <td>No</td>
+                <td>No</td>
+            </tr>
+            <tr>
+                <td>VPN Server</td>
+                <td>Yes (L2TP/IPsec)</td>
+                <td>Yes (L2TP, OpenVPN)</td>
+                <td>No</td>
+                <td>Limited (PPTP only)</td>
+            </tr>
+            <tr>
+                <td>WiFi 6</td>
+                <td>Yes (U6 Lite)</td>
+                <td>Yes (EAP660 HD)</td>
+                <td>Yes (WiFi 6E on high-end)</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>PoE</td>
+                <td>Yes (switch 45W budget)</td>
+                <td>Yes (switch or injectors)</td>
+                <td>No (AC powered APs)</td>
+                <td>No</td>
+            </tr>
+            <tr>
+                <td>Scalability</td>
+                <td>Excellent (add APs/switches)</td>
+                <td>Excellent</td>
+                <td>Limited (mesh nodes)</td>
+                <td>Poor (single device)</td>
+            </tr>
+            <tr>
+                <td>Price (Router + Switch + AP)</td>
+                <td>£748</td>
+                <td>£520</td>
+                <td>£400 (3-pack mesh)</td>
+                <td>£80 (router only)</td>
+            </tr>
+            <tr>
+                <td>Warranty</td>
+                <td>1 year</td>
+                <td>1 year</td>
+                <td>1 year</td>
+                <td>1 year</td>
+            </tr>
+        </table>
+
+        <h3>Decision Rationale:</h3>
+        <ul>
+            <li><strong>Chose UniFi:</strong> Only option with integrated IDS/IPS (threat detection worth £228 premium over Omada)</li>
+            <li>VLAN support essential for guest network isolation (Orbi/consumer can't do this)</li>
+            <li>TP-Link Omada viable alternative (£228 cheaper) but lacks IDS/IPS, inferior UI</li>
+            <li>Consumer router inadequate for business (no VLANs, weak security, difficult management)</li>
+            <li>Netgear Orbi designed for homes, not businesses (mesh simplicity trades off advanced features)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="workflow">Development Workflow Diagram</h2>
+
+        <pre>
+┌─────────────────────────────────────────────────────────────────┐
+│                    DEVELOPMENT WORKFLOW                          │
+└─────────────────────────────────────────────────────────────────┘
+
+1. LOCAL DEVELOPMENT
+   ┌──────────────┐
+   │ VS Code      │ ← Write code
+   │ + Extensions │
+   └──────┬───────┘
+          │
+          ▼
+   ┌──────────────┐
+   │ Local Git    │ ← Version control (commit, branch)
+   │ Repository   │
+   └──────┬───────┘
+          │
+          ▼
+   ┌──────────────┐
+   │ Live Server  │ ← Test locally (localhost:5500)
+   │ (VS Code)    │
+   └──────┬───────┘
+          │
+          ▼
+2. VERSION CONTROL
+   ┌──────────────┐
+   │ git push     │ ← Push to remote
+   └──────┬───────┘
+          │
+          ▼
+   ┌──────────────┐
+   │ GitHub       │ ← Remote repository
+   │ Repository   │
+   └──────┬───────┘
+          │
+          ▼
+3. DEPLOYMENT
+   ┌──────────────┐
+   │ Netlify      │ ← Auto-deploy on git push
+   │ (CI/CD)      │   (detects GitHub webhook)
+   └──────┬───────┘
+          │
+          ▼
+   ┌──────────────┐
+   │ Live Website │ ← https://project.netlify.app
+   │ (Production) │
+   └──────────────┘
+
+4. COLLABORATION
+   ┌──────────────┐
+   │ Pull Request │ ← Code review before merge
+   │ (GitHub)     │
+   └──────┬───────┘
+          │
+          ▼
+   ┌──────────────┐
+   │ Code Review  │ ← Team reviews changes
+   │ + Discussion │
+   └──────┬───────┘
+          │
+          ▼
+   ┌──────────────┐
+   │ Merge to     │ ← After approval
+   │ main branch  │
+   └──────┬───────┘
+          │
+          ▼
+   [Auto-deploy to production via Netlify]
+
+5. BACKUP & RECOVERY
+   ┌──────────────┐
+   │ Local        │ ← Primary (workstation SSD)
+   └──────┬───────┘
+          │
+          ├──────────────────┐
+          │                  │
+          ▼                  ▼
+   ┌──────────────┐   ┌──────────────┐
+   │ GitHub       │   │ Backblaze    │ ← Offsite backups
+   │ (code only)  │   │ (all files)  │
+   └──────────────┘   └──────────────┘
+        </pre>
+
+        <hr>
+
+        <h2 id="checklist">Workstation Build Checklist</h2>
+
+        <h3>Pre-Build Preparation:</h3>
+        <ul>
+            <li>☐ Clear workspace (clean, static-free surface)</li>
+            <li>☐ Anti-static wrist strap (or touch metal case frequently)</li>
+            <li>☐ Phillips screwdriver (magnetic tip recommended)</li>
+            <li>☐ Unbox all components, verify quantities</li>
+            <li>☐ Check motherboard manual (online PDF if physical missing)</li>
+        </ul>
+
+        <h3>Build Order (Step-by-Step):</h3>
+        <ol>
+            <li>☐ Install I/O shield into case (snap into rear panel cutout)</li>
+            <li>☐ Install motherboard standoffs (9 screws, align with motherboard holes)</li>
+            <li>☐ Install CPU:
+                <ul>
+                    <li>☐ Lift retention arm on motherboard socket</li>
+                    <li>☐ Align CPU triangle with socket triangle</li>
+                    <li>☐ Drop CPU into socket (no force, should sit flat)</li>
+                    <li>☐ Lower retention arm (clicks into place)</li>
+                </ul>
+            </li>
+            <li>☐ Install RAM:
+                <ul>
+                    <li>☐ Slots A2 and B2 (second and fourth slots from CPU, for dual-channel)</li>
+                    <li>☐ Open retention clips both sides</li>
+                    <li>☐ Align notch on RAM with socket</li>
+                    <li>☐ Press down firmly (clips auto-lock)</li>
+                </ul>
+            </li>
+            <li>☐ Install M.2 SSDs:
+                <ul>
+                    <li>☐ Remove M.2 heatsink (if present)</li>
+                    <li>☐ Insert SSD at 30° angle into slot</li>
+                    <li>☐ Press down, secure with screw</li>
+                    <li>☐ Reattach heatsink</li>
+                </ul>
+            </li>
+            <li>☐ Install CPU cooler:
+                <ul>
+                    <li>☐ Apply thermal paste (pea-sized dot on CPU center)</li>
+                    <li>☐ Mount cooler backplate (behind motherboard)</li>
+                    <li>☐ Attach cooler, tighten screws in X-pattern (don't overtighten)</li>
+                    <li>☐ Connect fan cable to CPU_FAN header</li>
+                </ul>
+            </li>
+            <li>☐ Install motherboard into case:
+                <ul>
+                    <li>☐ Align I/O shield with motherboard ports</li>
+                    <li>☐ Lower motherboard onto standoffs</li>
+                    <li>☐ Screw into standoffs (9 screws, hand-tight)</li>
+                </ul>
+            </li>
+            <li>☐ Install PSU:
+                <ul>
+                    <li>☐ Fan facing down (draws cool air from bottom)</li>
+                    <li>☐ Secure with 4 screws (rear of case)</li>
+                </ul>
+            </li>
+            <li>☐ Install GPU:
+                <ul>
+                    <li>☐ Remove PCIe slot covers (2 slots for dual-slot GPU)</li>
+                    <li>☐ Align GPU with PCIe x16 slot (top slot, closest to CPU)</li>
+                    <li>☐ Press down firmly (clicks into place)</li>
+                    <li>☐ Secure with screws to case bracket</li>
+                </ul>
+            </li>
+            <li>☐ Install case fans:
+                <ul>
+                    <li>☐ 2× front (intake, arrow pointing inward)</li>
+                    <li>☐ 1× rear (exhaust, arrow pointing outward)</li>
+                    <li>☐ Connect to SYS_FAN headers or PST daisy-chain</li>
+                </ul>
+            </li>
+            <li>☐ Cable management:
+                <ul>
+                    <li>☐ 24-pin ATX to motherboard</li>
+                    <li>☐ 8-pin CPU (4+4) to motherboard top-left</li>
+                    <li>☐ 8-pin PCIe (6+2) to GPU</li>
+                    <li>☐ SATA power to peripherals (if any)</li>
+                    <li>☐ Front panel connectors (power, reset, LEDs - check motherboard manual)</li>
+                    <li>☐ Route cables behind motherboard tray, use velcro ties</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h3>Post-Build Testing:</h3>
+        <ol>
+            <li>☐ Connect monitor to GPU (not motherboard - Ryzen 7700X has no iGPU)</li>
+            <li>☐ Connect keyboard, mouse</li>
+            <li>☐ Plug in power cable, turn on PSU switch</li>
+            <li>☐ Press power button (front panel)</li>
+            <li>☐ Verify POST (motherboard splash screen or beep)</li>
+            <li>☐ Enter BIOS (Del or F2 key during boot)</li>
+            <li>☐ Check BIOS detects:
+                <ul>
+                    <li>☐ CPU (AMD Ryzen 7 7700X)</li>
+                    <li>☐ RAM (16GB or 32GB, DDR5-5600)</li>
+                    <li>☐ Both SSDs (1TB + 2TB)</li>
+                    <li>☐ GPU (may not show in BIOS, check Windows later)</li>
+                </ul>
+            </li>
+            <li>☐ Enable XMP/EXPO profile for RAM (BIOS → AI Tweaker)</li>
+            <li>☐ Save and exit BIOS</li>
+            <li>☐ Install Windows/Ubuntu (see Appendix J)</li>
+        </ol>
+
+        <h3>Common Mistakes to Avoid:</h3>
+        <ul>
+            <li>❌ Forgetting I/O shield (must install before motherboard)</li>
+            <li>❌ RAM in wrong slots (A1/B1 instead of A2/B2 = single-channel, 50% slower)</li>
+            <li>❌ Overtightening screws (can crack motherboard)</li>
+            <li>❌ Too much thermal paste (pea-sized, not covering entire CPU)</li>
+            <li>❌ Plugging monitor into motherboard (no video output on Ryzen 7700X without iGPU)</li>
+            <li>❌ Not enabling XMP/EXPO (RAM runs at default 4800 MT/s instead of rated 5600 MT/s)</li>
+            <li>❌ Leaving plastic film on CPU cooler base (blocks heat transfer)</li>
+        </ul>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_l.html">← Previous: Appendix L (Cloud Strategy)</a> | 
+            <a href="../index.html">Back to Home →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

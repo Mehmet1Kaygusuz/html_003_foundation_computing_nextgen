@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Appendix F: Network Configuration">
+    <meta name="keywords" content="Network Configuration, DHCP, DNS, Firewall, VPN, WiFi">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Appendix F: Network Configuration | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#appendices">Appendices</a> &gt; Appendix F: Network Configuration</small></p>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_e.html">← Previous: Appendix E (Network Architecture)</a> | 
+            <a href="appendix_g.html">Next: Appendix G (Project Management) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#dhcp">DHCP Server Configuration</a></li>
+            <li><a href="#dns">DNS Configuration</a></li>
+            <li><a href="#firewall">Firewall Rules</a></li>
+            <li><a href="#vpn">VPN Server Configuration</a></li>
+            <li><a href="#wifi">WiFi Configuration</a></li>
+            <li><a href="#monitoring">Network Performance Monitoring</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Appendix F: Network Configuration</h1>
+
+        <h2 id="dhcp">DHCP Server Configuration (UniFi Dream Machine)</h2>
+
+        <h3>Network: LAN (Staff/Default)</h3>
+        <ul>
+            <li><strong>DHCP Enabled:</strong> Yes</li>
+            <li><strong>DHCP Range:</strong> 192.168.1.10 - 192.168.1.199</li>
+            <li><strong>Gateway/Router:</strong> 192.168.1.1 (UDM)</li>
+            <li><strong>Subnet Mask:</strong> 255.255.255.0 (or /24 CIDR)</li>
+            <li><strong>Lease Time:</strong> 86,400 seconds (24 hours)</li>
+            <li><strong>DNS Servers:</strong>
+                <ul>
+                    <li>Primary: 8.8.8.8 (Google DNS)</li>
+                    <li>Secondary: 8.8.4.4 (Google DNS Backup)</li>
+                </ul>
+            </li>
+            <li><strong>Domain Name:</strong> nextgen.local (internal)</li>
+        </ul>
+
+        <h3>DHCP Reservations (Static Mappings):</h3>
+        <table border="1">
+            <tr>
+                <th>Device</th>
+                <th>MAC Address</th>
+                <th>Reserved IP</th>
+                <th>Hostname</th>
+            </tr>
+            <tr>
+                <td>HP LaserJet M404dn</td>
+                <td>00:68:EB:XX:XX:XX</td>
+                <td>192.168.1.30</td>
+                <td>printer01</td>
+            </tr>
+            <tr>
+                <td>UniFi Switch</td>
+                <td>F4:92:BF:XX:XX:XX</td>
+                <td>192.168.1.2</td>
+                <td>switch01</td>
+            </tr>
+            <tr>
+                <td>UniFi U6 Lite AP</td>
+                <td>F4:92:BF:XX:XX:YY</td>
+                <td>192.168.1.3</td>
+                <td>ap01</td>
+            </tr>
+        </table>
+
+        <h3>Network: Guest</h3>
+        <ul>
+            <li><strong>DHCP Enabled:</strong> Yes</li>
+            <li><strong>DHCP Range:</strong> 192.168.2.100 - 192.168.2.199</li>
+            <li><strong>Gateway:</strong> 192.168.2.1 (UDM VLAN interface)</li>
+            <li><strong>Subnet Mask:</strong> 255.255.255.0</li>
+            <li><strong>Lease Time:</strong> 3,600 seconds (1 hour, short for guests)</li>
+            <li><strong>DNS:</strong> 8.8.8.8, 8.8.4.4 (same as staff)</li>
+            <li><strong>Isolation:</strong> Enabled (guest-to-guest blocking)</li>
+            <li><strong>Bandwidth Limit:</strong> 10 Mbps down, 5 Mbps up (per device)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="dns">DNS Configuration</h2>
+
+        <h3>Primary DNS Strategy:</h3>
+        <ul>
+            <li><strong>Provider:</strong> Google Public DNS</li>
+            <li><strong>Primary:</strong> 8.8.8.8</li>
+            <li><strong>Secondary:</strong> 8.8.4.4</li>
+            <li><strong>Rationale:</strong> Reliability (99.99% uptime), global Anycast network, DNSSEC validation</li>
+        </ul>
+
+        <h3>Alternative DNS Providers Evaluated:</h3>
+        <ul>
+            <li><strong>Cloudflare:</strong> 1.1.1.1 (privacy-focused, slightly faster in some regions)</li>
+            <li><strong>Quad9:</strong> 9.9.9.9 (security filtering, blocks malicious domains)</li>
+            <li><strong>ISP DNS:</strong> Not recommended (slower, potential logging, less reliable)</li>
+        </ul>
+
+        <h3>DNSSEC Validation:</h3>
+        <ul>
+            <li><strong>Enabled:</strong> Yes (via Google DNS)</li>
+            <li><strong>Purpose:</strong> Prevents DNS spoofing/cache poisoning attacks</li>
+            <li><strong>Verification:</strong> Digitally signed DNS responses</li>
+        </ul>
+
+        <h3>Internal DNS (Optional Future):</h3>
+        <ul>
+            <li><strong>Not implemented initially:</strong> No internal domain services</li>
+            <li><strong>Future consideration:</strong> Host own DNS for *.nextgen.local domain</li>
+            <li><strong>Would require:</strong> Pi-hole, dnsmasq, or Windows DNS Server</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="firewall">Firewall Rules (UniFi Dream Machine)</h2>
+
+        <h3>Default Policy:</h3>
+        <ul>
+            <li><strong>Inbound (WAN → LAN):</strong> DENY ALL (unless explicitly allowed)</li>
+            <li><strong>Outbound (LAN → WAN):</strong> ALLOW ALL (tracked connections)</li>
+            <li><strong>Inbound (LAN → LAN):</strong> ALLOW ALL (same network)</li>
+        </ul>
+
+        <h3>Inbound Rules (WAN → LAN):</h3>
+        <p><strong>Block All Unsolicited:</strong></p>
+        <ul>
+            <li><strong>Source:</strong> Any (Internet)</li>
+            <li><strong>Destination:</strong> LAN (192.168.1.0/24)</li>
+            <li><strong>Action:</strong> DROP</li>
+            <li><strong>Log:</strong> Yes (for security monitoring)</li>
+        </ul>
+
+        <h3>Outbound Rules (LAN → WAN):</h3>
+
+        <p><strong>Allow DNS:</strong></p>
+        <ul>
+            <li><strong>Protocol:</strong> UDP</li>
+            <li><strong>Port:</strong> 53</li>
+            <li><strong>Destination:</strong> 8.8.8.8, 8.8.4.4</li>
+            <li><strong>Action:</strong> ALLOW</li>
+        </ul>
+
+        <p><strong>Allow HTTP/HTTPS:</strong></p>
+        <ul>
+            <li><strong>Protocol:</strong> TCP</li>
+            <li><strong>Ports:</strong> 80 (HTTP), 443 (HTTPS)</li>
+            <li><strong>Destination:</strong> Any</li>
+            <li><strong>Action:</strong> ALLOW</li>
+        </ul>
+
+        <p><strong>Allow SSH (Git, Servers):</strong></p>
+        <ul>
+            <li><strong>Protocol:</strong> TCP</li>
+            <li><strong>Port:</strong> 22</li>
+            <li><strong>Destination:</strong> Any (GitHub, GitLab, cloud servers)</li>
+            <li><strong>Action:</strong> ALLOW</li>
+        </ul>
+
+        <p><strong>Allow Email (SMTP/IMAP):</strong></p>
+        <ul>
+            <li><strong>Protocol:</strong> TCP</li>
+            <li><strong>Ports:</strong> 587 (SMTP TLS), 993 (IMAP SSL)</li>
+            <li><strong>Destination:</strong> Google mail servers</li>
+            <li><strong>Action:</strong> ALLOW</li>
+        </ul>
+
+        <p><strong>Allow NTP (Time Sync):</strong></p>
+        <ul>
+            <li><strong>Protocol:</strong> UDP</li>
+            <li><strong>Port:</strong> 123</li>
+            <li><strong>Destination:</strong> pool.ntp.org, time.google.com</li>
+            <li><strong>Action:</strong> ALLOW</li>
+        </ul>
+
+        <h3>Inter-VLAN Rules:</h3>
+
+        <p><strong>Guest → Staff: DENY:</strong></p>
+        <ul>
+            <li><strong>Source:</strong> 192.168.2.0/24 (Guest VLAN)</li>
+            <li><strong>Destination:</strong> 192.168.1.0/24 (Staff VLAN)</li>
+            <li><strong>Action:</strong> DROP</li>
+            <li><strong>Purpose:</strong> Isolate guests from internal resources</li>
+        </ul>
+
+        <p><strong>Staff → Guest: ALLOW:</strong></p>
+        <ul>
+            <li><strong>Source:</strong> 192.168.1.0/24</li>
+            <li><strong>Destination:</strong> 192.168.2.0/24</li>
+            <li><strong>Action:</strong> ALLOW</li>
+            <li><strong>Purpose:</strong> IT admin can troubleshoot guest network</li>
+        </ul>
+
+        <h3>Port Forwarding:</h3>
+        <ul>
+            <li><strong>Currently:</strong> None configured</li>
+            <li><strong>Future:</strong> May need for external SSH access, web hosting</li>
+            <li><strong>Security:</strong> Use VPN instead of port forwarding when possible</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="vpn">VPN Server Configuration</h2>
+
+        <h3>VPN Type: L2TP/IPsec (built into UDM)</h3>
+        <ul>
+            <li><strong>Enabled:</strong> Yes</li>
+            <li><strong>Server IP Pool:</strong> 192.168.1.210 - 192.168.1.220</li>
+            <li><strong>Pre-Shared Key:</strong> [Configured securely, not documented publicly]</li>
+            <li><strong>User Authentication:</strong> Local UDM user accounts</li>
+        </ul>
+
+        <h3>VPN Users:</h3>
+        <table border="1">
+            <tr>
+                <th>Username</th>
+                <th>Access Level</th>
+                <th>Purpose</th>
+            </tr>
+            <tr>
+                <td>ceo</td>
+                <td>Full network</td>
+                <td>Remote management</td>
+            </tr>
+            <tr>
+                <td>tech_lead</td>
+                <td>Full network</td>
+                <td>Remote troubleshooting</td>
+            </tr>
+            <tr>
+                <td>dev1-dev5</td>
+                <td>Limited (workstations only)</td>
+                <td>Work from home</td>
+            </tr>
+        </table>
+
+        <h3>VPN Client Setup (Windows/Mac/Linux):</h3>
+        <ul>
+            <li><strong>Built-in OS VPN client:</strong> No third-party software needed</li>
+            <li><strong>Connection type:</strong> L2TP/IPsec</li>
+            <li><strong>Server address:</strong> [Public IP or DDNS hostname]</li>
+            <li><strong>Pre-shared key:</strong> [Provided securely to users]</li>
+            <li><strong>Username/password:</strong> Individual UDM accounts</li>
+        </ul>
+
+        <h3>VPN Use Cases:</h3>
+        <ul>
+            <li><strong>Remote work:</strong> Developers working from home accessing internal Git server</li>
+            <li><strong>Travel:</strong> Secure access on public WiFi (hotels, airports, coffee shops)</li>
+            <li><strong>Management:</strong> Remote administration of UniFi network</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="wifi">WiFi Configuration</h2>
+
+        <h3>SSID: NextGen-Staff (VLAN 1, Staff Network)</h3>
+        <ul>
+            <li><strong>Security:</strong> WPA3-Personal (fallback WPA2 for older devices)</li>
+            <li><strong>Password:</strong> [Strong 16+ character passphrase, not documented]</li>
+            <li><strong>Hidden SSID:</strong> No (discoverability for staff devices)</li>
+            <li><strong>Band Steering:</strong> Enabled (prefer 5 GHz for capable devices)</li>
+            <li><strong>Fast Roaming:</strong> Enabled (802.11r)</li>
+            <li><strong>Minimum Data Rate:</strong> 12 Mbps (disables slow 802.11b/g rates)</li>
+            <li><strong>Client Device Isolation:</strong> Disabled (staff devices can communicate)</li>
+        </ul>
+
+        <h3>SSID: NextGen-Guest (VLAN 2, Guest Network)</h3>
+        <ul>
+            <li><strong>Security:</strong> WPA3-Personal</li>
+            <li><strong>Password:</strong> Simpler passphrase (e.g., "GuestWiFi2026")</li>
+            <li><strong>Hidden SSID:</strong> No</li>
+            <li><strong>Band Steering:</strong> Enabled</li>
+            <li><strong>Guest Portal:</strong> Disabled (password sufficient for small office)</li>
+            <li><strong>Client Device Isolation:</strong> Enabled (guests can't see each other)</li>
+            <li><strong>Bandwidth Limit:</strong> 10 Mbps down, 5 Mbps up per device</li>
+            <li><strong>Session Timeout:</strong> None (password provides adequate control)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="monitoring">Network Performance Monitoring</h2>
+
+        <h3>UniFi Controller Insights:</h3>
+        <ul>
+            <li><strong>Traffic:</strong> Real-time bandwidth usage by device</li>
+            <li><strong>Clients:</strong> Connected device list, signal strength</li>
+            <li><strong>Experience:</strong> Latency, packet loss metrics</li>
+            <li><strong>Alerts:</strong> Configured for:
+                <ul>
+                    <li>Device offline (switch, AP)</li>
+                    <li>High CPU/memory on UDM</li>
+                    <li>WAN connection down</li>
+                    <li>Excessive bandwidth usage (&gt;80% sustained)</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>Performance Logs:</h3>
+        <ul>
+            <li><strong>Retention:</strong> 30 days (default UniFi)</li>
+            <li><strong>Location:</strong> UDM internal storage</li>
+            <li><strong>Export:</strong> CSV format available</li>
+            <li><strong>Monitoring Dashboard:</strong> https://192.168.1.1 or unifi.ui.com</li>
+        </ul>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_e.html">← Previous: Appendix E (Network Architecture)</a> | 
+            <a href="appendix_g.html">Next: Appendix G (Project Management) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

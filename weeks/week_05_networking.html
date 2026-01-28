@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Week 5: Networking Concepts - Network infrastructure design for NextGen TechWorks">
+    <meta name="keywords" content="Networking, Router, Switch, WiFi, UniFi, Network Topology">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Week 5: Networking Concepts | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#weekly-tasks">Weekly Tasks</a> &gt; Week 5: Networking Concepts</small></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (TOP) -->
+    <nav>
+        <p>
+            <a href="week_04_peripherals.html">← Previous: Week 4 (Peripherals)</a> | 
+            <a href="week_06_protocols.html">Next: Week 6 (Protocols) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#network-diagram">📡 Network Topology Diagram</a></li>
+            <li><a href="#objective">📌 Objective</a></li>
+            <li><a href="#research">🔍 Research</a></li>
+            <li><a href="#analysis">📊 Analysis</a></li>
+            <li><a href="#decisions">✅ Decisions</a></li>
+            <li><a href="#budget">💰 Budget</a></li>
+            <li><a href="#evidence">📸 Evidence</a></li>
+            <li><a href="#written-commentary">✍️ Written Commentary</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Week 5: Networking Concepts</h1>
+
+        <h2 id="network-diagram">📡 Network Topology Diagram</h2>
+        <pre>
+Internet (Fiber/ADSL)
+        ↓
+[UniFi Dream Machine]
+(Router + Firewall + DHCP)
+        ↓
+[UniFi Switch Lite 16 PoE]
+        ↓
+┌────┴────┬────┬────┬────┬────┐
+↓         ↓    ↓    ↓    ↓    ↓
+[PC1]    [PC2][PC3][PC4][PC5][Printer]
+        ↓
+[UniFi U6 Lite]
+(WiFi Access Point)
+        ↓
+[Laptops, Phones, Tablets]
+        </pre>
+
+        <h3>Network Specifications:</h3>
+        <ul>
+            <li>Wired: 1 Gbps Ethernet (Cat6)</li>
+            <li>Wireless: WiFi 6 (802.11ax)</li>
+            <li>IP Range: 192.168.1.0/24</li>
+            <li>DHCP: Automatic IP assignment</li>
+            <li>Security: WPA3 encryption</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="objective">📌 Objective</h2>
+        <p>To design and implement a scalable, secure, and reliable network infrastructure that supports current development team needs while allowing future growth, ensures fast internet connectivity, and provides professional network management capabilities.</p>
+
+        <h3>Key Goals:</h3>
+        <ul>
+            <li>Design network topology appropriate for 5-10 person office</li>
+            <li>Select enterprise-grade network equipment for reliability</li>
+            <li>Implement centralized network management for easy administration</li>
+            <li>Ensure adequate wireless coverage for mobile devices</li>
+            <li>Plan for future scalability as company grows</li>
+            <li>Implement network security best practices</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="research">🔍 Research</h2>
+
+        <h3>Network Requirements Analysis:</h3>
+
+        <h4>Device Count:</h4>
+        <ul>
+            <li>5 workstations (wired Ethernet)</li>
+            <li>1 network printer</li>
+            <li>5-10 laptops (wireless)</li>
+            <li>10-15 mobile devices (wireless)</li>
+            <li>Future growth capacity</li>
+        </ul>
+
+        <h4>Bandwidth Requirements:</h4>
+        <ul>
+            <li>Internet: 100-500 Mbps fiber recommended</li>
+            <li>Internal network: 1 Gbps (Gigabit Ethernet)</li>
+            <li>WiFi: WiFi 6 (802.11ax) for modern devices</li>
+        </ul>
+
+        <h4>Network Components Needed:</h4>
+        <ul>
+            <li>Router/Gateway (Internet connection + Firewall)</li>
+            <li>Switch (Ethernet port distribution)</li>
+            <li>WiFi Access Point (Wireless coverage)</li>
+            <li>Network cables (Cat6 minimum)</li>
+        </ul>
+
+        <h4>Management Requirements:</h4>
+        <ul>
+            <li>Centralized configuration</li>
+            <li>Remote access capability</li>
+            <li>VLAN support for network segmentation</li>
+            <li>Guest network isolation</li>
+            <li>Traffic monitoring and analytics</li>
+        </ul>
+
+        <h4>Power over Ethernet (PoE):</h4>
+        <ul>
+            <li>Powers WiFi access points without separate power adapters</li>
+            <li>Simplifies installation and reduces cable clutter</li>
+            <li>Standard: IEEE 802.3af/at</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="analysis">📊 Analysis</h2>
+
+        <h3>Network Architecture Options:</h3>
+
+        <h4>Option A: ISP Equipment (Budget):</h4>
+        <table border="1">
+            <tr>
+                <th>Component</th>
+                <th>Model</th>
+                <th>Features</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Router</td>
+                <td>ISP-provided</td>
+                <td>Basic, limited features</td>
+                <td>£0</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Switch</td>
+                <td>TP-Link 16-port</td>
+                <td>Unmanaged, basic</td>
+                <td>£70</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>WiFi</td>
+                <td>ISP router WiFi</td>
+                <td>Weak signal, limited</td>
+                <td>£0</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Cables</td>
+                <td>Cat6 × 10</td>
+                <td>Standard</td>
+                <td>£60</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Total</strong></td>
+                <td><strong>£130</strong></td>
+                <td></td>
+            </tr>
+        </table>
+        <p><strong>Limitations:</strong> No central management, limited scalability, weak WiFi coverage, no VLAN support, consumer-grade reliability.</p>
+
+        <h4>Option B: UniFi Ecosystem (Professional):</h4>
+        <table border="1">
+            <tr>
+                <th>Component</th>
+                <th>Model</th>
+                <th>Features</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Router</td>
+                <td>UniFi Dream Machine</td>
+                <td>Pro features, firewall</td>
+                <td>£300</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Switch</td>
+                <td>UniFi Lite 16 PoE</td>
+                <td>Managed, PoE, VLAN</td>
+                <td>£190</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>WiFi</td>
+                <td>UniFi U6 Lite</td>
+                <td>WiFi 6, PoE, managed</td>
+                <td>£100</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Cables</td>
+                <td>Cat6 × 10</td>
+                <td>Standard</td>
+                <td>£60</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Total</strong></td>
+                <td><strong>£650</strong></td>
+                <td></td>
+            </tr>
+        </table>
+        <p><strong>Advantages:</strong> Unified management, enterprise features, scalable, professional reliability, cloud access, detailed analytics.</p>
+
+        <h3>Router/Gateway Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Model</th>
+                <th>Type</th>
+                <th>WiFi</th>
+                <th>Management</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>ISP Router</td>
+                <td>Consumer</td>
+                <td>Basic</td>
+                <td>Limited</td>
+                <td>£0</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>TP-Link AX55</td>
+                <td>Consumer</td>
+                <td>WiFi 6</td>
+                <td>Web UI</td>
+                <td>£85</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>UniFi Dream Machine</td>
+                <td>Pro</td>
+                <td>WiFi 6</td>
+                <td>Cloud + Local</td>
+                <td>£300</td>
+                <td>✅</td>
+            </tr>
+        </table>
+        <p><strong>Reason:</strong> UDM provides integrated router, firewall, and UniFi controller. Single device simplifies setup and management. Cloud access enables remote administration. Built-in IDS/IPS for security.</p>
+
+        <h3>Switch Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Model</th>
+                <th>Ports</th>
+                <th>Managed</th>
+                <th>PoE</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>TP-Link SG116</td>
+                <td>16</td>
+                <td>No</td>
+                <td>No</td>
+                <td>£70</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Netgear GS116</td>
+                <td>16</td>
+                <td>No</td>
+                <td>No</td>
+                <td>£75</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>UniFi Lite 16 PoE</td>
+                <td>16</td>
+                <td>Yes</td>
+                <td>8 ports</td>
+                <td>£190</td>
+                <td>✅</td>
+            </tr>
+        </table>
+        <p><strong>Reason:</strong> Managed switch enables VLAN configuration for network segmentation. PoE powers WiFi access point without separate adapter. Integration with UniFi ecosystem provides unified management. 8 PoE ports future-proof for additional access points or PoE devices.</p>
+
+        <h3>WiFi Access Point Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Model</th>
+                <th>Standard</th>
+                <th>Speed</th>
+                <th>PoE</th>
+                <th>Management</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Router WiFi</td>
+                <td>WiFi 5</td>
+                <td>867 Mbps</td>
+                <td>No</td>
+                <td>Basic</td>
+                <td>£0</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>TP-Link EAP</td>
+                <td>WiFi 6</td>
+                <td>1.8 Gbps</td>
+                <td>Yes</td>
+                <td>Standalone</td>
+                <td>£60</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>UniFi U6 Lite</td>
+                <td>WiFi 6</td>
+                <td>1.5 Gbps</td>
+                <td>Yes</td>
+                <td>Cloud</td>
+                <td>£100</td>
+                <td>✅</td>
+            </tr>
+        </table>
+        <p><strong>Reason:</strong> WiFi 6 (802.11ax) provides better performance with multiple devices. PoE powered eliminates need for power outlet near ceiling mount location. UniFi management integration enables seamless configuration, guest networks, and usage analytics.</p>
+
+        <h3>Network Cabling:</h3>
+        <table border="1">
+            <tr>
+                <th>Type</th>
+                <th>Speed</th>
+                <th>Distance</th>
+                <th>Use Case</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Cat5e</td>
+                <td>1 Gbps</td>
+                <td>100m</td>
+                <td>Legacy</td>
+                <td>£4/cable</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Cat6</td>
+                <td>1 Gbps</td>
+                <td>100m</td>
+                <td>Current standard</td>
+                <td>£6/cable</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Cat6a</td>
+                <td>10 Gbps</td>
+                <td>100m</td>
+                <td>Future-proof</td>
+                <td>£12/cable</td>
+                <td>❌</td>
+            </tr>
+        </table>
+        <p><strong>Reason:</strong> Cat6 provides 1 Gbps Ethernet, sufficient for current and near-future needs. Better signal quality than Cat5e. Cat6a unnecessary for office distances and current requirements. 10 cables (£60 total) provides connections plus spares.</p>
+
+        <hr>
+
+        <h2 id="decisions">✅ Decisions</h2>
+        <h3>Final Network Infrastructure:</h3>
+
+        <h4>1. Router/Gateway: UniFi Dream Machine (UDM) (£300)</h4>
+        <ul>
+            <li>Integrated router, firewall, and network controller</li>
+            <li>1 Gbps WAN port for ISP connection</li>
+            <li>4× 1 Gbps LAN ports</li>
+            <li>Built-in WiFi 6 radio (can serve as backup AP)</li>
+            <li>IDS/IPS (Intrusion Detection/Prevention System)</li>
+            <li>DPI (Deep Packet Inspection) for traffic analysis</li>
+            <li>DHCP server with automatic IP assignment</li>
+            <li>Cloud and local management via UniFi Network app</li>
+            <li>Automatic security updates</li>
+        </ul>
+
+        <h4>2. Network Switch: UniFi Switch Lite 16 PoE (£190)</h4>
+        <ul>
+            <li>16× Gigabit Ethernet ports</li>
+            <li>8× PoE+ ports (802.3at, 30W per port)</li>
+            <li>45W total PoE budget</li>
+            <li>Layer 2 managed switch</li>
+            <li>VLAN support (802.1Q) for network segmentation</li>
+            <li>Port profiles for easy configuration</li>
+            <li>PoE powers WiFi access point</li>
+            <li>Fanless design (silent operation)</li>
+            <li>Managed via UniFi Network controller</li>
+        </ul>
+
+        <h4>3. WiFi Access Point: UniFi U6 Lite (£100)</h4>
+        <ul>
+            <li>WiFi 6 (802.11ax) dual-band</li>
+            <li>2.4 GHz: 600 Mbps</li>
+            <li>5 GHz: 1200 Mbps</li>
+            <li>300+ concurrent client capacity</li>
+            <li>PoE powered (no separate power adapter)</li>
+            <li>Ceiling or wall mountable</li>
+            <li>WPA3 security encryption</li>
+            <li>Multiple SSID support (primary + guest networks)</li>
+            <li>Band steering and airtime fairness</li>
+            <li>Managed via UniFi Network controller</li>
+        </ul>
+
+        <h4>4. Network Cabling: Cat6 Ethernet (5m length) × 10 cables (£60)</h4>
+        <ul>
+            <li>1 Gbps transmission speed</li>
+            <li>23 AWG copper conductors</li>
+            <li>RJ45 connectors</li>
+            <li>Supports PoE power delivery</li>
+            <li>10 cables for current needs plus spares</li>
+        </ul>
+
+        <h3>Network Design:</h3>
+
+        <h4>Topology:</h4>
+        <p>Star configuration with central switch</p>
+
+        <h4>IP Scheme: 192.168.1.0/24 (254 usable addresses)</h4>
+        <ul>
+            <li>Router: 192.168.1.1</li>
+            <li>Workstations: 192.168.1.10-19 (DHCP)</li>
+            <li>Servers: 192.168.1.20-29 (Static, reserved for future)</li>
+            <li>Printers: 192.168.1.30-39 (Static)</li>
+            <li>WiFi devices: 192.168.1.100-199 (DHCP)</li>
+            <li>Guest network: 192.168.2.0/24 (separate VLAN, isolated)</li>
+        </ul>
+
+        <h4>Security Configuration:</h4>
+        <ul>
+            <li>WPA3 encryption for WiFi</li>
+            <li>Guest network isolation (no access to internal resources)</li>
+            <li>Firewall rules blocking unsolicited inbound traffic</li>
+            <li>MAC address filtering optional</li>
+            <li>Regular firmware updates via UniFi controller</li>
+        </ul>
+
+        <p><strong>Total Investment:</strong> <strong>£650</strong></p>
+
+        <hr>
+
+        <h2 id="budget">💰 Budget</h2>
+        <table border="1">
+            <tr>
+                <th>Component</th>
+                <th>Model</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+                <th>Total</th>
+                <th>Justification</th>
+            </tr>
+            <tr>
+                <td>Router</td>
+                <td>UniFi Dream Machine</td>
+                <td>1</td>
+                <td>£300</td>
+                <td>£300</td>
+                <td>Router + Firewall + Controller</td>
+            </tr>
+            <tr>
+                <td>Switch</td>
+                <td>UniFi Switch Lite 16 PoE</td>
+                <td>1</td>
+                <td>£190</td>
+                <td>£190</td>
+                <td>Managed, PoE, VLAN support</td>
+            </tr>
+            <tr>
+                <td>WiFi AP</td>
+                <td>UniFi U6 Lite</td>
+                <td>1</td>
+                <td>£100</td>
+                <td>£100</td>
+                <td>WiFi 6, PoE powered</td>
+            </tr>
+            <tr>
+                <td>Cables</td>
+                <td>Cat6 Ethernet 5m</td>
+                <td>10</td>
+                <td>£6</td>
+                <td>£60</td>
+                <td>Gigabit connections</td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>TOTAL</strong></td>
+                <td><strong>£650</strong></td>
+                <td>Professional network infrastructure</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2 id="evidence">📸 Evidence</h2>
+
+        <p><strong>[To be added with verified links and current pricing - February 2026]</strong></p>
+
+        <hr>
+
+        <h2 id="written-commentary">✍️ Written Commentary</h2>
+
+        <h3>Week 5: Networking Concepts</h3>
+
+        <h4>Objective</h4>
+        <p>The objective was to design and implement a scalable, secure, and reliable network infrastructure that supports current development team needs while allowing future growth, ensures fast internet connectivity, and provides professional network management capabilities.</p>
+
+        <h4>Methodology</h4>
+        <p>Network design focused on topology planning appropriate for small office environments, equipment selection balancing cost with professional features, scalability for future growth, and centralized management capabilities. Research included network architecture best practices, comparison of consumer versus enterprise networking equipment, analysis of UniFi ecosystem versus alternatives (Ubiquiti, 2025), WiFi 6 technology benefits, and Power over Ethernet (PoE) implementation strategies. Industry standards for small business networks and security best practices were consulted.</p>
+
+        <h4>Analysis and Network Design</h4>
+
+        <p><strong>Network Topology Selection</strong></p>
+        <p>A star topology was selected with a central managed switch connecting all wired devices and a dedicated WiFi access point for wireless connectivity. This architecture provides several advantages: centralized management and troubleshooting, easy expansion by adding switch ports, isolated device failures (one device failure doesn't affect others), and clear network hierarchy. The alternative bus or ring topologies were rejected as inappropriate for modern Ethernet networks. The design accommodates five wired workstations, one network printer, WiFi connectivity for laptops and mobile devices, and growth capacity through unused switch ports.</p>
+
+        <p><strong>Router/Gateway Selection</strong></p>
+        <p>The UniFi Dream Machine (UDM) at £300 was selected as the network gateway despite being significantly more expensive than ISP-provided routers (£0) or consumer alternatives (£80-100) (Ubiquiti, 2025). This investment is justified by several critical capabilities. The UDM integrates router, firewall, and UniFi Network controller functions in a single device, eliminating the need for separate controller hardware or cloud subscriptions. The built-in Intrusion Detection and Prevention System (IDS/IPS) monitors network traffic for malicious activity, providing enterprise-level security crucial for protecting intellectual property in software development. Deep Packet Inspection (DPI) enables detailed traffic analysis, helping identify bandwidth-consuming applications or potential security issues. The cloud and local management capability allows network administration from anywhere via smartphone or web browser, supporting remote troubleshooting without office presence. Most importantly, the UDM serves as the foundation for the UniFi ecosystem, enabling seamless integration of additional network devices as the company grows.</p>
+
+        <p>Consumer-grade routers provided by ISPs typically lack VLAN support, offer limited firewall capabilities, provide no traffic analytics, and cannot be managed remotely. While adequate for home use, they represent a single point of failure with no visibility into network health or security threats. The £300 investment in professional equipment is appropriate for business-critical infrastructure supporting a development team's productivity and protecting valuable source code and client data.</p>
+
+        <p><strong>Network Switch Selection</strong></p>
+        <p>The UniFi Switch Lite 16 PoE (£190) was chosen over unmanaged alternatives (£70) due to its managed capabilities and Power over Ethernet support (Ubiquiti, 2025). Managed switches enable VLAN (Virtual LAN) configuration, allowing network segmentation for security and performance. For example, a guest WiFi network can be isolated on a separate VLAN, preventing visitor devices from accessing internal file servers or development machines. This segmentation becomes increasingly important as the company grows and handles sensitive client data.</p>
+
+        <p>The PoE capability (8 ports supporting 802.3at with 45W total budget) eliminates the need for separate power adapters for PoE-compatible devices such as WiFi access points, IP cameras, or VoIP phones. This simplifies installation—access points can be mounted in optimal ceiling locations without requiring nearby power outlets—and reduces cable clutter. The 16-port capacity provides ample connectivity: five workstations, one printer, one WiFi access point, one uplink to router, and eight spare ports for future expansion. The fanless design ensures silent operation appropriate for office environments.</p>
+
+        <p>Integration with the UniFi ecosystem enables unified management through the same controller interface used for the UDM and access point, presenting a single network view rather than requiring separate configuration interfaces for each device. Port profiles allow quick application of standard configurations (e.g., "workstation," "printer," "access point") rather than manual per-port setup.</p>
+
+        <p><strong>WiFi Access Point Selection</strong></p>
+        <p>The UniFi U6 Lite access point (£100) provides WiFi 6 (802.11ax) wireless connectivity superior to integrated router WiFi (Ubiquiti, 2025). WiFi 6 technology offers several improvements over previous WiFi 5 (802.11ac): better performance in environments with many connected devices through OFDMA (Orthogonal Frequency Division Multiple Access), improved power efficiency for mobile devices, and higher theoretical maximum speeds (1.5 Gbps combined for the U6 Lite). While a single small office might function adequately with router-integrated WiFi, dedicated access points provide stronger signal coverage, support more concurrent clients (300+ for the U6 Lite versus 20-30 for typical router WiFi), and enable optimal placement for coverage rather than being constrained to router location.</p>
+
+        <p>The PoE power capability is particularly valuable for access points, which are typically mounted on ceilings or high on walls for optimal signal propagation. Running a single Ethernet cable to the ceiling mount location is significantly simpler than routing both network cable and power cable. The U6 Lite draws approximately 12W via PoE, well within the UniFi Switch's PoE budget.</p>
+
+        <p>Multiple SSID capability enables configuration of separate networks for staff (with full internal network access) and guests (internet-only access, isolated from internal resources). WPA3 encryption provides the latest WiFi security standard, protecting against password cracking attempts more effectively than older WPA2. Band steering automatically guides dual-band capable devices to the less-congested 5 GHz band, optimizing performance.</p>
+
+        <p><strong>Network Cabling Infrastructure</strong></p>
+        <p>Cat6 Ethernet cabling was selected as the current standard for 1 Gbps networks. While Cat5e technically supports Gigabit Ethernet, Cat6 provides better signal quality and reduced crosstalk, ensuring reliable performance even in less-than-ideal installation conditions (near power cables, fluorescent lights, etc.). The modest price premium (£6 versus £4 per cable) is justified by improved reliability. Cat6a or Cat7 cabling supporting 10 Gbps was considered unnecessary; while 10 Gigabit Ethernet is emerging in enterprise environments, the cost (double for cabling, 5-10× for switches and network cards) provides no benefit for current workloads. Software development workflows rarely saturate 1 Gbps connections; typical operations like Git pushes, file transfers, and web browsing use only a fraction of available bandwidth.</p>
+
+        <p>Five-meter cable length was selected as appropriate for typical office desk-to-wall distances while minimizing excess cable that requires management. Ten cables provide connectivity for immediate needs (5 workstations, 1 printer, 1 access point, 1 router uplink) plus spares for replacements or additions.</p>
+
+        <p><strong>Network Address Planning</strong></p>
+        <p>The IP address scheme 192.168.1.0/24 provides 254 usable addresses, far exceeding current requirements but allowing substantial growth. Address ranges were allocated by device type: workstations in the .10-.19 range, printers in .30-.39 range, WiFi devices in .100-.199 range. This organization simplifies troubleshooting (knowing IP address immediately identifies device type) and enables targeted firewall rules (e.g., allowing printer access only from workstation range, not guest WiFi). DHCP automatic address assignment for workstations and WiFi devices eliminates manual IP configuration while static addresses for infrastructure devices (router, switch, access point) ensure consistent access for management.</p>
+
+        <p><strong>Security Implementation</strong></p>
+        <p>The network design incorporates multiple security layers appropriate for business use. The UDM's stateful firewall blocks unsolicited inbound connections from the internet, preventing external attackers from initiating connections to internal devices. The IDS/IPS monitors traffic patterns for known attack signatures, alerting administrators to potential threats. Guest network VLAN isolation ensures visitors cannot access internal file shares, development servers, or workstations even if they connect to WiFi. WPA3 encryption for WiFi provides strong protection against password cracking attempts. Regular automated firmware updates address newly discovered vulnerabilities.</p>
+
+        <p><strong>Scalability and Future Growth</strong></p>
+        <p>The network design explicitly accommodates company growth. Eight unused switch ports enable adding workstations without infrastructure changes. The PoE budget supports adding a second WiFi access point for expanded coverage if the office relocates to a larger space or experiences WiFi congestion. The UniFi ecosystem allows seamless addition of compatible devices (additional switches, access points, security cameras) managed through the same controller interface. VLAN capability enables network segmentation for security or performance as needs evolve (e.g., separating development network from administrative network).</p>
+
+        <p><strong>Real-World Application</strong></p>
+        <p>This network infrastructure directly supports software development productivity. Gigabit Ethernet enables fast transfers of large files (Docker images, compiled binaries, database backups). Reliable WiFi allows flexible working arrangements with laptops. Network analytics help identify bandwidth issues or misbehaving applications. Guest network isolation protects intellectual property when clients or contractors visit. Remote management capability enables troubleshooting without office presence, supporting potential hybrid or remote work models.</p>
+
+        <p><strong>Budget Planning</strong></p>
+        <p>The £650 network infrastructure investment represents approximately 13% of total project budget thus far (£4,836 including Weeks 1-4). This allocation reflects appropriate prioritization of network reliability for business-critical operations. The £520 premium over basic consumer equipment (£650 versus £130) purchases professional features, centralized management, security capabilities, and scalability—all critical for business use. Consumer equipment failures or security breaches could cost far more in lost productivity or compromised data than the initial savings.</p>
+
+        <p>The investment should be viewed in context of multi-year service life. Professional network equipment typically serves 5-7 years before replacement becomes necessary, amortizing the cost to approximately £90-130 per year—modest compared to the value of reliable network connectivity for a five-person development team.</p>
+
+        <h4>Conclusion</h4>
+        <p>Week 5's network infrastructure design provides a robust, secure, and scalable foundation for NextGen TechWorks' connectivity needs. The UniFi ecosystem approach delivers enterprise-grade capabilities at small business pricing, positioning the company for growth while ensuring current operations benefit from professional network management, security, and reliability.</p>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <a href="week_04_peripherals.html">← Previous: Week 4 (Peripherals)</a> | 
+            <a href="week_06_protocols.html">Next: Week 6 (Protocols) →</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

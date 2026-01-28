@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Appendix J: Operating System Documentation">
+    <meta name="keywords" content="Operating System, Windows 11, Ubuntu, Installation, Configuration, Security">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Appendix J: OS Documentation | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#appendices">Appendices</a> &gt; Appendix J: Operating System Documentation</small></p>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_i.html">← Previous: Appendix I (Troubleshooting)</a> | 
+            <a href="appendix_k.html">Next: Appendix K (Mobile Management) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#windows">Windows 11 Pro Installation Guide</a></li>
+            <li><a href="#windows-security">Windows 11 Security Hardening</a></li>
+            <li><a href="#windows-performance">Windows 11 Performance Optimization</a></li>
+            <li><a href="#ubuntu">Ubuntu 24.04 LTS Installation Guide</a></li>
+            <li><a href="#ubuntu-security">Ubuntu Security Hardening</a></li>
+            <li><a href="#ubuntu-performance">Ubuntu Performance Optimization</a></li>
+            <li><a href="#development">Development Tools Installation (Both OS)</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Appendix J: Operating System Documentation</h1>
+
+        <h2 id="windows">Windows 11 Pro Installation Guide (Workstations 1, 2, 3)</h2>
+
+        <h3>Pre-Installation Preparation:</h3>
+        <ol>
+            <li><strong>Download Windows 11 ISO:</strong> https://www.microsoft.com/software-download/windows11</li>
+            <li><strong>Create bootable USB:</strong> Rufus (rufus.ie) or Windows Media Creation Tool</li>
+            <li><strong>USB size:</strong> 8GB minimum</li>
+            <li><strong>License key:</strong> Windows 11 Pro OEM (purchased £150 each × 3)</li>
+            <li><strong>BIOS settings:</strong> Enable UEFI, disable CSM/Legacy, enable TPM 2.0, enable Secure Boot</li>
+        </ol>
+
+        <h3>Installation Steps:</h3>
+        <ol>
+            <li>Insert USB, boot from USB (F12 or Del to access boot menu)</li>
+            <li>Select language: English (United Kingdom)</li>
+            <li>Click "Install now"</li>
+            <li>Enter product key (or skip, activate later)</li>
+            <li>Select edition: Windows 11 Pro</li>
+            <li>Accept license terms</li>
+            <li>Installation type: Custom (advanced)</li>
+            <li>Partition scheme:
+                <ul>
+                    <li>Primary SSD (WD Black SN770 1TB): Full drive for Windows</li>
+                    <li>Delete existing partitions if present</li>
+                    <li>Click "New" → System creates EFI, MSR, Primary partitions automatically</li>
+                    <li>Install to Primary partition (largest, ~930GB usable)</li>
+                </ul>
+            </li>
+            <li>Installation proceeds (15-20 minutes)</li>
+            <li>System reboots automatically (remove USB)</li>
+        </ol>
+
+        <h3>Out-of-Box Experience (OOBE) Configuration:</h3>
+        <ol>
+            <li><strong>Region:</strong> United Kingdom</li>
+            <li><strong>Keyboard:</strong> UK</li>
+            <li><strong>Network:</strong> Connect Ethernet (WiFi optional)</li>
+            <li><strong>Skip Microsoft Account:</strong> "Set up for work or school" → "Sign-in options" → "Domain join instead" → "Limited experience"</li>
+            <li><strong>Local account:</strong> Username (e.g., "dev1"), strong password</li>
+            <li><strong>Privacy settings:</strong> Disable all (Location, Diagnostics, Inking, Advertising ID, etc.)</li>
+            <li><strong>Cortana:</strong> Decline</li>
+        </ol>
+
+        <h3>Post-Installation Initial Setup:</h3>
+        <ol>
+            <li><strong>Windows Update:</strong> Settings → Windows Update → Check for updates (install all)</li>
+            <li><strong>Activate Windows:</strong> Settings → Activation → Enter product key</li>
+            <li><strong>Install drivers:</strong>
+                <ul>
+                    <li>Chipset: AMD Chipset Drivers (amd.com)</li>
+                    <li>GPU: NVIDIA GeForce Driver (nvidia.com/drivers)</li>
+                    <li>Audio: Realtek (usually auto-installs via Windows Update)</li>
+                </ul>
+            </li>
+            <li><strong>Verify hardware:</strong> Device Manager → No yellow exclamation marks</li>
+            <li><strong>Set computer name:</strong> Settings → System → About → Rename (e.g., "WS-01")</li>
+        </ol>
+
+        <hr>
+
+        <h2 id="windows-security">Windows 11 Security Hardening</h2>
+
+        <h3>1. BitLocker Full-Disk Encryption:</h3>
+        <ol>
+            <li>Control Panel → BitLocker Drive Encryption</li>
+            <li>Turn on BitLocker for C: drive</li>
+            <li>Choose how to unlock: Password (strong, 16+ characters)</li>
+            <li>Save recovery key: Print or save to USB (store securely offsite)</li>
+            <li>Encryption scope: Encrypt entire drive (not just used space)</li>
+            <li>Encryption mode: New encryption mode (XTS-AES, faster)</li>
+            <li>Start encryption (takes 1-2 hours for 1TB, runs in background)</li>
+        </ol>
+
+        <h3>2. Windows Defender Configuration:</h3>
+        <ul>
+            <li><strong>Real-time protection:</strong> Enabled (default)</li>
+            <li><strong>Cloud-delivered protection:</strong> Enabled</li>
+            <li><strong>Automatic sample submission:</strong> Enabled</li>
+            <li><strong>Tamper Protection:</strong> Enabled (prevents malware disabling Defender)</li>
+            <li><strong>Controlled Folder Access:</strong> Enabled (ransomware protection)
+                <ul>
+                    <li>Protected folders: Documents, Pictures, Desktop, Downloads</li>
+                    <li>Allowed apps: VS Code, Git, authorized development tools</li>
+                </ul>
+            </li>
+            <li><strong>Exploit Protection:</strong> Default settings (sufficient)</li>
+            <li><strong>Firewall:</strong> Enabled for all networks (Domain, Private, Public)</li>
+        </ul>
+
+        <h3>3. User Account Control (UAC):</h3>
+        <ul>
+            <li>Settings → Privacy & Security → For developers → UAC level: "Always notify"</li>
+            <li>Ensures admin prompts for system changes</li>
+        </ul>
+
+        <h3>4. Disable Unnecessary Services:</h3>
+        <ul>
+            <li><strong>Telemetry:</strong> Settings → Privacy → Diagnostics & feedback → Send optional diagnostic data: Off</li>
+            <li><strong>Location:</strong> Privacy → Location → Off</li>
+            <li><strong>Advertising ID:</strong> Privacy → General → Let apps use advertising ID: Off</li>
+            <li><strong>Remote Desktop:</strong> Disabled (unless specifically needed)</li>
+        </ul>
+
+        <h3>5. Windows Update Configuration:</h3>
+        <ul>
+            <li><strong>Automatic updates:</strong> Enabled</li>
+            <li><strong>Active hours:</strong> 8 AM - 6 PM (prevents forced reboots during work)</li>
+            <li><strong>Pause updates:</strong> Available (up to 5 weeks if needed for stability)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="windows-performance">Windows 11 Performance Optimization</h2>
+
+        <h3>1. Disable Visual Effects (Marginal Performance Gain):</h3>
+        <ul>
+            <li>System Properties → Advanced → Performance → Settings</li>
+            <li>Select "Adjust for best performance" or custom:
+                <ul>
+                    <li>Enable: Smooth edges of screen fonts, Show thumbnails</li>
+                    <li>Disable: Animations, shadows, transparency</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>2. Power Plan:</h3>
+        <ul>
+            <li>Control Panel → Power Options → High Performance (or Balanced)</li>
+            <li>High Performance: Maximum CPU speed, no throttling</li>
+            <li>Balanced: CPU scales based on load (recommended for most users)</li>
+        </ul>
+
+        <h3>3. Startup Programs:</h3>
+        <ul>
+            <li>Task Manager → Startup tab</li>
+            <li>Disable unnecessary startup programs (keep: Backblaze, Bitwarden)</li>
+            <li>Reduces boot time</li>
+        </ul>
+
+        <h3>4. Storage Sense:</h3>
+        <ul>
+            <li>Settings → System → Storage → Storage Sense: On</li>
+            <li>Automatically deletes temp files, Recycle Bin items &gt;30 days</li>
+            <li>Keeps SSD clean and fast</li>
+        </ul>
+
+        <h3>5. Virtual Memory (Page File):</h3>
+        <ul>
+            <li>Default: System managed (recommended for 16GB RAM)</li>
+            <li>If needed: Advanced System Settings → Performance → Advanced → Virtual Memory → Custom size
+                <ul>
+                    <li>Initial: 1.5× RAM (24GB)</li>
+                    <li>Maximum: 3× RAM (48GB)</li>
+                </ul>
+            </li>
+        </ul>
+
+        <hr>
+
+        <h2 id="ubuntu">Ubuntu 24.04 LTS Installation Guide (Workstations 4, 5)</h2>
+
+        <h3>Pre-Installation Preparation:</h3>
+        <ol>
+            <li><strong>Download Ubuntu 24.04 LTS ISO:</strong> https://ubuntu.com/download/desktop</li>
+            <li><strong>Create bootable USB:</strong> Rufus (Windows) or Etcher (Linux/Mac)</li>
+            <li><strong>USB size:</strong> 4GB minimum</li>
+            <li><strong>BIOS settings:</strong> UEFI mode, Secure Boot enabled (Ubuntu supports signed bootloader)</li>
+        </ol>
+
+        <h3>Installation Steps:</h3>
+        <ol>
+            <li>Insert USB, boot from USB</li>
+            <li>Select "Try or Install Ubuntu"</li>
+            <li>Choose language: English</li>
+            <li>Keyboard layout: English (UK)</li>
+            <li>Updates and other software:
+                <ul>
+                    <li>✓ Normal installation (includes office suite, utilities)</li>
+                    <li>✓ Download updates while installing</li>
+                    <li>✓ Install third-party software (graphics, WiFi, media codecs)</li>
+                </ul>
+            </li>
+            <li>Installation type: Erase disk and install Ubuntu
+                <ul>
+                    <li>Primary SSD (WD Black SN770 1TB): Full drive</li>
+                    <li>Advanced: Select drive, confirm partitioning scheme (automatic GPT/EFI)</li>
+                </ul>
+            </li>
+            <li>Time zone: London (GMT/BST)</li>
+            <li>User account:
+                <ul>
+                    <li>Your name: Developer Name</li>
+                    <li>Computer name: ws-04 (or ws-05)</li>
+                    <li>Username: dev4 (or dev5)</li>
+                    <li>Password: Strong password (16+ characters)</li>
+                    <li>✓ Require password to log in (security)</li>
+                </ul>
+            </li>
+            <li>Installation proceeds (10-15 minutes)</li>
+            <li>Reboot when prompted (remove USB)</li>
+        </ol>
+
+        <h3>Post-Installation Initial Setup:</h3>
+        <ol>
+            <li><strong>Update system:</strong>
+                <pre>sudo apt update
+sudo apt upgrade -y
+sudo apt dist-upgrade -y
+sudo apt autoremove -y</pre>
+            </li>
+            <li><strong>Install restricted extras (codecs, fonts):</strong>
+                <pre>sudo apt install ubuntu-restricted-extras -y</pre>
+            </li>
+            <li><strong>Verify hardware:</strong>
+                <pre>lspci | grep VGA        # GPU detected
+lscpu                    # CPU info
+free -h                  # RAM
+df -h                    # Disk space</pre>
+            </li>
+            <li><strong>Install proprietary NVIDIA driver:</strong>
+                <pre>sudo ubuntu-drivers autoinstall
+sudo reboot</pre>
+            </li>
+            <li><strong>Verify GPU driver:</strong>
+                <pre>nvidia-smi               # Should show RTX 4060</pre>
+            </li>
+        </ol>
+
+        <hr>
+
+        <h2 id="ubuntu-security">Ubuntu Security Hardening</h2>
+
+        <h3>1. Automatic Security Updates:</h3>
+        <pre>sudo apt install unattended-upgrades -y
+sudo dpkg-reconfigure -plow unattended-upgrades</pre>
+        <ul>
+            <li>Select "Yes" to enable automatic updates</li>
+            <li>Configuration: /etc/apt/apt.conf.d/50unattended-upgrades</li>
+            <li>Updates install daily, reboot if kernel updated (off-hours)</li>
+        </ul>
+
+        <h3>2. Firewall (UFW - Uncomplicated Firewall):</h3>
+        <pre>sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw allow ssh              # If SSH needed
+sudo ufw enable
+sudo ufw status verbose</pre>
+        <ul>
+            <li>Blocks all inbound connections by default</li>
+            <li>Allows outbound (web browsing, updates, etc.)</li>
+        </ul>
+
+        <h3>3. Fail2Ban (Brute-Force Protection):</h3>
+        <pre>sudo apt install fail2ban -y
+sudo systemctl enable fail2ban
+sudo systemctl start fail2ban</pre>
+        <ul>
+            <li>Monitors logs for failed login attempts</li>
+            <li>Automatically bans IPs after 5 failures (10-minute ban)</li>
+        </ul>
+
+        <h3>4. Full-Disk Encryption (LUKS):</h3>
+        <ul>
+            <li><strong>Note:</strong> Must enable during installation (cannot enable post-install)</li>
+            <li>If not enabled initially: Requires reinstall or manual LUKS setup (complex)</li>
+            <li><strong>Recommendation:</strong> Reinstall with encryption if data security critical</li>
+        </ul>
+
+        <h3>5. AppArmor (Mandatory Access Control):</h3>
+        <pre>sudo aa-status             # Check AppArmor status</pre>
+        <ul>
+            <li>Ubuntu enables AppArmor by default</li>
+            <li>Confines applications to predefined security profiles</li>
+            <li>No configuration needed (works automatically)</li>
+        </ul>
+
+        <h3>6. Disable Root Login:</h3>
+        <ul>
+            <li>Ubuntu disables root account by default (use sudo instead)</li>
+            <li>Verify: sudo passwd -l root (locks root account)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="ubuntu-performance">Ubuntu Performance Optimization</h2>
+
+        <h3>1. Disable Unnecessary Startup Services:</h3>
+        <pre>systemctl list-unit-files --state=enabled
+sudo systemctl disable [service-name]</pre>
+        <ul>
+            <li>Examples: cups (printing, disable if printer not used), bluetooth (if not needed)</li>
+        </ul>
+
+        <h3>2. Install Preload (Predictive Caching):</h3>
+        <pre>sudo apt install preload -y</pre>
+        <ul>
+            <li>Analyzes frequently used applications</li>
+            <li>Preloads them into RAM for faster startup</li>
+            <li>Runs automatically in background</li>
+        </ul>
+
+        <h3>3. Reduce Swappiness (SSD Optimization):</h3>
+        <pre>cat /proc/sys/vm/swappiness      # Default: 60
+sudo nano /etc/sysctl.conf
+# Add line: vm.swappiness=10
+sudo sysctl -p                   # Apply immediately</pre>
+        <ul>
+            <li>Reduces swap usage (extends SSD life, improves performance with sufficient RAM)</li>
+            <li>Value 10 = only swap when RAM &lt;10% free</li>
+        </ul>
+
+        <h3>4. TRIM for SSD:</h3>
+        <pre>sudo systemctl enable fstrim.timer
+sudo systemctl start fstrim.timer</pre>
+        <ul>
+            <li>Enables weekly TRIM (SSD garbage collection)</li>
+            <li>Maintains SSD performance over time</li>
+        </ul>
+
+        <h3>5. GNOME Shell Extensions (Optional UI Tweaks):</h3>
+        <pre>sudo apt install gnome-shell-extensions gnome-tweaks -y</pre>
+        <ul>
+            <li>Tweaks → Extensions: Disable animations (slight performance gain)</li>
+            <li>Install extensions: Dash to Panel, Arc Menu (personal preference)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="development">Development Tools Installation (Both OS)</h2>
+
+        <h3>Windows 11 Development Setup:</h3>
+
+        <p><strong>1. Visual Studio Code:</strong></p>
+        <ul>
+            <li>Download: https://code.visualstudio.com/</li>
+            <li>Install: Run .exe, default options</li>
+            <li>Extensions: Install via Appendix K list</li>
+        </ul>
+
+        <p><strong>2. Git:</strong></p>
+        <ul>
+            <li>Download: https://git-scm.com/download/win</li>
+            <li>Install: Select "Use Git from Git Bash only" or "Git from command line"</li>
+            <li>Configure:
+                <pre>git config --global user.name "Your Name"
+git config --global user.email "you@example.com"</pre>
+            </li>
+        </ul>
+
+        <p><strong>3. Node.js (JavaScript/Web Development):</strong></p>
+        <ul>
+            <li>Download: https://nodejs.org/ (LTS version)</li>
+            <li>Install: Default options (includes npm)</li>
+            <li>Verify:
+                <pre>node --version
+npm --version</pre>
+            </li>
+        </ul>
+
+        <p><strong>4. Python:</strong></p>
+        <ul>
+            <li>Download: https://www.python.org/downloads/</li>
+            <li>Install: ✓ Add Python to PATH</li>
+            <li>Verify:
+                <pre>python --version
+pip --version</pre>
+            </li>
+        </ul>
+
+        <p><strong>5. Docker Desktop:</strong></p>
+        <ul>
+            <li>Download: https://www.docker.com/products/docker-desktop/</li>
+            <li>Install: Requires WSL 2 (Windows Subsystem for Linux)</li>
+            <li>Enable WSL 2:
+                <pre>wsl --install
+wsl --set-default-version 2</pre>
+            </li>
+            <li>Restart, then install Docker Desktop</li>
+        </ul>
+
+        <h3>Ubuntu 24.04 Development Setup:</h3>
+
+        <p><strong>1. Visual Studio Code:</strong></p>
+        <pre>sudo snap install code --classic</pre>
+
+        <p><strong>2. Git (Pre-installed, but verify):</strong></p>
+        <pre>git --version
+sudo apt install git -y         # If not installed
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"</pre>
+
+        <p><strong>3. Node.js (via NodeSource PPA):</strong></p>
+        <pre>curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo apt install nodejs -y
+node --version
+npm --version</pre>
+
+        <p><strong>4. Python (Pre-installed Python 3.12):</strong></p>
+        <pre>python3 --version
+sudo apt install python3-pip python3-venv -y
+pip3 --version</pre>
+
+        <p><strong>5. Docker:</strong></p>
+        <pre>sudo apt install docker.io -y
+sudo systemctl enable docker
+sudo systemctl start docker
+sudo usermod -aG docker $USER      # Add user to docker group
+# Log out and back in for group change
+docker --version</pre>
+
+        <p><strong>6. Build Essentials (C/C++ Compiler, Make):</strong></p>
+        <pre>sudo apt install build-essential -y
+gcc --version
+make --version</pre>
+
+        <h3>Common Tools (Both OS):</h3>
+
+        <p><strong>Bitwarden (Password Manager):</strong></p>
+        <ul>
+            <li>Windows: Download from https://bitwarden.com/download/</li>
+            <li>Ubuntu: sudo snap install bitwarden</li>
+        </ul>
+
+        <p><strong>Postman (API Testing):</strong></p>
+        <ul>
+            <li>Windows: Download from https://www.postman.com/downloads/</li>
+            <li>Ubuntu: sudo snap install postman</li>
+        </ul>
+
+        <p><strong>Slack (Team Communication):</strong></p>
+        <ul>
+            <li>Windows: Microsoft Store or https://slack.com/downloads/</li>
+            <li>Ubuntu: sudo snap install slack</li>
+        </ul>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_i.html">← Previous: Appendix I (Troubleshooting)</a> | 
+            <a href="appendix_k.html">Next: Appendix K (Mobile Management) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

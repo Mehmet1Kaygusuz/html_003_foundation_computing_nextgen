@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Appendix I: Troubleshooting Documentation">
+    <meta name="keywords" content="Troubleshooting, Diagnostic Procedures, Common Issues, Escalation">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Appendix I: Troubleshooting Documentation | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#appendices">Appendices</a> &gt; Appendix I: Troubleshooting Documentation</small></p>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_h.html">← Previous: Appendix H (Security)</a> | 
+            <a href="appendix_j.html">Next: Appendix J (OS Documentation) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#diary">Troubleshooting Diary Template</a></li>
+            <li><a href="#hardware">Common Hardware Issues</a></li>
+            <li><a href="#storage">Storage Issues</a></li>
+            <li><a href="#software">Software Issues</a></li>
+            <li><a href="#network">Network Issues</a></li>
+            <li><a href="#escalation">Escalation Procedure</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Appendix I: Troubleshooting Documentation</h1>
+
+        <h2 id="diary">Troubleshooting Diary Template</h2>
+
+        <p><strong>Purpose:</strong> Standardized documentation for all IT issues</p>
+        <p><strong>Location:</strong> Shared Google Sheet (accessible to all staff)</p>
+
+        <h3>Diary Fields:</h3>
+        <table border="1">
+            <tr>
+                <th>Field</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+            <tr>
+                <td>Ticket ID</td>
+                <td>Sequential number</td>
+                <td>2026-001</td>
+            </tr>
+            <tr>
+                <td>Date/Time</td>
+                <td>When issue reported</td>
+                <td>2026-01-15 14:23</td>
+            </tr>
+            <tr>
+                <td>Reporter</td>
+                <td>Who reported</td>
+                <td>Jane (Developer)</td>
+            </tr>
+            <tr>
+                <td>Affected Device</td>
+                <td>Workstation/Device ID</td>
+                <td>WS-03 (192.168.1.12)</td>
+            </tr>
+            <tr>
+                <td>Issue Category</td>
+                <td>Hardware/Software/Network</td>
+                <td>Software</td>
+            </tr>
+            <tr>
+                <td>Severity</td>
+                <td>Critical/High/Medium/Low</td>
+                <td>Medium</td>
+            </tr>
+            <tr>
+                <td>Description</td>
+                <td>Detailed problem statement</td>
+                <td>VS Code crashes when opening large files (&gt;50MB)</td>
+            </tr>
+            <tr>
+                <td>Steps Taken</td>
+                <td>Troubleshooting attempts</td>
+                <td>1. Restarted VS Code 2. Disabled extensions 3. Increased memory limit</td>
+            </tr>
+            <tr>
+                <td>Resolution</td>
+                <td>How fixed</td>
+                <td>Installed 64-bit VS Code version (was 32-bit)</td>
+            </tr>
+            <tr>
+                <td>Time to Resolve</td>
+                <td>Minutes from report to fix</td>
+                <td>35 minutes</td>
+            </tr>
+            <tr>
+                <td>Status</td>
+                <td>Open/In Progress/Resolved</td>
+                <td>Resolved</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2 id="hardware">Common Hardware Issues</h2>
+
+        <h3>Issue: Computer Won't Boot (No Power)</h3>
+        <p><strong>Symptoms:</strong> No lights, no fans, completely dead</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Check power cable connection (wall → UPS → PC)</li>
+            <li>Verify UPS is on (green LED lit on APC)</li>
+            <li>Test wall outlet with different device (lamp, phone charger)</li>
+            <li>Inspect PSU power switch on back (should be "I" not "O")</li>
+            <li>Remove all peripherals, try minimal boot (PSU + motherboard only)</li>
+            <li>Reseat 24-pin ATX and 8-pin CPU power connectors</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>UPS battery depleted (no power during outage)</li>
+            <li>Loose power cable</li>
+            <li>PSU failure (rare with Seasonic, but possible)</li>
+            <li>Motherboard short circuit (standoff screw touching PCB)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>If UPS issue: Charge UPS for 8 hours or replace battery</li>
+            <li>If PSU dead: Replace (RMA if under warranty, £55 if not)</li>
+        </ul>
+
+        <h3>Issue: Computer Boots But No Display</h3>
+        <p><strong>Symptoms:</strong> Fans spin, lights on, but monitor shows "No Signal"</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Verify monitor power and input source (should be on correct HDMI/DP)</li>
+            <li>Check cable connection (GPU → monitor)</li>
+            <li>Try alternate cable (swap HDMI ↔ DisplayPort)</li>
+            <li>Connect to motherboard video output (if CPU has iGPU - Ryzen 7700X does NOT)</li>
+            <li>Reseat GPU (remove, reinsert into PCIe slot)</li>
+            <li>Verify GPU power connector (8-pin from PSU)</li>
+            <li>Try GPU in different PCIe slot</li>
+            <li>Test monitor on different PC</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Loose display cable</li>
+            <li>Monitor input source incorrect (should match cable type)</li>
+            <li>GPU not fully seated in PCIe slot</li>
+            <li>RAM not detected (causes motherboard to fail POST)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Usually: Reseat GPU and cables</li>
+            <li>If RAM issue: Reseat RAM (remove, reinsert, ensure clicks into place)</li>
+        </ul>
+
+        <h3>Issue: Overheating (CPU/GPU Thermal Throttling)</h3>
+        <p><strong>Symptoms:</strong> Performance drops under load, system shutdowns, high fan noise</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Check temperatures: HWiNFO64 (Windows) or sensors (Ubuntu)</li>
+            <li>Normal CPU idle: 35-45°C, load: 65-75°C (Ryzen 7700X)</li>
+            <li>Normal GPU idle: 30-40°C, load: 60-70°C (RTX 4060)</li>
+            <li>If &gt;80°C sustained: thermal issue</li>
+            <li>Inspect CPU cooler: Fan spinning? Heatsink clean?</li>
+            <li>Check case airflow: All fans operational? Dust buildup?</li>
+            <li>Verify thermal paste application (remove cooler, inspect spread)</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Dust accumulation (blocks airflow)</li>
+            <li>Thermal paste dried out (unlikely in &lt;2 years)</li>
+            <li>CPU cooler not mounted properly</li>
+            <li>Case fans not running (check PWM connection)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Clean dust: Compressed air, outside building (avoid blowing dust inside case)</li>
+            <li>Reapply thermal paste: Remove cooler, clean with isopropyl alcohol, apply pea-sized amount</li>
+            <li>Verify fan operation: BIOS fan curve or manual speed adjustment</li>
+        </ul>
+
+        <h3>Issue: RAM Errors (Blue Screen, System Instability)</h3>
+        <p><strong>Symptoms:</strong> Random crashes, BSOD with memory error codes, application crashes</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Run Windows Memory Diagnostic: Win+R → mdsched.exe → Restart now</li>
+            <li>Ubuntu: memtest86+ (boot from USB)</li>
+            <li>Test each RAM stick individually (remove one, test, swap)</li>
+            <li>Try RAM in different slots (A2/B2 recommended for dual-channel)</li>
+            <li>Check BIOS: XMP/EXPO profile enabled? (DDR5-5600)</li>
+            <li>Lower RAM speed if unstable (set to JEDEC default 4800 MT/s)</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Defective RAM module</li>
+            <li>RAM not fully seated</li>
+            <li>Incompatible XMP/EXPO profile (motherboard can't sustain advertised speed)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>If module defective: RMA to Corsair (lifetime warranty)</li>
+            <li>If stability issue: Disable XMP/EXPO, run at JEDEC speeds</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="storage">Storage Issues</h2>
+
+        <h3>Issue: Slow Disk Performance</h3>
+        <p><strong>Symptoms:</strong> Windows slow to boot, applications lag, file transfers sluggish</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Check disk health: CrystalDiskInfo (Windows) or smartctl (Ubuntu)</li>
+            <li>Review SMART attributes (Reallocated Sectors, Pending Sectors should be 0)</li>
+            <li>Measure speed: CrystalDiskMark (should show ~5000 MB/s read for NVMe Gen 4)</li>
+            <li>Check disk usage: Task Manager → Performance → Disk (should be &lt;50% during idle)</li>
+            <li>Identify high-usage processes: Resource Monitor → Disk tab</li>
+            <li>Verify TRIM enabled: fsutil behavior query DisableDeleteNotify (should be 0)</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Disk nearly full (&gt;90% capacity triggers SSD slowdown)</li>
+            <li>Background Windows services (indexing, Defender scan, updates)</li>
+            <li>Fragmented files (uncommon on SSD, but possible on secondary HDD if used)</li>
+            <li>Failing drive (check SMART data)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Free up space: Delete temp files, uninstall unused apps, move large files to secondary SSD</li>
+            <li>If Windows indexing: Disable for SSD (only needed for HDDs)</li>
+            <li>If drive failing: Backup immediately, replace SSD</li>
+        </ul>
+
+        <h3>Issue: Drive Not Detected</h3>
+        <p><strong>Symptoms:</strong> SSD missing in File Explorer, BIOS doesn't see drive</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Check BIOS: Boot menu → Storage configuration → List detected drives</li>
+            <li>If in BIOS but not Windows: Disk Management → Initialize disk</li>
+            <li>If not in BIOS: Reseat M.2 drive (remove, reinsert into slot)</li>
+            <li>Verify M.2 slot enabled (some motherboards disable SATA ports when M.2 used)</li>
+            <li>Try drive in alternate M.2 slot (motherboard has 2× slots)</li>
+            <li>Test drive in different PC (confirm drive functional vs. motherboard issue)</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>M.2 drive not fully inserted (common mistake, requires firm push)</li>
+            <li>Drive not initialized (new drive needs partitioning)</li>
+            <li>Motherboard configuration (M.2_2 slot may share bandwidth with SATA ports)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Reseat drive properly (ensure locking screw tight)</li>
+            <li>Initialize in Disk Management: Right-click → Initialize → GPT → Create partition</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="software">Software Issues</h2>
+
+        <h3>Issue: Windows Update Failure</h3>
+        <p><strong>Symptoms:</strong> Update stalls at X%, error codes, boot loop after update</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Note error code (e.g., 0x80070002, 0x800f0922)</li>
+            <li>Run Windows Update Troubleshooter: Settings → Troubleshoot → Windows Update</li>
+            <li>Clear update cache: Stop Windows Update service → Delete C:\Windows\SoftwareDistribution → Restart service</li>
+            <li>Check disk space (updates need 10-20 GB free)</li>
+            <li>Disable antivirus temporarily (can interfere with updates)</li>
+            <li>Perform DISM health check: DISM /Online /Cleanup-Image /RestoreHealth</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Insufficient disk space</li>
+            <li>Corrupted update cache</li>
+            <li>Third-party software conflict (antivirus)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Free space, clear cache, retry</li>
+            <li>If persistent: Download update manually from Microsoft Update Catalog</li>
+        </ul>
+
+        <h3>Issue: Application Crashes</h3>
+        <p><strong>Symptoms:</strong> Specific program closes unexpectedly, error message or silent crash</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Check Event Viewer: Windows Logs → Application → Look for Error entries matching crash time</li>
+            <li>Note faulting module (e.g., ntdll.dll, application.exe)</li>
+            <li>Reproduce crash: Note exact steps leading to failure</li>
+            <li>Test in safe mode: Win+R → msconfig → Boot → Safe boot → Restart</li>
+            <li>Disable extensions/plugins (e.g., VS Code extensions)</li>
+            <li>Reinstall application: Uninstall → Reboot → Fresh install</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Corrupted installation files</li>
+            <li>Incompatible plugin/extension</li>
+            <li>Outdated application version</li>
+            <li>Insufficient RAM (application exceeds available memory)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Update to latest version</li>
+            <li>Disable problematic extensions</li>
+            <li>Increase virtual memory if RAM limited</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="network">Network Issues</h2>
+
+        <h3>Issue: No Internet Connection</h3>
+        <p><strong>Symptoms:</strong> "No internet" icon, websites won't load, but local network accessible</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Verify other devices: Do phones/other PCs have internet?</li>
+            <li>If all devices affected: ISP outage or modem issue</li>
+            <li>If single device: Network adapter problem</li>
+            <li>Ping gateway: cmd → ping 192.168.1.1 (should respond)</li>
+            <li>Ping external: ping 8.8.8.8 (Google DNS)</li>
+            <li>If gateway OK but external fails: DNS or routing issue</li>
+            <li>Flush DNS: ipconfig /flushdns</li>
+            <li>Renew DHCP: ipconfig /release → ipconfig /renew</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>ISP outage (check ISP status page)</li>
+            <li>Modem needs restart</li>
+            <li>DNS server down (8.8.8.8 very reliable, unlikely)</li>
+            <li>Network adapter driver issue</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Restart modem/router (power cycle 30 seconds)</li>
+            <li>Update network driver: Device Manager → Network adapters → Update</li>
+            <li>Change DNS: Network settings → Manual DNS → 8.8.8.8, 8.8.4.4</li>
+        </ul>
+
+        <h3>Issue: Slow WiFi Speeds</h3>
+        <p><strong>Symptoms:</strong> WiFi slower than Ethernet, buffering videos, high latency</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Speed test: speedtest.net (compare WiFi vs. Ethernet on same device)</li>
+            <li>Expected speeds: 300-600 Mbps on 5 GHz WiFi 6, 1000 Mbps Ethernet</li>
+            <li>Check signal strength: UniFi Controller → Clients → Signal (should be &gt;-65 dBm)</li>
+            <li>Identify interference: WiFi Analyzer app (check channel congestion)</li>
+            <li>Verify band: Device connected to 5 GHz (not 2.4 GHz)?</li>
+            <li>Test proximity: Move closer to AP, retest</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Distance from AP (signal degrades through walls)</li>
+            <li>Channel congestion (neighbors' WiFi on same channel)</li>
+            <li>Device on 2.4 GHz (slower than 5 GHz)</li>
+            <li>Too many connected clients (U6 Lite handles 50+ but performance degrades)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Move AP to central location</li>
+            <li>Change WiFi channel: UniFi → Settings → WiFi → Auto or manual channel selection</li>
+            <li>Enable band steering (forces 5 GHz for capable devices)</li>
+            <li>Add second AP if coverage inadequate</li>
+        </ul>
+
+        <h3>Issue: Cannot Access Shared Printer</h3>
+        <p><strong>Symptoms:</strong> Printer offline, print jobs stuck in queue, "Printer not found"</p>
+        <p><strong>Diagnostic Steps:</strong></p>
+        <ol>
+            <li>Verify printer online: Check printer control panel (should show "Ready")</li>
+            <li>Ping printer: cmd → ping 192.168.1.30 (should respond)</li>
+            <li>If no response: Check Ethernet cable, printer network settings</li>
+            <li>Print configuration page: Printer → Setup → Reports → Network Config</li>
+            <li>Verify IP address matches (should be 192.168.1.30)</li>
+            <li>If DHCP changed IP: Update static reservation in UniFi</li>
+            <li>Reinstall printer driver: Devices → Printers → Remove → Add (network printer)</li>
+        </ol>
+        <p><strong>Common Causes:</strong></p>
+        <ul>
+            <li>Printer powered off</li>
+            <li>Network cable unplugged</li>
+            <li>IP address changed (DHCP lease expired, no static reservation)</li>
+            <li>Print spooler service stopped (Windows)</li>
+        </ul>
+        <p><strong>Resolution:</strong></p>
+        <ul>
+            <li>Ensure static IP: UniFi → Client → Printer → Fixed IP 192.168.1.30</li>
+            <li>Restart print spooler: services.msc → Print Spooler → Restart</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="escalation">Escalation Procedure</h2>
+
+        <h3>Level 1: Self-Service (User Attempts)</h3>
+        <p><strong>Time Limit:</strong> 15 minutes</p>
+        <p><strong>Actions:</strong></p>
+        <ul>
+            <li>Restart application</li>
+            <li>Reboot computer</li>
+            <li>Check cables/connections</li>
+            <li>Consult this troubleshooting guide</li>
+        </ul>
+        <p><strong>Escalate if:</strong> Problem persists after restart</p>
+
+        <h3>Level 2: IT Support (Technical Lead)</h3>
+        <p><strong>Time Limit:</strong> 1 hour</p>
+        <p><strong>Actions:</strong></p>
+        <ul>
+            <li>Remote assistance (if network accessible)</li>
+            <li>Advanced diagnostics (Event Viewer, logs)</li>
+            <li>Software reinstallation</li>
+            <li>Driver updates</li>
+            <li>Hardware reseating (RAM, GPU, cables)</li>
+        </ul>
+        <p><strong>Escalate if:</strong> Requires hardware replacement or expertise beyond scope</p>
+
+        <h3>Level 3: External Support (Vendor/Consultant)</h3>
+        <p><strong>Time Limit:</strong> 4 hours</p>
+        <p><strong>Actions:</strong></p>
+        <ul>
+            <li>Contact hardware vendor (RMA process)</li>
+            <li>Engage external IT consultant</li>
+            <li>Manufacturer technical support</li>
+        </ul>
+        <p><strong>When to Escalate:</strong></p>
+        <ul>
+            <li>Hardware failure confirmed (needs RMA)</li>
+            <li>Complex software issue beyond internal expertise</li>
+            <li>Security incident requiring forensics</li>
+            <li>Critical system down affecting entire team</li>
+        </ul>
+
+        <h3>Escalation Contacts:</h3>
+        <ul>
+            <li><strong>Internal Tech Lead:</strong> [Name], [Phone], [Email]</li>
+            <li><strong>Hardware Vendor:</strong> Scan Computers 0871 472 4747, rma@scan.co.uk</li>
+            <li><strong>UniFi Support:</strong> https://help.ui.com/</li>
+            <li><strong>Emergency IT Consultant:</strong> [Local provider if engaged]</li>
+        </ul>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_h.html">← Previous: Appendix H (Security)</a> | 
+            <a href="appendix_j.html">Next: Appendix J (OS Documentation) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

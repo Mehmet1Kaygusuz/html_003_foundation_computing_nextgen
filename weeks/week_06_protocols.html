@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Week 6: Network Protocols and Services - DHCP, DNS, HTTP/HTTPS, SSH, Email configuration">
+    <meta name="keywords" content="Network Protocols, DHCP, DNS, SSH, HTTPS, Email, NTP, Firewall">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Week 6: Network Protocols and Services | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#weekly-tasks">Weekly Tasks</a> &gt; Week 6: Network Protocols and Services</small></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (TOP) -->
+    <nav>
+        <p>
+            <a href="week_05_networking.html">← Previous: Week 5 (Networking)</a> | 
+            <a href="week_07_project_management.html">Next: Week 7 (Project Management) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#objective">📌 Objective</a></li>
+            <li><a href="#research">🔍 Research</a></li>
+            <li><a href="#analysis">📊 Analysis</a></li>
+            <li><a href="#decisions">✅ Decisions</a></li>
+            <li><a href="#budget">💰 Budget</a></li>
+            <li><a href="#evidence">📸 Evidence</a></li>
+            <li><a href="#written-commentary">✍️ Written Commentary</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Week 6: Network Protocols and Services</h1>
+
+        <h2 id="objective">📌 Objective</h2>
+        <p>To configure essential network protocols and services that enable automatic device configuration, secure communication, efficient data transfer, and reliable network operations for NextGen TechWorks' development environment.</p>
+
+        <h3>Key Goals:</h3>
+        <ul>
+            <li>Implement DHCP for automatic IP address assignment</li>
+            <li>Configure DNS for domain name resolution</li>
+            <li>Establish security protocols (HTTPS, SSH, SFTP)</li>
+            <li>Define firewall rules for network security</li>
+            <li>Configure time synchronization across all devices</li>
+            <li>Document network services and their purposes</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="research">🔍 Research</h2>
+
+        <h3>Network Protocol Requirements:</h3>
+
+        <h4>Essential Protocols for Software Development:</h4>
+        <ul>
+            <li>DHCP: Automatic IP configuration for workstations and WiFi devices</li>
+            <li>DNS: Domain name resolution for internet access</li>
+            <li>HTTP/HTTPS: Web traffic for development and browsing</li>
+            <li>SSH: Secure remote access to cloud servers</li>
+            <li>Git over SSH: Version control access to GitHub/GitLab</li>
+            <li>SMTP/IMAP: Email communication</li>
+            <li>NTP: Network time synchronization</li>
+        </ul>
+
+        <h4>Protocol Security Considerations:</h4>
+        <ul>
+            <li>Encrypted vs unencrypted protocols</li>
+            <li>Port security and firewall rules</li>
+            <li>Internal vs external service dependencies</li>
+            <li>Authentication mechanisms</li>
+        </ul>
+
+        <h4>Service Configuration:</h4>
+        <ul>
+            <li>Built-in services (UDM-provided)</li>
+            <li>External services (cloud-based)</li>
+            <li>Port assignments and standard conventions</li>
+            <li>VLAN considerations for guest network isolation</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="analysis">📊 Analysis</h2>
+
+        <h3>Network Protocols and Services Analysis:</h3>
+
+        <h4>DHCP (Dynamic Host Configuration Protocol):</h4>
+        <table border="1">
+            <tr>
+                <th>Aspect</th>
+                <th>Configuration</th>
+                <th>Justification</th>
+            </tr>
+            <tr>
+                <td>Server</td>
+                <td>UniFi Dream Machine (built-in)</td>
+                <td>Centralized, automatic</td>
+            </tr>
+            <tr>
+                <td>IP Range (Workstations)</td>
+                <td>192.168.1.10-19</td>
+                <td>Reserved range, predictable</td>
+            </tr>
+            <tr>
+                <td>IP Range (WiFi)</td>
+                <td>192.168.1.100-199</td>
+                <td>Large pool for mobile devices</td>
+            </tr>
+            <tr>
+                <td>IP Range (Printers)</td>
+                <td>192.168.1.30-39 (static)</td>
+                <td>Fixed addresses for reliability</td>
+            </tr>
+            <tr>
+                <td>Lease Time</td>
+                <td>24 hours</td>
+                <td>Balance between flexibility and stability</td>
+            </tr>
+            <tr>
+                <td>Gateway</td>
+                <td>192.168.1.1</td>
+                <td>UDM router address</td>
+            </tr>
+            <tr>
+                <td>DNS Servers</td>
+                <td>8.8.8.8, 8.8.4.4</td>
+                <td>Google DNS for reliability</td>
+            </tr>
+        </table>
+        <p><strong>Advantages:</strong> Eliminates manual IP configuration, reduces errors, simplifies device addition, central management.</p>
+
+        <h4>DNS (Domain Name System):</h4>
+        <table border="1">
+            <tr>
+                <th>Option</th>
+                <th>Provider</th>
+                <th>Speed</th>
+                <th>Privacy</th>
+                <th>Reliability</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>ISP DNS</td>
+                <td>Varies</td>
+                <td>Medium</td>
+                <td>Poor</td>
+                <td>Medium</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Google DNS</td>
+                <td>8.8.8.8</td>
+                <td>Fast</td>
+                <td>Medium</td>
+                <td>Excellent</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Cloudflare</td>
+                <td>1.1.1.1</td>
+                <td>Fast</td>
+                <td>Good</td>
+                <td>Excellent</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Quad9</td>
+                <td>9.9.9.9</td>
+                <td>Fast</td>
+                <td>Excellent</td>
+                <td>Good</td>
+                <td>❌</td>
+            </tr>
+        </table>
+        <p><strong>Decision:</strong> Google DNS (8.8.8.8, 8.8.4.4) selected for proven reliability and speed. Alternative: Cloudflare DNS (1.1.1.1) offers better privacy if preferred.</p>
+
+        <h4>Protocol Security Comparison:</h4>
+        <table border="1">
+            <tr>
+                <th>Protocol</th>
+                <th>Encrypted</th>
+                <th>Port</th>
+                <th>Use Case</th>
+                <th>Allowed</th>
+            </tr>
+            <tr>
+                <td>HTTP</td>
+                <td>No</td>
+                <td>80</td>
+                <td>Local dev only</td>
+                <td>Internal only</td>
+            </tr>
+            <tr>
+                <td>HTTPS</td>
+                <td>Yes (TLS)</td>
+                <td>443</td>
+                <td>All web traffic</td>
+                <td>Yes ✅</td>
+            </tr>
+            <tr>
+                <td>FTP</td>
+                <td>No</td>
+                <td>21</td>
+                <td>File transfer</td>
+                <td>No ❌</td>
+            </tr>
+            <tr>
+                <td>SFTP</td>
+                <td>Yes (SSH)</td>
+                <td>22</td>
+                <td>Secure file transfer</td>
+                <td>Yes ✅</td>
+            </tr>
+            <tr>
+                <td>Telnet</td>
+                <td>No</td>
+                <td>23</td>
+                <td>Remote access</td>
+                <td>No ❌</td>
+            </tr>
+            <tr>
+                <td>SSH</td>
+                <td>Yes</td>
+                <td>22</td>
+                <td>Secure remote access</td>
+                <td>Yes ✅</td>
+            </tr>
+            <tr>
+                <td>SMTP</td>
+                <td>Optional (TLS)</td>
+                <td>587</td>
+                <td>Email sending</td>
+                <td>Yes (TLS) ✅</td>
+            </tr>
+            <tr>
+                <td>IMAP</td>
+                <td>Yes (TLS)</td>
+                <td>993</td>
+                <td>Email receiving</td>
+                <td>Yes ✅</td>
+            </tr>
+        </table>
+        <p><strong>Conclusion:</strong> Only encrypted protocols allowed for external communication. Unencrypted protocols blocked or restricted to local development.</p>
+
+        <h4>Email Service Options:</h4>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Type</th>
+                <th>Cost</th>
+                <th>Features</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Self-hosted</td>
+                <td>On-premise</td>
+                <td>£0 setup + maintenance</td>
+                <td>Full control, complex</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Google Workspace</td>
+                <td>Cloud</td>
+                <td>£4.60/user/month</td>
+                <td>Gmail, Drive, Docs</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Microsoft 365</td>
+                <td>Cloud</td>
+                <td>£4.60/user/month</td>
+                <td>Outlook, OneDrive, Office</td>
+                <td>✅</td>
+            </tr>
+        </table>
+        <p><strong>Decision:</strong> External cloud email service (Google Workspace or Microsoft 365) recommended. Self-hosted email servers require significant maintenance, security configuration, and spam management—not cost-effective for small team.</p>
+
+        <h4>Firewall Rule Configuration:</h4>
+        <table border="1">
+            <tr>
+                <th>Direction</th>
+                <th>Protocol</th>
+                <th>Port</th>
+                <th>Source</th>
+                <th>Destination</th>
+                <th>Action</th>
+                <th>Reason</th>
+            </tr>
+            <tr>
+                <td>Outbound</td>
+                <td>HTTP/HTTPS</td>
+                <td>80/443</td>
+                <td>Internal</td>
+                <td>Internet</td>
+                <td>Allow</td>
+                <td>Web access</td>
+            </tr>
+            <tr>
+                <td>Outbound</td>
+                <td>SSH</td>
+                <td>22</td>
+                <td>Internal</td>
+                <td>Internet</td>
+                <td>Allow</td>
+                <td>Server management</td>
+            </tr>
+            <tr>
+                <td>Outbound</td>
+                <td>Git (SSH)</td>
+                <td>22</td>
+                <td>Internal</td>
+                <td>GitHub</td>
+                <td>Allow</td>
+                <td>Version control</td>
+            </tr>
+            <tr>
+                <td>Outbound</td>
+                <td>SMTP/IMAP</td>
+                <td>587/993</td>
+                <td>Internal</td>
+                <td>Email servers</td>
+                <td>Allow</td>
+                <td>Email</td>
+            </tr>
+            <tr>
+                <td>Outbound</td>
+                <td>NTP</td>
+                <td>123</td>
+                <td>Internal</td>
+                <td>NTP servers</td>
+                <td>Allow</td>
+                <td>Time sync</td>
+            </tr>
+            <tr>
+                <td>Outbound</td>
+                <td>DNS</td>
+                <td>53</td>
+                <td>Internal</td>
+                <td>DNS servers</td>
+                <td>Allow</td>
+                <td>Name resolution</td>
+            </tr>
+            <tr>
+                <td>Inbound</td>
+                <td>All</td>
+                <td>All</td>
+                <td>Internet</td>
+                <td>Internal</td>
+                <td>Deny</td>
+                <td>Security (default)</td>
+            </tr>
+            <tr>
+                <td>Internal</td>
+                <td>All</td>
+                <td>All</td>
+                <td>Guest VLAN</td>
+                <td>Internal VLAN</td>
+                <td>Deny</td>
+                <td>Isolation</td>
+            </tr>
+        </table>
+        <p><strong>Strategy:</strong> Default deny inbound, explicit allow outbound for required services, guest network isolation from internal resources.</p>
+
+        <hr>
+
+        <h2 id="decisions">✅ Decisions</h2>
+        <h3>Final Network Protocol Configuration:</h3>
+
+        <h4>1. DHCP Service (UniFi Dream Machine)</h4>
+        <ul>
+            <li>Enabled on primary network (192.168.1.0/24)</li>
+            <li>IP Pool: 192.168.1.10-19 (Workstations - 10 addresses)</li>
+            <li>IP Pool: 192.168.1.100-199 (WiFi devices - 100 addresses)</li>
+            <li>Static reservations: 192.168.1.30-39 (Printers/servers)</li>
+            <li>Lease time: 24 hours</li>
+            <li>Gateway: 192.168.1.1 (UDM)</li>
+            <li>DNS servers: 8.8.8.8, 8.8.4.4 (Google DNS)</li>
+            <li>Domain name: nextgentech.local (internal)</li>
+        </ul>
+
+        <h4>2. DNS Configuration</h4>
+        <ul>
+            <li>Primary DNS: 8.8.8.8 (Google Public DNS)</li>
+            <li>Secondary DNS: 8.8.4.4 (Google Public DNS backup)</li>
+            <li>Configured in DHCP settings, automatically distributed</li>
+            <li>Fast resolution, 99.99% uptime, global Anycast network</li>
+            <li>Alternative option: 1.1.1.1 (Cloudflare) for privacy focus</li>
+        </ul>
+
+        <h4>3. Web Protocols (HTTP/HTTPS)</h4>
+        <ul>
+            <li>HTTPS (443): Allowed outbound for all internet browsing</li>
+            <li>HTTP (80): Allowed outbound, redirects to HTTPS when available</li>
+            <li>Local development: HTTP on custom ports (3000, 5000, 8000, etc.)</li>
+            <li>Internal policy: HTTPS required for all production deployments</li>
+            <li>SSL/TLS certificates: Let's Encrypt or commercial CA</li>
+        </ul>
+
+        <h4>4. Secure Shell (SSH)</h4>
+        <ul>
+            <li>Port: 22</li>
+            <li>Outbound allowed for:
+                <ul>
+                    <li>Cloud server management (AWS, DigitalOcean, etc.)</li>
+                    <li>Git operations (GitHub, GitLab, Bitbucket)</li>
+                    <li>SFTP file transfers</li>
+                </ul>
+            </li>
+            <li>Inbound SSH: Blocked (workstations not exposed)</li>
+            <li>Key-based authentication required (no password auth)</li>
+        </ul>
+
+        <h4>5. Email Protocols (External Service)</h4>
+        <ul>
+            <li>Service: Google Workspace (recommended) or Microsoft 365</li>
+            <li>SMTP: Port 587 (TLS encryption)</li>
+            <li>IMAP: Port 993 (SSL/TLS encryption)</li>
+            <li>POP3: Not used (IMAP preferred for multi-device sync)</li>
+            <li>Outbound email ports allowed through firewall</li>
+            <li>Configuration: Automatic via email client OAuth2</li>
+        </ul>
+
+        <h4>6. Version Control (Git over SSH)</h4>
+        <ul>
+            <li>Protocol: Git over SSH (port 22)</li>
+            <li>Services: GitHub, GitLab (external, cloud-hosted)</li>
+            <li>Authentication: SSH keys per developer</li>
+            <li>Outbound SSH to git servers allowed</li>
+            <li>No self-hosted Git server (unnecessary for 5-person team)</li>
+        </ul>
+
+        <h4>7. Network Time Protocol (NTP)</h4>
+        <ul>
+            <li>NTP servers: pool.ntp.org (default) or time.google.com</li>
+            <li>Automatic configuration via UDM</li>
+            <li>All devices sync to UDM's time</li>
+            <li>Critical for: Log correlation, SSL certificate validation, authentication tokens, build timestamps</li>
+        </ul>
+
+        <h4>8. Firewall Configuration (UDM)</h4>
+        <ul>
+            <li>Default policy: Deny all inbound from internet</li>
+            <li>Explicit allow rules for outbound services:
+                <ul>
+                    <li>DNS (53): All devices to 8.8.8.8</li>
+                    <li>HTTP/HTTPS (80/443): All devices to internet</li>
+                    <li>SSH (22): Workstations to cloud servers</li>
+                    <li>SMTP (587): All devices to email servers</li>
+                    <li>IMAP (993): All devices to email servers</li>
+                    <li>NTP (123): All devices to time servers</li>
+                </ul>
+            </li>
+            <li>Guest network isolation:
+                <ul>
+                    <li>Guest VLAN (192.168.2.0/24)</li>
+                    <li>Internet access only, no internal resource access</li>
+                    <li>Separate SSID: "NextGen-Guest"</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h4>9. Network Services Summary Table:</h4>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Port</th>
+                <th>Provided By</th>
+                <th>Purpose</th>
+            </tr>
+            <tr>
+                <td>DHCP</td>
+                <td>67/68</td>
+                <td>UDM</td>
+                <td>Automatic IP assignment</td>
+            </tr>
+            <tr>
+                <td>DNS</td>
+                <td>53</td>
+                <td>Google (8.8.8.8)</td>
+                <td>Domain name resolution</td>
+            </tr>
+            <tr>
+                <td>HTTP</td>
+                <td>80</td>
+                <td>External web servers</td>
+                <td>Web access (redirects to HTTPS)</td>
+            </tr>
+            <tr>
+                <td>HTTPS</td>
+                <td>443</td>
+                <td>External web servers</td>
+                <td>Secure web access</td>
+            </tr>
+            <tr>
+                <td>SSH</td>
+                <td>22</td>
+                <td>Cloud servers</td>
+                <td>Remote server management</td>
+            </tr>
+            <tr>
+                <td>SFTP</td>
+                <td>22</td>
+                <td>Cloud servers</td>
+                <td>Secure file transfer</td>
+            </tr>
+            <tr>
+                <td>SMTP</td>
+                <td>587</td>
+                <td>Google Workspace</td>
+                <td>Email sending</td>
+            </tr>
+            <tr>
+                <td>IMAP</td>
+                <td>993</td>
+                <td>Google Workspace</td>
+                <td>Email receiving</td>
+            </tr>
+            <tr>
+                <td>NTP</td>
+                <td>123</td>
+                <td>pool.ntp.org</td>
+                <td>Time synchronization</td>
+            </tr>
+            <tr>
+                <td>Git (SSH)</td>
+                <td>22</td>
+                <td>GitHub/GitLab</td>
+                <td>Version control</td>
+            </tr>
+        </table>
+
+        <p><strong>Total Investment:</strong> £0 (Configuration only, no hardware)</p>
+
+        <hr>
+
+        <h2 id="budget">💰 Budget</h2>
+        <table border="1">
+            <tr>
+                <th>Component</th>
+                <th>Configuration</th>
+                <th>Cost</th>
+                <th>Justification</th>
+            </tr>
+            <tr>
+                <td>DHCP Service</td>
+                <td>Built into UDM</td>
+                <td>£0</td>
+                <td>Included with router</td>
+            </tr>
+            <tr>
+                <td>DNS Service</td>
+                <td>Google DNS (external)</td>
+                <td>£0</td>
+                <td>Free public service</td>
+            </tr>
+            <tr>
+                <td>Email Service*</td>
+                <td>Google Workspace (recommended)</td>
+                <td>£23/month**</td>
+                <td>External cloud service</td>
+            </tr>
+            <tr>
+                <td>NTP Service</td>
+                <td>pool.ntp.org (external)</td>
+                <td>£0</td>
+                <td>Free public service</td>
+            </tr>
+            <tr>
+                <td>Firewall Rules</td>
+                <td>UDM configuration</td>
+                <td>£0</td>
+                <td>Included with router</td>
+            </tr>
+            <tr>
+                <td colspan="2"><strong>TOTAL</strong></td>
+                <td><strong>£0*</strong></td>
+                <td>No additional hardware required</td>
+            </tr>
+        </table>
+
+        <p><strong>*</strong> Email service not included in infrastructure budget (operational expense)</p>
+        <p><strong>**</strong> £4.60/user/month × 5 users = £23/month (separate from infrastructure budget)</p>
+
+        <hr>
+
+        <h2 id="evidence">📸 Evidence</h2>
+
+        <p><strong>[To be added with verified links and current pricing - February 2026]</strong></p>
+
+        <hr>
+
+        <h2 id="written-commentary">✍️ Written Commentary</h2>
+
+        <h3>Week 6: Network Protocols and Services</h3>
+
+        <h4>Objective</h4>
+        <p>The objective was to configure essential network protocols and services that enable automatic device configuration, secure communication, efficient data transfer, and reliable network operations for NextGen TechWorks' development environment.</p>
+
+        <h4>Methodology</h4>
+        <p>Protocol configuration focused on identifying required network services for software development operations, selecting appropriate protocols based on security and efficiency, configuring built-in UniFi Dream Machine services, and defining firewall rules for network security. Research included RFC standards for common protocols (IETF, 2025), network security best practices, comparison of DNS providers (Google, Cloudflare, Quad9), and industry recommendations for small business network configuration.</p>
+
+        <h4>Analysis and Protocol Configuration</h4>
+
+        <p><strong>DHCP Implementation</strong></p>
+        <p>Dynamic Host Configuration Protocol (DHCP) eliminates manual IP address configuration, a critical efficiency improvement for managing multiple devices. The UniFi Dream Machine's built-in DHCP server was configured with distinct IP ranges for different device types: workstations (192.168.1.10-19), WiFi devices (192.168.1.100-199), and static reservations for printers and servers (192.168.1.30-39). This segmentation provides several benefits: IP addresses immediately identify device type during troubleshooting, firewall rules can target specific device ranges, and the organizational structure scales cleanly as devices are added.</p>
+
+        <p>The 24-hour lease time balances two competing needs: short enough that released addresses return to the pool reasonably quickly (if a device is removed or replaced), yet long enough that devices maintain consistent addresses across daily shutdowns and restarts. Devices that power off overnight and restart the next morning will typically receive the same IP address, simplifying log correlation and troubleshooting while avoiding the administrative overhead of configuring static addresses for every device.</p>
+
+        <p><strong>DNS Service Selection</strong></p>
+        <p>Domain Name System configuration required choosing between self-hosted DNS, ISP-provided DNS, or public DNS services. Self-hosted DNS was immediately rejected as providing no benefit for a small office with no custom internal domains requiring resolution. ISP-provided DNS typically offers adequate performance but suffers from inconsistent reliability and potential privacy concerns as DNS queries reveal browsing patterns.</p>
+
+        <p>Google Public DNS (8.8.8.8 and 8.8.4.4) was selected based on proven track record of reliability (99.99% uptime), global Anycast network providing low-latency responses regardless of office location, and DNSSEC validation protecting against DNS spoofing attacks. Alternative providers like Cloudflare DNS (1.1.1.1) offer comparable performance with stronger privacy commitments, making either choice appropriate depending on organizational priorities. The configuration is applied via DHCP settings, ensuring all devices automatically receive correct DNS server addresses without manual intervention.</p>
+
+        <p><strong>Web Protocol Security</strong></p>
+        <p>HTTP and HTTPS protocols enable web browsing and access to web-based development tools. Modern security practices dictate HTTPS (encrypted via TLS) as mandatory for all production systems; however, local development environments commonly use unencrypted HTTP on non-standard ports (3000, 8000, 5000) as certificate configuration adds complexity to rapid iteration workflows. The firewall configuration allows outbound HTTP and HTTPS traffic while blocking inbound web traffic—appropriate for client devices but not servers exposed to the internet.</p>
+
+        <p>For production deployments, organizational policy should mandate HTTPS with certificates from trusted Certificate Authorities (Let's Encrypt for automated free certificates, or commercial CAs for paid options with extended validation). This protects sensitive data in transit and ensures browsers do not display security warnings to users.</p>
+
+        <p><strong>Secure Shell (SSH) Protocol</strong></p>
+        <p>SSH provides encrypted remote access to servers and secure transport for Git operations and file transfers (SFTP). Software development teams require SSH for multiple purposes: managing cloud infrastructure (AWS EC2 instances, DigitalOcean droplets, etc.), accessing remote development servers, and authenticating to version control systems (GitHub, GitLab). The firewall allows outbound SSH connections while blocking inbound SSH—appropriate for workstations that initiate connections but should not accept remote login attempts.</p>
+
+        <p>Security best practices dictate key-based authentication rather than passwords. Each developer should generate an SSH key pair (using RSA 4096-bit or Ed25519), protecting the private key with a passphrase, and registering the public key with relevant services (GitHub, cloud providers). This approach eliminates password-guessing attacks while providing convenient authentication through SSH agent.</p>
+
+        <p><strong>Email Protocol Configuration</strong></p>
+        <p>Email communication requires SMTP (Simple Mail Transfer Protocol) for sending and IMAP (Internet Message Access Protocol) for receiving. The analysis compared self-hosted email servers against cloud services. Self-hosted email requires significant expertise and ongoing maintenance: configuring SPF, DKIM, and DMARC records to prevent messages being marked as spam; maintaining mail server security against constant attack attempts; managing spam filtering; and ensuring high availability. For a five-person development team, this represents poor allocation of technical resources.</p>
+
+        <p>Cloud email services (Google Workspace at £4.60/user/month or Microsoft 365 at comparable pricing) provide professional email with minimal administrative overhead. These services include spam filtering, virus scanning, large mailbox storage, mobile device sync, and guaranteed uptime SLAs. The firewall configuration allows outbound SMTP (port 587 with TLS encryption) and IMAP (port 993 with SSL/TLS encryption) to cloud email providers. Modern email clients configure automatically via OAuth2 authentication, requiring minimal user technical knowledge.</p>
+
+        <p><strong>Version Control Access</strong></p>
+        <p>Git version control systems typically operate over SSH (port 22) for authenticated access to remote repositories. NextGen TechWorks developers require access to cloud-hosted Git services (GitHub, GitLab, Bitbucket) for collaboration and code backup. These services provide repository hosting, issue tracking, pull request workflows, and CI/CD integration—features that would require substantial infrastructure investment to self-host (GitLab self-hosted requires dedicated server, regular updates, backup procedures).</p>
+
+        <p>The firewall allows outbound SSH to Git service providers. Authentication uses the same SSH keys configured for server access, providing unified credential management. Repository URLs use SSH format (git@github.com:username/repo.git) rather than HTTPS, enabling key-based authentication without repeated password entry. This workflow supports multiple daily git operations (push, pull, clone) without friction.</p>
+
+        <p><strong>Network Time Protocol Synchronization</strong></p>
+        <p>Accurate timekeeping across all network devices is critical for several reasons: log files from multiple systems must have synchronized timestamps for correlation during troubleshooting; SSL/TLS certificates have validity periods that require accurate clocks to validate; authentication tokens often include time-based expiration; and build systems may use timestamps for determining compilation dependencies. The UniFi Dream Machine automatically synchronizes its clock with internet NTP servers (pool.ntp.org or time.google.com) and serves as local NTP server for network devices. This ensures all workstations, printers, and network equipment maintain accurate time within milliseconds.</p>
+
+        <p><strong>Firewall Security Configuration</strong></p>
+        <p>The firewall implements a default-deny inbound policy, blocking all unsolicited connection attempts from the internet. This "whitelist" approach provides maximum security by requiring explicit permission for each allowed service rather than attempting to enumerate all potential threats. Outbound connections are explicitly allowed for required services: DNS (53), HTTP/HTTPS (80/443), SSH (22), email (587/993), and NTP (123). This configuration permits normal business operations while preventing malware from establishing command-and-control connections on unexpected ports.</p>
+
+        <p>Guest network isolation through VLAN configuration prevents visitor devices from accessing internal resources. A separate IP range (192.168.2.0/24) and SSID ("NextGen-Guest") provide internet access without allowing connections to workstations, file shares, or internal servers. This protects intellectual property and sensitive data when clients or contractors visit the office.</p>
+
+        <p><strong>Real-World Application</strong></p>
+        <p>These protocol configurations directly enable daily development workflows. DHCP eliminates time spent configuring IP addresses when devices are added or moved. DNS resolution allows seamless access to cloud services, documentation, and web-based tools. SSH access supports server management and Git operations. Email integration facilitates team communication and client correspondence. Time synchronization ensures log accuracy and certificate validity. Firewall rules protect against external threats while allowing required business communication.</p>
+
+        <p><strong>Budget Planning</strong></p>
+        <p>Week 6 required no additional hardware investment, as all configured services utilize built-in UniFi Dream Machine capabilities or free external services. The only ongoing cost is optional cloud email service (Google Workspace or Microsoft 365 at approximately £23/month for five users), which is typically budgeted as operational expense rather than infrastructure capital expense. This demonstrates the value of investing in professional network equipment (Week 5's UDM at £300) that includes comprehensive protocol support and management capabilities.</p>
+
+        <h4>Conclusion</h4>
+        <p>Week 6's network protocol configuration establishes the software layer enabling NextGen TechWorks' network infrastructure to support business operations. The combination of automatic device configuration, secure communication protocols, and appropriate firewall rules creates a foundation for reliable and secure network services supporting software development workflows.</p>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <a href="week_05_networking.html">← Previous: Week 5 (Networking)</a> | 
+            <a href="week_07_project_management.html">Next: Week 7 (Project Management) →</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

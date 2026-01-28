@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Appendix H: Security Framework">
+    <meta name="keywords" content="Security Framework, Risk Assessment, Security Controls, Security Policies, Backup Strategy">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Appendix H: Security Framework | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#appendices">Appendices</a> &gt; Appendix H: Security Framework</small></p>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_g.html">← Previous: Appendix G (Project Management)</a> | 
+            <a href="appendix_i.html">Next: Appendix I (Troubleshooting) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#risk-matrix">Risk Assessment Matrix</a></li>
+            <li><a href="#controls">Security Controls Inventory</a></li>
+            <li><a href="#policies">Security Policies</a></li>
+            <li><a href="#incident">Incident Response Plan</a></li>
+            <li><a href="#backup">Backup Strategy Documentation</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Appendix H: Security Framework</h1>
+
+        <h2 id="risk-matrix">Risk Assessment Matrix</h2>
+
+        <table border="1">
+            <tr>
+                <th>Threat</th>
+                <th>Likelihood</th>
+                <th>Impact</th>
+                <th>Risk Score</th>
+                <th>Current Controls</th>
+                <th>Residual Risk</th>
+            </tr>
+            <tr>
+                <td>Malware/Ransomware</td>
+                <td>High (70%)</td>
+                <td>Critical (9)</td>
+                <td>9/10</td>
+                <td>Windows Defender, 3-2-1 backup, UDM IDS/IPS, user training</td>
+                <td>Medium (4/10)</td>
+            </tr>
+            <tr>
+                <td>Phishing Attacks</td>
+                <td>Very High (80%)</td>
+                <td>High (7)</td>
+                <td>8/10</td>
+                <td>Email filtering, 2FA, security awareness</td>
+                <td>Medium (4/10)</td>
+            </tr>
+            <tr>
+                <td>Data Loss (Hardware)</td>
+                <td>Medium (40%)</td>
+                <td>Critical (10)</td>
+                <td>7/10</td>
+                <td>Dual SSD redundancy, cloud backup, UPS</td>
+                <td>Low (2/10)</td>
+            </tr>
+            <tr>
+                <td>Physical Theft</td>
+                <td>Low (20%)</td>
+                <td>High (8)</td>
+                <td>5/10</td>
+                <td>Laptop locks, full-disk encryption, Find My Device</td>
+                <td>Low (2/10)</td>
+            </tr>
+            <tr>
+                <td>Insider Threat</td>
+                <td>Very Low (10%)</td>
+                <td>High (8)</td>
+                <td>3/10</td>
+                <td>Least privilege, audit logging, background checks</td>
+                <td>Low (1/10)</td>
+            </tr>
+            <tr>
+                <td>DDoS Attack</td>
+                <td>Low (15%)</td>
+                <td>Medium (5)</td>
+                <td>3/10</td>
+                <td>ISP filtering, UDM firewall</td>
+                <td>Low (1/10)</td>
+            </tr>
+            <tr>
+                <td>Natural Disaster</td>
+                <td>Very Low (5%)</td>
+                <td>Critical (9)</td>
+                <td>4/10</td>
+                <td>Cloud backup (offsite), UPS (power), insurance</td>
+                <td>Very Low (1/10)</td>
+            </tr>
+            <tr>
+                <td>Zero-Day Exploit</td>
+                <td>Medium (30%)</td>
+                <td>High (7)</td>
+                <td>5/10</td>
+                <td>Regular updates, UDM IPS, network segmentation</td>
+                <td>Medium (3/10)</td>
+            </tr>
+        </table>
+
+        <p><strong>Risk Score Formula:</strong> (Likelihood % ÷ 10) × Impact (1-10 scale)</p>
+        <p><strong>Residual Risk:</strong> Risk remaining after controls applied</p>
+
+        <hr>
+
+        <h2 id="controls">Security Controls Inventory</h2>
+
+        <h3>1. Network Security (Layer 1)</h3>
+        <table border="1">
+            <tr>
+                <th>Control</th>
+                <th>Type</th>
+                <th>Implementation</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Stateful Firewall</td>
+                <td>Preventive</td>
+                <td>UDM default-deny inbound</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>IDS/IPS</td>
+                <td>Detective/Preventive</td>
+                <td>UDM traffic monitoring</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>VLAN Segmentation</td>
+                <td>Preventive</td>
+                <td>Guest isolation (VLAN 2)</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>VPN Server</td>
+                <td>Preventive</td>
+                <td>L2TP/IPsec for remote access</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>WiFi Encryption</td>
+                <td>Preventive</td>
+                <td>WPA3 on both SSIDs</td>
+                <td>Active</td>
+            </tr>
+        </table>
+
+        <h3>2. Endpoint Security (Layer 2)</h3>
+        <table border="1">
+            <tr>
+                <th>Control</th>
+                <th>Type</th>
+                <th>Implementation</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Antivirus/Anti-malware</td>
+                <td>Preventive/Detective</td>
+                <td>Windows Defender (99.7% detection)</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>Full-Disk Encryption</td>
+                <td>Preventive</td>
+                <td>BitLocker (Windows), FileVault (macOS)</td>
+                <td>Enabled</td>
+            </tr>
+            <tr>
+                <td>OS Updates</td>
+                <td>Preventive</td>
+                <td>Windows Update auto, Ubuntu unattended-upgrades</td>
+                <td>Configured</td>
+            </tr>
+            <tr>
+                <td>Application Whitelisting</td>
+                <td>Preventive</td>
+                <td>(Future: AppLocker if needed)</td>
+                <td>Deferred</td>
+            </tr>
+            <tr>
+                <td>Screen Lock</td>
+                <td>Preventive</td>
+                <td>2-minute auto-lock, password required</td>
+                <td>Policy</td>
+            </tr>
+        </table>
+
+        <h3>3. Data Protection (Layer 3)</h3>
+        <table border="1">
+            <tr>
+                <th>Control</th>
+                <th>Type</th>
+                <th>Implementation</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Local Backup</td>
+                <td>Corrective</td>
+                <td>Daily incremental to secondary SSD</td>
+                <td>Automated</td>
+            </tr>
+            <tr>
+                <td>Cloud Backup</td>
+                <td>Corrective</td>
+                <td>Backblaze continuous (£6/PC/month)</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>3-2-1 Rule</td>
+                <td>Corrective</td>
+                <td>Primary SSD, Secondary SSD, Cloud</td>
+                <td>Implemented</td>
+            </tr>
+            <tr>
+                <td>Backup Testing</td>
+                <td>Detective</td>
+                <td>Monthly restore test</td>
+                <td>Scheduled</td>
+            </tr>
+            <tr>
+                <td>Data Classification</td>
+                <td>Administrative</td>
+                <td>(Future: formal labels)</td>
+                <td>Deferred</td>
+            </tr>
+        </table>
+
+        <h3>4. Access Control (Layer 4)</h3>
+        <table border="1">
+            <tr>
+                <th>Control</th>
+                <th>Type</th>
+                <th>Implementation</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>User Authentication</td>
+                <td>Preventive</td>
+                <td>Local accounts (not Microsoft accounts)</td>
+                <td>Configured</td>
+            </tr>
+            <tr>
+                <td>Password Policy</td>
+                <td>Preventive</td>
+                <td>12+ chars, complexity, unique per service</td>
+                <td>Documented</td>
+            </tr>
+            <tr>
+                <td>Two-Factor Authentication</td>
+                <td>Preventive</td>
+                <td>Mandatory for email, GitHub, cloud services</td>
+                <td>Enforced</td>
+            </tr>
+            <tr>
+                <td>Password Manager</td>
+                <td>Preventive</td>
+                <td>Bitwarden team vault (£10/year)</td>
+                <td>Deployed</td>
+            </tr>
+            <tr>
+                <td>Principle of Least Privilege</td>
+                <td>Preventive</td>
+                <td>Standard users, 2 admins only (CEO, Tech Lead)</td>
+                <td>Configured</td>
+            </tr>
+        </table>
+
+        <h3>5. Physical Security (Layer 5)</h3>
+        <table border="1">
+            <tr>
+                <th>Control</th>
+                <th>Type</th>
+                <th>Implementation</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Laptop Locks</td>
+                <td>Preventive</td>
+                <td>Kensington cable locks (£15 each × 5)</td>
+                <td>Installed</td>
+            </tr>
+            <tr>
+                <td>UPS (Power Protection)</td>
+                <td>Preventive</td>
+                <td>APC BX650 per workstation</td>
+                <td>Deployed</td>
+            </tr>
+            <tr>
+                <td>Secure Office</td>
+                <td>Preventive</td>
+                <td>Locked office building, key card access</td>
+                <td>Exists</td>
+            </tr>
+            <tr>
+                <td>Visitor Log</td>
+                <td>Detective</td>
+                <td>(Future if needed)</td>
+                <td>Deferred</td>
+            </tr>
+            <tr>
+                <td>Camera Surveillance</td>
+                <td>Detective</td>
+                <td>(Not implemented, low priority)</td>
+                <td>Not needed</td>
+            </tr>
+        </table>
+
+        <h3>6. Operational Security (Layer 6)</h3>
+        <table border="1">
+            <tr>
+                <th>Control</th>
+                <th>Type</th>
+                <th>Implementation</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Security Policies</td>
+                <td>Administrative</td>
+                <td>Acceptable Use, Password, Data Handling, Incident Response</td>
+                <td>Documented</td>
+            </tr>
+            <tr>
+                <td>Security Training</td>
+                <td>Preventive</td>
+                <td>Phishing simulations, social engineering awareness</td>
+                <td>Quarterly</td>
+            </tr>
+            <tr>
+                <td>Incident Response Plan</td>
+                <td>Corrective</td>
+                <td>Documented procedures, contact list</td>
+                <td>Ready</td>
+            </tr>
+            <tr>
+                <td>Audit Logging</td>
+                <td>Detective</td>
+                <td>Windows Event Viewer, UniFi logs (30-day retention)</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>Change Management</td>
+                <td>Preventive</td>
+                <td>Approve infrastructure changes, document</td>
+                <td>Process</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2 id="policies">Security Policies</h2>
+
+        <h3>Acceptable Use Policy (AUP)</h3>
+        <p><strong>Purpose:</strong> Define permitted uses of company IT resources</p>
+        <p><strong>Key Points:</strong></p>
+        <ul>
+            <li>Work devices for business use only</li>
+            <li>No illegal downloads (pirated software, media)</li>
+            <li>No visiting malicious websites (known by reputation or warning)</li>
+            <li>No sharing passwords or login credentials</li>
+            <li>Report suspicious emails to IT immediately</li>
+            <li>No installing unauthorized software without IT approval</li>
+            <li>BYOD devices must meet security requirements (screen lock, encryption)</li>
+            <li>Immediate reporting of lost/stolen devices</li>
+        </ul>
+        <p><strong>Consequences:</strong> Violation may result in disciplinary action, up to termination</p>
+
+        <h3>Password Policy</h3>
+        <p><strong>Requirements:</strong></p>
+        <ul>
+            <li><strong>Minimum length:</strong> 12 characters</li>
+            <li><strong>Complexity:</strong> Mix of uppercase, lowercase, numbers, symbols</li>
+            <li><strong>Uniqueness:</strong> No password reuse across different services</li>
+            <li><strong>Expiration:</strong> Not enforced (research shows frequent changes reduce security)</li>
+            <li><strong>Storage:</strong> Use Bitwarden password manager, never write down or email</li>
+        </ul>
+        <p><strong>Prohibited:</strong></p>
+        <ul>
+            <li>Dictionary words, names, dates</li>
+            <li>Common passwords (password123, Company2026, etc.)</li>
+            <li>Sharing passwords with colleagues</li>
+            <li>Using same password for work and personal accounts</li>
+        </ul>
+
+        <h3>Data Handling Policy</h3>
+        <p><strong>Data Classification:</strong></p>
+        <ul>
+            <li><strong>Public:</strong> Marketing materials, published documentation (no restrictions)</li>
+            <li><strong>Internal:</strong> General business info, internal emails (staff only)</li>
+            <li><strong>Confidential:</strong> Source code, client data, financials (need-to-know basis)</li>
+            <li><strong>Restricted:</strong> Passwords, encryption keys, legal docs (minimal access)</li>
+        </ul>
+        <p><strong>Handling Rules:</strong></p>
+        <ul>
+            <li><strong>Confidential data:</strong> Encrypted at rest (BitLocker), encrypted in transit (HTTPS, VPN)</li>
+            <li>No emailing unencrypted sensitive data</li>
+            <li>No storing sensitive data on personal devices (use BYOD work profile)</li>
+            <li>No sharing via public cloud services (Dropbox, Google Drive personal accounts)</li>
+            <li>Use company Google Workspace for business file sharing</li>
+            <li>Shred printed confidential documents (cross-cut shredder)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="incident">Incident Response Plan</h2>
+
+        <h3>Phase 1: Detection</h3>
+        <ul>
+            <li><strong>Who can report:</strong> Anyone (employees, automated alerts)</li>
+            <li><strong>How to report:</strong> Email security@nextgen.local or notify Tech Lead directly</li>
+            <li><strong>What to report:</strong> Suspected malware, phishing, unauthorized access, data loss, unusual system behavior</li>
+        </ul>
+
+        <h3>Phase 2: Containment</h3>
+        <p><strong>Immediate Actions (within 5 minutes):</strong></p>
+        <ul>
+            <li>Disconnect affected device from network (WiFi off, unplug Ethernet)</li>
+            <li>Do NOT turn off device (may lose forensic evidence in RAM)</li>
+            <li>Notify Technical Lead immediately</li>
+        </ul>
+        <p><strong>Short-term Containment (within 1 hour):</strong></p>
+        <ul>
+            <li>Isolate compromised accounts (reset passwords, revoke sessions)</li>
+            <li>Block malicious IPs at firewall if identified</li>
+            <li>Preserve evidence (disk image if possible, screenshots, logs)</li>
+        </ul>
+
+        <h3>Phase 3: Eradication</h3>
+        <ul>
+            <li>Identify root cause (malware strain, vulnerability exploited, phishing method)</li>
+            <li>Remove threat (malware removal, patch vulnerability, block sender)</li>
+            <li>Verify removal (scan with multiple tools, check logs)</li>
+        </ul>
+
+        <h3>Phase 4: Recovery</h3>
+        <ul>
+            <li>Restore from clean backup (verified malware-free)</li>
+            <li>Apply patches/updates addressing vulnerability</li>
+            <li>Change all potentially compromised credentials</li>
+            <li>Monitor closely for 48-72 hours (reinfection attempts)</li>
+        </ul>
+
+        <h3>Phase 5: Lessons Learned</h3>
+        <ul>
+            <li>Post-incident review (what happened, how detected, response effectiveness)</li>
+            <li>Update policies/procedures to prevent recurrence</li>
+            <li>Additional training if human error contributed</li>
+            <li>Document incident for future reference</li>
+        </ul>
+
+        <h3>Contact List:</h3>
+        <ul>
+            <li><strong>Technical Lead:</strong> [Phone], [Email]</li>
+            <li><strong>CEO:</strong> [Phone], [Email]</li>
+            <li><strong>External IT Support:</strong> [Vendor contact if escalation needed]</li>
+            <li><strong>Insurance:</strong> [Cyber insurance provider if applicable]</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="backup">Backup Strategy Documentation</h2>
+
+        <h3>3-2-1 Backup Rule Implementation:</h3>
+        <p><strong>3 Copies of Data:</strong></p>
+        <ul>
+            <li><strong>Primary:</strong> Workstation main SSD (WD Black SN770 1TB)</li>
+            <li><strong>Secondary:</strong> Workstation backup SSD (WD Blue SN580 2TB)</li>
+            <li><strong>Tertiary:</strong> Cloud backup (Backblaze)</li>
+        </ul>
+        <p><strong>2 Different Media Types:</strong></p>
+        <ul>
+            <li>Local SSDs (NVMe flash storage)</li>
+            <li>Cloud object storage (Backblaze infrastructure)</li>
+        </ul>
+        <p><strong>1 Offsite Copy:</strong></p>
+        <ul>
+            <li>Backblaze cloud backup (geographically distributed data centers)</li>
+        </ul>
+
+        <h3>Backup Schedule:</h3>
+        <table border="1">
+            <tr>
+                <th>Backup Type</th>
+                <th>Frequency</th>
+                <th>Source</th>
+                <th>Destination</th>
+                <th>Runtime</th>
+                <th>Retention</th>
+            </tr>
+            <tr>
+                <td>Incremental</td>
+                <td>Daily, 6 PM</td>
+                <td>Primary SSD</td>
+                <td>Secondary SSD</td>
+                <td>2-5 min</td>
+                <td>7 days</td>
+            </tr>
+            <tr>
+                <td>Full (Local)</td>
+                <td>Weekly, Sat 2 AM</td>
+                <td>Primary SSD</td>
+                <td>Secondary SSD</td>
+                <td>30-60 min</td>
+                <td>4 weeks</td>
+            </tr>
+            <tr>
+                <td>Cloud Continuous</td>
+                <td>Real-time</td>
+                <td>Primary SSD</td>
+                <td>Backblaze</td>
+                <td>Background</td>
+                <td>30 days</td>
+            </tr>
+            <tr>
+                <td>Cloud Full</td>
+                <td>Weekly, Sun 3 AM</td>
+                <td>Primary SSD</td>
+                <td>Backblaze</td>
+                <td>2-4 hours</td>
+                <td>Unlimited</td>
+            </tr>
+        </table>
+
+        <h3>Automated Backup Tools:</h3>
+        <ul>
+            <li><strong>Windows:</strong> Backblaze client (cloud), Windows Backup (local to secondary SSD)</li>
+            <li><strong>Ubuntu:</strong> rsync scripts (local), Backblaze client (cloud)</li>
+        </ul>
+
+        <h3>Restore Testing Schedule:</h3>
+        <table border="1">
+            <tr>
+                <th>Test Type</th>
+                <th>Frequency</th>
+                <th>Procedure</th>
+                <th>Success Criteria</th>
+            </tr>
+            <tr>
+                <td>File Restore</td>
+                <td>Monthly</td>
+                <td>Restore random 10 files from cloud</td>
+                <td>Files intact, unmodified</td>
+            </tr>
+            <tr>
+                <td>Full System</td>
+                <td>Quarterly</td>
+                <td>Restore complete OS image to test VM</td>
+                <td>Bootable, functional</td>
+            </tr>
+            <tr>
+                <td>Disaster Simulation</td>
+                <td>Annually</td>
+                <td>Simulate total workstation loss, restore from cloud to new hardware</td>
+                <td>Operational within 4 hours</td>
+            </tr>
+        </table>
+
+        <h3>Recovery Time Objective (RTO):</h3>
+        <ul>
+            <li><strong>Critical files:</strong> 15 minutes (from secondary SSD)</li>
+            <li><strong>Full workstation:</strong> 4 hours (from cloud to replacement hardware)</li>
+        </ul>
+
+        <h3>Recovery Point Objective (RPO):</h3>
+        <ul>
+            <li><strong>Maximum acceptable data loss:</strong> 24 hours (worst case: yesterday's daily backup)</li>
+            <li><strong>Typical data loss:</strong> &lt;1 hour (Backblaze continuous backup)</li>
+        </ul>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_g.html">← Previous: Appendix G (Project Management)</a> | 
+            <a href="appendix_i.html">Next: Appendix I (Troubleshooting) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

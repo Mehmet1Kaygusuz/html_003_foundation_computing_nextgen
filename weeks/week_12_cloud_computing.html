@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Week 12: Cloud Computing and Virtualization - GCP selection, deployment strategy, cost management">
+    <meta name="keywords" content="Cloud Computing, Virtualization, GCP, AWS, Azure, Docker, Containers, Cloud Strategy">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Week 12: Cloud & Virtualization | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#weekly-tasks">Weekly Tasks</a> &gt; Week 12: Cloud Computing and Virtualization</small></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (TOP) -->
+    <nav>
+        <p>
+            <a href="week_11_mobile_ides.html">← Previous: Week 11 (Mobile & IDEs)</a> | 
+            <a href="../key_findings.html">Next: Key Findings →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#objective">📌 Objective</a></li>
+            <li><a href="#research">🔍 Research</a></li>
+            <li><a href="#analysis">📊 Analysis</a></li>
+            <li><a href="#decisions">✅ Decisions</a></li>
+            <li><a href="#budget">💰 Budget</a></li>
+            <li><a href="#evidence">📸 Evidence</a></li>
+            <li><a href="#written-commentary">✍️ Written Commentary</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Week 12: Cloud Computing and Virtualization</h1>
+
+        <h2 id="objective">📌 Objective</h2>
+        <p>To establish cloud computing strategy and virtualization approach for NextGen TechWorks, evaluating cloud service providers, defining use cases for cloud infrastructure, estimating costs, and planning future migration to cloud-based hosting while leveraging free tiers and minimizing initial capital investment.</p>
+
+        <h3>Key Goals:</h3>
+        <ul>
+            <li>Define cloud computing strategy and use cases</li>
+            <li>Compare major cloud providers (AWS, Azure, GCP)</li>
+            <li>Select appropriate cloud services for business needs</li>
+            <li>Establish virtualization approach (local vs cloud)</li>
+            <li>Estimate cloud service costs and budget</li>
+            <li>Plan phased migration to cloud infrastructure</li>
+            <li>Leverage free tiers to minimize initial costs</li>
+            <li>Document cloud architecture and deployment procedures</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="research">🔍 Research</h2>
+
+        <h3>Cloud Computing Strategy Requirements:</h3>
+
+        <h4>Business Use Cases for Cloud:</h4>
+        <ul>
+            <li>Development and testing environments</li>
+            <li>Production application hosting</li>
+            <li>Database hosting and management</li>
+            <li>File storage and backups (3-2-1 backup strategy from Week 8)</li>
+            <li>CI/CD pipelines (automated deployment)</li>
+            <li>Scalability for traffic spikes</li>
+            <li>Disaster recovery and business continuity</li>
+        </ul>
+
+        <h4>Cloud vs On-Premise Analysis:</h4>
+        <ul>
+            <li>Capital expense vs operational expense</li>
+            <li>Scalability and elasticity</li>
+            <li>Maintenance overhead</li>
+            <li>Reliability and uptime</li>
+            <li>Geographic distribution</li>
+            <li>Security and compliance</li>
+        </ul>
+
+        <h4>Cloud Provider Options:</h4>
+        <ul>
+            <li>Amazon Web Services (AWS) - market leader, comprehensive services</li>
+            <li>Microsoft Azure - Windows/.NET integration, enterprise focus</li>
+            <li>Google Cloud Platform (GCP) - modern infrastructure, ML/AI capabilities</li>
+            <li>Smaller providers: DigitalOcean, Linode, Vultr (simpler, cheaper)</li>
+        </ul>
+
+        <h4>Cloud Service Models:</h4>
+        <ul>
+            <li>IaaS (Infrastructure as a Service): VMs, networking, storage</li>
+            <li>PaaS (Platform as a Service): Managed application platforms</li>
+            <li>SaaS (Software as a Service): Complete applications</li>
+            <li>Serverless: Function-as-a-Service, pay per execution</li>
+        </ul>
+
+        <h4>Virtualization Approaches:</h4>
+        <ul>
+            <li>Local virtualization: VirtualBox, VMware (development/testing)</li>
+            <li>Cloud virtualization: Compute Engine, EC2 (production)</li>
+            <li>Containerization: Docker (modern alternative to VMs)</li>
+            <li>Orchestration: Kubernetes (container management at scale)</li>
+        </ul>
+
+        <h4>Cost Considerations:</h4>
+        <ul>
+            <li>Free tiers and trial credits</li>
+            <li>Pay-as-you-go vs reserved instances</li>
+            <li>Data transfer costs (ingress/egress)</li>
+            <li>Storage costs (SSD vs HDD, hot vs cold)</li>
+            <li>Support plans (basic free vs paid support)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="analysis">📊 Analysis</h2>
+
+        <h3>Cloud Provider Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Feature</th>
+                <th>AWS</th>
+                <th>Azure</th>
+                <th>GCP</th>
+                <th>Recommendation</th>
+            </tr>
+            <tr>
+                <td>Market Share</td>
+                <td>32%</td>
+                <td>23%</td>
+                <td>10%</td>
+                <td>AWS largest</td>
+            </tr>
+            <tr>
+                <td>Service Count</td>
+                <td>200+</td>
+                <td>200+</td>
+                <td>100+</td>
+                <td>AWS most comprehensive</td>
+            </tr>
+            <tr>
+                <td>Learning Curve</td>
+                <td>Steep</td>
+                <td>Steep</td>
+                <td>Moderate</td>
+                <td>GCP easiest</td>
+            </tr>
+            <tr>
+                <td>Pricing Complexity</td>
+                <td>High</td>
+                <td>High</td>
+                <td>Medium</td>
+                <td>GCP simplest</td>
+            </tr>
+            <tr>
+                <td>Free Tier</td>
+                <td>Good</td>
+                <td>Good</td>
+                <td>Excellent</td>
+                <td>GCP best</td>
+            </tr>
+            <tr>
+                <td>Trial Credit</td>
+                <td>None</td>
+                <td>$200</td>
+                <td>$300</td>
+                <td>GCP best</td>
+            </tr>
+            <tr>
+                <td>Best For</td>
+                <td>Everything</td>
+                <td>Microsoft stack</td>
+                <td>Modern web/ML</td>
+                <td>Depends on use case</td>
+            </tr>
+            <tr>
+                <td>Documentation</td>
+                <td>Excellent</td>
+                <td>Good</td>
+                <td>Good</td>
+                <td>AWS most mature</td>
+            </tr>
+            <tr>
+                <td>Community</td>
+                <td>Largest</td>
+                <td>Large</td>
+                <td>Growing</td>
+                <td>AWS most resources</td>
+            </tr>
+        </table>
+        <p><strong>Analysis:</strong> For small startup building modern web applications, GCP provides best balance of simplicity, generous free tier, and capability. AWS offers most services but complexity and pricing overhead unnecessary for current needs. Azure optimal for Microsoft-centric shops (.NET, Windows Server), not applicable to Linux/Node.js/Python focus.</p>
+
+        <h3>Cloud Service Cost Estimation (Monthly):</h3>
+
+        <h4>Minimal Configuration (Backup Only):</h4>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Provider</th>
+                <th>Specification</th>
+                <th>Monthly Cost</th>
+            </tr>
+            <tr>
+                <td>Cloud Backup</td>
+                <td>Backblaze</td>
+                <td>5 PCs unlimited</td>
+                <td>£30</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Total</strong></td>
+                <td><strong>£30</strong></td>
+            </tr>
+        </table>
+
+        <h4>Light Usage (Backup + Small VM):</h4>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Provider</th>
+                <th>Specification</th>
+                <th>Monthly Cost</th>
+            </tr>
+            <tr>
+                <td>Cloud Backup</td>
+                <td>Backblaze</td>
+                <td>5 PCs unlimited</td>
+                <td>£30</td>
+            </tr>
+            <tr>
+                <td>VM Instance</td>
+                <td>GCP</td>
+                <td>e2-micro (0.25 vCPU, 1GB RAM)</td>
+                <td>£7</td>
+            </tr>
+            <tr>
+                <td>Static Hosting</td>
+                <td>Netlify</td>
+                <td>Free tier</td>
+                <td>£0</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Total</strong></td>
+                <td><strong>£37</strong></td>
+            </tr>
+        </table>
+
+        <h4>Full Development Stack:</h4>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Provider</th>
+                <th>Specification</th>
+                <th>Monthly Cost</th>
+            </tr>
+            <tr>
+                <td>Cloud Backup</td>
+                <td>Backblaze</td>
+                <td>5 PCs unlimited</td>
+                <td>£30</td>
+            </tr>
+            <tr>
+                <td>VM Instance</td>
+                <td>GCP</td>
+                <td>e2-small (0.5 vCPU, 2GB RAM)</td>
+                <td>£15</td>
+            </tr>
+            <tr>
+                <td>Database</td>
+                <td>GCP Cloud SQL</td>
+                <td>db-f1-micro PostgreSQL</td>
+                <td>£10</td>
+            </tr>
+            <tr>
+                <td>Storage</td>
+                <td>GCP Cloud Storage</td>
+                <td>100GB Standard</td>
+                <td>£2</td>
+            </tr>
+            <tr>
+                <td>Static Hosting</td>
+                <td>Netlify</td>
+                <td>Free tier</td>
+                <td>£0</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Total</strong></td>
+                <td><strong>£57</strong></td>
+            </tr>
+        </table>
+
+        <h4>Production-Ready Stack:</h4>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Provider</th>
+                <th>Specification</th>
+                <th>Monthly Cost</th>
+            </tr>
+            <tr>
+                <td>Cloud Backup</td>
+                <td>Backblaze</td>
+                <td>5 PCs unlimited</td>
+                <td>£30</td>
+            </tr>
+            <tr>
+                <td>VM Instances</td>
+                <td>GCP</td>
+                <td>2× e2-medium (2 vCPU, 4GB)</td>
+                <td>£60</td>
+            </tr>
+            <tr>
+                <td>Load Balancer</td>
+                <td>GCP</td>
+                <td>HTTP(S) Load Balancer</td>
+                <td>£18</td>
+            </tr>
+            <tr>
+                <td>Database</td>
+                <td>GCP Cloud SQL</td>
+                <td>db-g1-small PostgreSQL HA</td>
+                <td>£45</td>
+            </tr>
+            <tr>
+                <td>Storage</td>
+                <td>GCP Cloud Storage</td>
+                <td>500GB Standard</td>
+                <td>£10</td>
+            </tr>
+            <tr>
+                <td>CDN</td>
+                <td>Cloudflare</td>
+                <td>Free tier</td>
+                <td>£0</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Total</strong></td>
+                <td><strong>£163</strong></td>
+            </tr>
+        </table>
+        <p><strong>Recommendation:</strong> Start with Minimal (£30/month), graduate to Light Usage when deploying first application (£37/month), scale to Full Development when traffic increases (£57/month). Production-Ready stack only when revenue supports costs.</p>
+
+        <h3>GCP Free Tier Analysis (Always Free):</h3>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Specification</th>
+                <th>Monthly Limit</th>
+                <th>Value</th>
+            </tr>
+            <tr>
+                <td>Compute Engine</td>
+                <td>f1-micro VM (US regions)</td>
+                <td>1 instance</td>
+                <td>~£5</td>
+            </tr>
+            <tr>
+                <td>Cloud Storage</td>
+                <td>Standard storage</td>
+                <td>5GB Regional (US)</td>
+                <td>~£0.10</td>
+            </tr>
+            <tr>
+                <td>Cloud Functions</td>
+                <td>Invocations</td>
+                <td>2M invocations</td>
+                <td>~£0.40</td>
+            </tr>
+            <tr>
+                <td>Cloud Firestore</td>
+                <td>NoSQL database</td>
+                <td>1GB storage</td>
+                <td>~£0.18</td>
+            </tr>
+            <tr>
+                <td>Bandwidth</td>
+                <td>Egress</td>
+                <td>1GB North America</td>
+                <td>~£0.12</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Total Free Value</strong></td>
+                <td><strong>~£6/month</strong></td>
+            </tr>
+        </table>
+        <p><strong>Additional:</strong> $300 (£240) free trial credit valid 12 months for any GCP service.</p>
+        <p><strong>Strategy:</strong> Leverage Always Free tier for development/staging, use trial credit for production experimentation first year, transition to paid services only when necessary.</p>
+
+        <h3>Virtualization Strategy Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Approach</th>
+                <th>Use Case</th>
+                <th>Technology</th>
+                <th>Cost</th>
+                <th>Management</th>
+            </tr>
+            <tr>
+                <td>Local VMs</td>
+                <td>Development, testing different OS</td>
+                <td>VirtualBox</td>
+                <td>£0</td>
+                <td>Manual</td>
+            </tr>
+            <tr>
+                <td>Cloud VMs</td>
+                <td>Production, staging, always-on services</td>
+                <td>GCP Compute Engine</td>
+                <td>£7-50/mo</td>
+                <td>Managed infrastructure</td>
+            </tr>
+            <tr>
+                <td>Containers (Local)</td>
+                <td>Development, consistent environments</td>
+                <td>Docker</td>
+                <td>£0</td>
+                <td>Manual</td>
+            </tr>
+            <tr>
+                <td>Containers (Cloud)</td>
+                <td>Production, auto-scaling</td>
+                <td>GCP Cloud Run</td>
+                <td>£0-20/mo</td>
+                <td>Fully managed</td>
+            </tr>
+            <tr>
+                <td>Kubernetes</td>
+                <td>Large-scale container orchestration</td>
+                <td>GCP GKE</td>
+                <td>£50+/mo</td>
+                <td>Complex</td>
+            </tr>
+        </table>
+        <p><strong>Decision:</strong></p>
+        <ul>
+            <li>Development: Docker locally (installed Week 10) + VirtualBox for OS testing</li>
+            <li>Staging: Small GCP VM (e2-micro) or Cloud Run container</li>
+            <li>Production: GCP Cloud Run (serverless containers) or larger VMs as needed</li>
+            <li>Avoid Kubernetes initially (unnecessary complexity for 5-person team)</li>
+        </ul>
+
+        <h3>Container vs VM Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Feature</th>
+                <th>Virtual Machines</th>
+                <th>Docker Containers</th>
+            </tr>
+            <tr>
+                <td>Startup Time</td>
+                <td>Minutes</td>
+                <td>Seconds</td>
+            </tr>
+            <tr>
+                <td>Size</td>
+                <td>GB (full OS)</td>
+                <td>MB (app + dependencies)</td>
+            </tr>
+            <tr>
+                <td>Resource Usage</td>
+                <td>High (each VM runs full OS)</td>
+                <td>Low (shares host OS kernel)</td>
+            </tr>
+            <tr>
+                <td>Isolation</td>
+                <td>Complete (hypervisor)</td>
+                <td>Process-level (namespaces)</td>
+            </tr>
+            <tr>
+                <td>Portability</td>
+                <td>Medium (OS-dependent)</td>
+                <td>High (runs anywhere Docker runs)</td>
+            </tr>
+            <tr>
+                <td>Management</td>
+                <td>Complex (OS updates, patches)</td>
+                <td>Simple (immutable images)</td>
+            </tr>
+            <tr>
+                <td>Best For</td>
+                <td>Different OS than host</td>
+                <td>Same OS, different app environments</td>
+            </tr>
+        </table>
+        <p><strong>Analysis:</strong> Containers (Docker) provide better fit for modern development workflows. Lightweight, fast, portable. VMs still useful for testing different operating systems (e.g., Windows developer testing on Ubuntu VM) or when complete isolation required.</p>
+
+        <h3>Cloud Backup Integration (Week 8 Continuation):</h3>
+        <p>Week 8 recommended cloud backup as part of 3-2-1 strategy:</p>
+        <ul>
+            <li>3 copies of data</li>
+            <li>2 different storage media</li>
+            <li>1 offsite backup</li>
+        </ul>
+
+        <p><strong>Implementation:</strong></p>
+        <ul>
+            <li>Copy 1: Workstation primary SSD (Week 3)</li>
+            <li>Copy 2: Workstation secondary SSD (Week 3)</li>
+            <li>Copy 3: Cloud backup (Week 12 - Backblaze or GCP Cloud Storage)</li>
+        </ul>
+
+        <h4>Cloud Storage Options for Backup:</h4>
+        <table border="1">
+            <tr>
+                <th>Provider</th>
+                <th>Type</th>
+                <th>Cost (1TB)</th>
+                <th>Reliability</th>
+                <th>Ease of Use</th>
+            </tr>
+            <tr>
+                <td>Backblaze B2</td>
+                <td>Object storage</td>
+                <td>£6</td>
+                <td>High</td>
+                <td>Medium (API-based)</td>
+            </tr>
+            <tr>
+                <td>Backblaze Computer Backup</td>
+                <td>Continuous backup</td>
+                <td>£30 (5 PCs)</td>
+                <td>High</td>
+                <td>Easy (automatic)</td>
+            </tr>
+            <tr>
+                <td>GCP Cloud Storage</td>
+                <td>Object storage</td>
+                <td>£20</td>
+                <td>Very High</td>
+                <td>Medium (API-based)</td>
+            </tr>
+            <tr>
+                <td>AWS S3 Glacier</td>
+                <td>Cold storage</td>
+                <td>£4</td>
+                <td>Very High</td>
+                <td>Low (slow retrieval)</td>
+            </tr>
+        </table>
+        <p><strong>Recommendation:</strong> Backblaze Computer Backup (£30/month for 5 PCs) provides simplest implementation with continuous automatic backup. Set-and-forget solution vs configuring scripts for B2/GCP/S3.</p>
+
+        <h3>Migration Path Analysis:</h3>
+
+        <p><strong>Current State:</strong> On-premise infrastructure (Weeks 1-11)</p>
+        <ul>
+            <li>All compute local (workstations)</li>
+            <li>All data local (SSDs)</li>
+            <li>Network local (office LAN)</li>
+        </ul>
+
+        <p><strong>Phase 1 (Months 1-3):</strong> Infrastructure setup complete ✅</p>
+        <p><strong>Phase 2 (Months 4-6):</strong> Application development</p>
+        <ul>
+            <li>Build applications locally</li>
+            <li>Test with Docker containers</li>
+            <li>Version control with Git/GitHub</li>
+        </ul>
+
+        <p><strong>Phase 3 (Months 7-9):</strong> Initial cloud deployment</p>
+        <ul>
+            <li>Deploy static sites to Netlify/Vercel (free)</li>
+            <li>Deploy small applications to GCP Cloud Run (free tier)</li>
+            <li>Use free tier f1-micro VM for testing</li>
+            <li>Configure domain names and SSL certificates</li>
+        </ul>
+
+        <p><strong>Phase 4 (Months 10-12):</strong> Production scaling</p>
+        <ul>
+            <li>Monitor usage and costs</li>
+            <li>Scale VMs if traffic increases (e2-small, e2-medium)</li>
+            <li>Add managed database if needed (Cloud SQL)</li>
+            <li>Implement load balancing if multiple instances needed</li>
+            <li>Continue leveraging free tiers where possible</li>
+        </ul>
+
+        <p><strong>Cost Trajectory:</strong></p>
+        <ul>
+            <li>Months 1-6: £30/month (backup only)</li>
+            <li>Months 7-9: £30-37/month (backup + free tier usage)</li>
+            <li>Months 10-12: £37-57/month (backup + small paid services)</li>
+            <li>Year 2+: £57-163/month (depends on business growth)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="decisions">✅ Decisions</h2>
+        <h3>Final Cloud Computing and Virtualization Configuration:</h3>
+
+        <h4>1. Cloud Provider Selection: Google Cloud Platform (GCP)</h4>
+
+        <p><strong>Rationale:</strong></p>
+        <ul>
+            <li>Simplest pricing structure among major providers</li>
+            <li>Most generous free tier (Always Free + $300 trial credit)</li>
+            <li>Modern infrastructure optimized for containers and Kubernetes</li>
+            <li>Best fit for JavaScript/Python/Go development stack</li>
+            <li>Cleaner, more intuitive user interface than AWS</li>
+            <li>Excellent documentation and community support</li>
+            <li>Strong machine learning/AI capabilities (future consideration)</li>
+        </ul>
+
+        <p><strong>Account Setup:</strong></p>
+        <ul>
+            <li>Create GCP account with company email (admin@nextgentech.local)</li>
+            <li>Verify identity (credit card required but not charged)</li>
+            <li>Activate $300 free trial credit (12-month validity)</li>
+            <li>Enable billing alerts ($50, $100, $200 thresholds)</li>
+            <li>Set up billing budget alerts to prevent surprise charges</li>
+        </ul>
+
+        <p><strong>Alternative considered:</strong> AWS</p>
+        <ul>
+            <li>More comprehensive service catalog</li>
+            <li>Larger community and job market</li>
+            <li>But: More complex, steeper learning curve, less generous free tier</li>
+            <li>Can reconsider if specific AWS-only services needed</li>
+        </ul>
+
+        <h4>2. Cloud Services Roadmap:</h4>
+
+        <p><strong>Immediate Implementation (Month 1-3):</strong></p>
+
+        <p><strong>A. Cloud Backup (Backblaze):</strong></p>
+        <ul>
+            <li>Service: Backblaze Computer Backup</li>
+            <li>Coverage: All 5 workstations</li>
+            <li>Backup: Continuous, automatic</li>
+            <li>Retention: Indefinite (as long as subscribed)</li>
+            <li>Cost: £30/month (£6/computer)</li>
+            <li>Purpose: Satisfies 3-2-1 backup rule (offsite copy)</li>
+            <li>Alternative: GCP Cloud Storage (£20/TB/month) but requires manual scripting</li>
+        </ul>
+
+        <p><strong>B. Static Site Hosting (Netlify/Vercel):</strong></p>
+        <ul>
+            <li>Service: Netlify Free Tier</li>
+            <li>Use case: Company website, documentation, portfolios</li>
+            <li>Features: Automatic HTTPS, CDN, continuous deployment from Git</li>
+            <li>Cost: £0 (free tier includes 100GB bandwidth/month)</li>
+            <li>Deployment: Connect GitHub repository, auto-deploy on push</li>
+        </ul>
+
+        <p><strong>C. Version Control (GitHub):</strong></p>
+        <ul>
+            <li>Service: GitHub Free (public and private repos)</li>
+            <li>Use case: Source code management, collaboration</li>
+            <li>Cost: £0 (free for teams &lt;3, or £4/user/month for Team plan if needed)</li>
+            <li>Integration: VS Code built-in Git + GitLens extension</li>
+        </ul>
+
+        <p><strong>Short-Term Implementation (Month 4-6):</strong></p>
+
+        <p><strong>D. Development/Staging Environment:</strong></p>
+        <ul>
+            <li>Service: GCP Compute Engine f1-micro VM (Always Free tier)</li>
+            <li>Specification: 0.6GB RAM, shared CPU (bursting)</li>
+            <li>Location: US region only (Always Free restriction)</li>
+            <li>OS: Ubuntu 24.04 LTS</li>
+            <li>Purpose: Staging server for testing before production</li>
+            <li>Cost: £0 (Always Free tier)</li>
+        </ul>
+
+        <p><strong>Setup:</strong></p>
+        <ol>
+            <li>Create VM
+                <pre>gcloud compute instances create staging-server \
+  --machine-type=f1-micro \
+  --zone=us-central1-a \
+  --image-family=ubuntu-2404-lts \
+  --image-project=ubuntu-os-cloud</pre>
+            </li>
+            <li>Install Docker
+                <pre>ssh staging-server
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh</pre>
+            </li>
+            <li>Deploy containerized application
+                <pre>docker pull yourapp:latest
+docker run -d -p 80:3000 yourapp:latest</pre>
+            </li>
+        </ol>
+
+        <p><strong>Medium-Term Implementation (Month 7-12):</strong></p>
+
+        <p><strong>E. Production Application Hosting:</strong></p>
+
+        <p><strong>Option 1: GCP Cloud Run (Recommended for initial launch)</strong></p>
+        <ul>
+            <li>Service: Serverless container platform</li>
+            <li>Pricing: Pay per request (free tier: 2M requests/month)</li>
+            <li>Scaling: Automatic (0 to 1000+ instances)</li>
+            <li>Cost: £0-5/month for low traffic, £10-30/month for moderate traffic</li>
+            <li>Advantages:
+                <ul>
+                    <li>No server management</li>
+                    <li>Auto-scaling (handles traffic spikes automatically)</li>
+                    <li>Pay only when requests processed (scales to zero when idle)</li>
+                    <li>Automatic HTTPS</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p><strong>Deployment:</strong></p>
+        <ol>
+            <li>Build container
+                <pre>docker build -t gcr.io/PROJECT_ID/app:v1 .</pre>
+            </li>
+            <li>Push to Container Registry
+                <pre>docker push gcr.io/PROJECT_ID/app:v1</pre>
+            </li>
+            <li>Deploy to Cloud Run
+                <pre>gcloud run deploy app \
+  --image gcr.io/PROJECT_ID/app:v1 \
+  --platform managed \
+  --region us-central1 \
+  --allow-unauthenticated</pre>
+            </li>
+        </ol>
+
+        <p><strong>Option 2: GCP Compute Engine VM (if need persistent server)</strong></p>
+        <ul>
+            <li>Service: Virtual machine (like traditional server)</li>
+            <li>Specification: e2-small (2GB RAM, 2 vCPU shared)</li>
+            <li>Cost: £15/month</li>
+            <li>Use when: Need background jobs, WebSockets, or persistent connections</li>
+            <li>Setup: Same as staging server but larger instance type</li>
+        </ul>
+
+        <p><strong>F. Database Hosting:</strong></p>
+
+        <p><strong>Option 1: Self-hosted on VM (Cost-effective)</strong></p>
+        <ul>
+            <li>Install PostgreSQL/MongoDB on Compute Engine VM</li>
+            <li>Cost: Included in VM cost (£15/month for e2-small)</li>
+            <li>Management: Manual (database admin, backups, updates)</li>
+            <li>Suitable for: Development, low-traffic applications</li>
+        </ul>
+
+        <p><strong>Option 2: Managed Database (Production-ready)</strong></p>
+        <ul>
+            <li>Service: GCP Cloud SQL for PostgreSQL</li>
+            <li>Specification: db-f1-micro (0.6GB RAM, shared CPU)</li>
+            <li>Cost: £10/month</li>
+            <li>Automatic: Backups, patches, high availability (optional)</li>
+            <li>Suitable for: Production applications requiring reliability</li>
+        </ul>
+
+        <p><strong>Decision:</strong> Start with self-hosted (cheaper), migrate to Cloud SQL when business revenue justifies managed service cost and reduced admin burden.</p>
+
+        <p><strong>G. Object Storage:</strong></p>
+        <ul>
+            <li>Service: GCP Cloud Storage</li>
+            <li>Use case: User uploads, media files, static assets</li>
+            <li>Pricing: £0.02/GB/month (Standard storage)</li>
+            <li>Example: 100GB = £2/month</li>
+            <li>Features: CDN integration, versioning, lifecycle management</li>
+        </ul>
+
+        <h4>3. Virtualization Strategy:</h4>
+
+        <p><strong>Local Development (Workstations):</strong></p>
+
+        <p><strong>A. Docker Desktop (Already installed Week 10):</strong></p>
+        <ul>
+            <li>Purpose: Containerize applications for consistent environments</li>
+            <li>Use case: "Works on my machine" problem elimination</li>
+            <li>Workflow:
+                <ol>
+                    <li>Develop application code</li>
+                    <li>Create Dockerfile defining environment</li>
+                    <li>Build container: docker build -t myapp .</li>
+                    <li>Run locally: docker run -p 3000:3000 myapp</li>
+                    <li>Test thoroughly</li>
+                    <li>Deploy same container to cloud (GCP Cloud Run)</li>
+                </ol>
+            </li>
+            <li>Cost: £0 (free for small companies)</li>
+        </ul>
+
+        <p><strong>B. VirtualBox (Free VM software):</strong></p>
+        <ul>
+            <li>Purpose: Test different operating systems</li>
+            <li>Use case:
+                <ul>
+                    <li>Windows developer testing Ubuntu deployment</li>
+                    <li>Testing cross-platform compatibility</li>
+                    <li>Running legacy applications requiring specific OS</li>
+                </ul>
+            </li>
+            <li>Installation:
+                <ul>
+                    <li>Windows: Download from virtualbox.org, Install VirtualBox-7.x.x-Win.exe</li>
+                    <li>Ubuntu: sudo apt install virtualbox</li>
+                </ul>
+            </li>
+            <li>Example: Create Ubuntu VM for testing
+                <ol>
+                    <li>Download Ubuntu 24.04 ISO</li>
+                    <li>Create new VM (2GB RAM, 25GB disk)</li>
+                    <li>Install Ubuntu</li>
+                    <li>Test application deployment</li>
+                </ol>
+            </li>
+            <li>Cost: £0 (open source)</li>
+        </ul>
+
+        <p><strong>Cloud Production (GCP):</strong></p>
+
+        <p><strong>C. Compute Engine VMs (When needed):</strong></p>
+        <ul>
+            <li>Purpose: Traditional server environment</li>
+            <li>Use case: Applications requiring persistent server, background jobs</li>
+            <li>Instance types:
+                <ul>
+                    <li>f1-micro: £0 (Always Free, US only) - staging/testing</li>
+                    <li>e2-micro: £7/month - small production</li>
+                    <li>e2-small: £15/month - standard production</li>
+                    <li>e2-medium: £30/month - higher traffic</li>
+                </ul>
+            </li>
+            <li>Management: SSH access, full control, manual updates</li>
+        </ul>
+
+        <p><strong>D. Cloud Run (Preferred for new applications):</strong></p>
+        <ul>
+            <li>Purpose: Serverless container deployment</li>
+            <li>Use case: Web applications, APIs, microservices</li>
+            <li>Advantages over VMs:
+                <ul>
+                    <li>No server management (automatic scaling, updates)</li>
+                    <li>Pay per request (cheaper for variable traffic)</li>
+                    <li>Scales to zero (£0 when not in use)</li>
+                    <li>Automatic HTTPS and load balancing</li>
+                </ul>
+            </li>
+            <li>Disadvantages vs VMs:
+                <ul>
+                    <li>Stateless (can't maintain persistent connections)</li>
+                    <li>Cold start latency (first request after idle period slower)</li>
+                    <li>Limited to HTTP(S) traffic</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p><strong>Containerization Best Practices:</strong></p>
+        <ul>
+            <li>Use multi-stage builds (smaller images)</li>
+            <li>Don't include secrets in images (use environment variables)</li>
+            <li>Pin dependency versions (reproducible builds)</li>
+            <li>Scan for vulnerabilities (docker scan)</li>
+            <li>Use .dockerignore (exclude node_modules, .git)</li>
+        </ul>
+
+        <h4>4. Cost Management and Budgeting:</h4>
+
+        <p><strong>Free Tier Maximization Strategy:</strong></p>
+
+        <p><strong>GCP Always Free Resources (No expiration):</strong></p>
+        <ul>
+            <li>1× f1-micro VM (US regions): Use for staging/testing</li>
+            <li>5GB Cloud Storage (Regional, US): Static assets</li>
+            <li>2M Cloud Functions invocations: API endpoints</li>
+            <li>1GB Cloud Firestore: NoSQL database for small apps</li>
+            <li>28 instance-hours App Engine: Alternative deployment platform</li>
+        </ul>
+
+        <p><strong>GCP Free Trial ($300 credit, 12 months):</strong></p>
+        <ul>
+            <li>Use for experimentation and learning</li>
+            <li>Test production workloads before committing</li>
+            <li>Try expensive services (managed databases, load balancers)</li>
+            <li>Monitor credit usage in billing dashboard</li>
+            <li>Set alerts at $100, $200, $250 remaining</li>
+        </ul>
+
+        <p><strong>Cost Control Measures:</strong></p>
+        <ul>
+            <li>Enable billing budget alerts (£50, £100, £150 thresholds)</li>
+            <li>Set up billing export to BigQuery (analyze spending patterns)</li>
+            <li>Use committed use discounts (25-55% savings for 1-3 year commitment)</li>
+            <li>Delete unused resources (stop forgotten VMs, delete old snapshots)</li>
+            <li>Use preemptible VMs for batch jobs (80% cheaper, can be terminated)</li>
+            <li>Enable auto-scaling with maximum instance limits (prevent runaway costs)</li>
+        </ul>
+
+        <p><strong>Projected Monthly Costs by Growth Phase:</strong></p>
+
+        <p><strong>Phase 1 (Months 1-6):</strong> Infrastructure setup, development</p>
+        <ul>
+            <li>Backblaze backup: £30</li>
+            <li>GCP free tier: £0</li>
+            <li><strong>Total: £30/month</strong></li>
+        </ul>
+
+        <p><strong>Phase 2 (Months 7-9):</strong> First production deployment</p>
+        <ul>
+            <li>Backblaze backup: £30</li>
+            <li>Static hosting (Netlify): £0</li>
+            <li>Cloud Run (low traffic): £5</li>
+            <li><strong>Total: £35/month</strong></li>
+        </ul>
+
+        <p><strong>Phase 3 (Months 10-12):</strong> Growing user base</p>
+        <ul>
+            <li>Backblaze backup: £30</li>
+            <li>Cloud Run (moderate traffic): £15</li>
+            <li>Cloud SQL (db-f1-micro): £10</li>
+            <li>Cloud Storage (100GB): £2</li>
+            <li><strong>Total: £57/month</strong></li>
+        </ul>
+
+        <p><strong>Phase 4 (Year 2):</strong> Established product</p>
+        <ul>
+            <li>Backblaze backup: £30</li>
+            <li>Cloud Run or VMs: £30-60</li>
+            <li>Cloud SQL (small HA): £45</li>
+            <li>Cloud Storage (500GB): £10</li>
+            <li>Load Balancer: £18</li>
+            <li><strong>Total: £133-163/month</strong></li>
+        </ul>
+
+        <h4>5. Migration and Deployment Plan:</h4>
+
+        <p><strong>Phase 1: Preparation (Complete - Weeks 1-12)</strong></p>
+        <ul>
+            <li>Infrastructure procured ✅</li>
+            <li>Development environment configured ✅</li>
+            <li>Local development tools installed ✅</li>
+            <li>Team trained on tools ✅</li>
+        </ul>
+
+        <p><strong>Phase 2: Cloud Account Setup (Week 13-14)</strong></p>
+        <ul>
+            <li>Create GCP account</li>
+            <li>Activate free trial credit</li>
+            <li>Set up billing alerts</li>
+            <li>Configure IAM (Identity and Access Management)
+                <ul>
+                    <li>Admin access: CEO, Technical Lead</li>
+                    <li>Developer access: All developers</li>
+                </ul>
+            </li>
+            <li>Enable required APIs (Compute Engine, Cloud Run, Cloud SQL)</li>
+        </ul>
+
+        <p><strong>Phase 3: Initial Deployment (Week 15-20)</strong></p>
+        <ul>
+            <li>Deploy company website to Netlify (static site)</li>
+            <li>Set up staging environment (f1-micro VM or Cloud Run)</li>
+            <li>Configure CI/CD pipeline (GitHub Actions → Cloud Run)</li>
+        </ul>
+
+        <p><strong>Example GitHub Actions workflow:</strong></p>
+        <pre>name: Deploy to Cloud Run
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Build container
+        run: docker build -t gcr.io/$PROJECT/app .
+      - name: Push to registry
+        run: docker push gcr.io/$PROJECT/app
+      - name: Deploy
+        run: gcloud run deploy app --image gcr.io/$PROJECT/app</pre>
+
+        <p><strong>Phase 4: Production Deployment (Week 21-26)</strong></p>
+        <ul>
+            <li>Launch first production application</li>
+            <li>Configure custom domain (www.nextgentech.com → Cloud Run)</li>
+            <li>Set up SSL certificate (automatic with Cloud Run)</li>
+            <li>Implement monitoring (GCP Cloud Monitoring)</li>
+            <li>Configure error alerting (email/Slack notifications)</li>
+        </ul>
+
+        <p><strong>Phase 5: Optimization (Ongoing)</strong></p>
+        <ul>
+            <li>Monitor costs weekly</li>
+            <li>Optimize resource usage (right-size VMs, clean up unused resources)</li>
+            <li>Implement caching (CDN, Redis if needed)</li>
+            <li>Scale based on actual usage patterns</li>
+            <li>Consider reserved instances if usage predictable (commit to save 25-55%)</li>
+        </ul>
+
+        <h4>6. Disaster Recovery and Business Continuity:</h4>
+
+        <p><strong>Backup Strategy (3-2-1 Rule Implementation):</strong></p>
+        <ul>
+            <li>Copy 1: Workstation primary SSD (local, fast access)</li>
+            <li>Copy 2: Workstation secondary SSD (local, immediate redundancy)</li>
+            <li>Copy 3: Backblaze cloud backup (offsite, disaster recovery)</li>
+        </ul>
+
+        <p><strong>Cloud Infrastructure Backup:</strong></p>
+        <ul>
+            <li>Database: Automatic daily backups (Cloud SQL) or manual pg_dump</li>
+            <li>Application: Containerized (rebuild from Dockerfile and code)</li>
+            <li>Configuration: Infrastructure as Code (Terraform/gcloud scripts in Git)</li>
+            <li>Data: Critical data additionally backed up to Cloud Storage</li>
+        </ul>
+
+        <p><strong>Recovery Time Objective (RTO) and Recovery Point Objective (RPO):</strong></p>
+        <ul>
+            <li>RTO: Maximum 4 hours to restore service after total failure</li>
+            <li>RPO: Maximum 24 hours of data loss acceptable</li>
+            <li>Achieve through: Daily backups, containerized applications (quick redeploy)</li>
+        </ul>
+
+        <p><strong>Total Infrastructure Investment (Week 12):</strong> <strong>£0</strong></p>
+
+        <hr>
+
+        <h2 id="budget">💰 Budget</h2>
+        <table border="1">
+            <tr>
+                <th>Item</th>
+                <th>Description</th>
+                <th>Quantity</th>
+                <th>Cost</th>
+                <th>Justification</th>
+            </tr>
+            <tr>
+                <td>VirtualBox</td>
+                <td>Local VM software (free)</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>Development/testing</td>
+            </tr>
+            <tr>
+                <td>Docker Desktop</td>
+                <td>Container platform (free)</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>Already installed Week 10</td>
+            </tr>
+            <tr>
+                <td>GCP Account</td>
+                <td>Cloud platform with $300 free credit</td>
+                <td>1</td>
+                <td>£0</td>
+                <td>First year free</td>
+            </tr>
+            <tr>
+                <td>Netlify Account</td>
+                <td>Static hosting (free tier)</td>
+                <td>1</td>
+                <td>£0</td>
+                <td>Company website</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>TOTAL</strong></td>
+                <td><strong>£0</strong></td>
+                <td>Zero infrastructure investment</td>
+            </tr>
+        </table>
+
+        <h4>Operational Expenses (Monthly - Not infrastructure budget):</h4>
+        <table border="1">
+            <tr>
+                <th>Service</th>
+                <th>Description</th>
+                <th>Monthly</th>
+                <th>Annual</th>
+                <th>Phase</th>
+            </tr>
+            <tr>
+                <td>Cloud Backup</td>
+                <td>Backblaze (5 PCs)</td>
+                <td>£30</td>
+                <td>£360</td>
+                <td>Immediate</td>
+            </tr>
+            <tr>
+                <td>Cloud Hosting</td>
+                <td>GCP (when needed)</td>
+                <td>£0-15</td>
+                <td>£0-180</td>
+                <td>Months 7+</td>
+            </tr>
+            <tr>
+                <td colspan="2"><strong>Min Total</strong></td>
+                <td><strong>£30</strong></td>
+                <td><strong>£360</strong></td>
+                <td>Months 1-6</td>
+            </tr>
+            <tr>
+                <td colspan="2"><strong>Max Total</strong></td>
+                <td><strong>£45-57</strong></td>
+                <td><strong>£540-684</strong></td>
+                <td>Months 7-12</td>
+            </tr>
+        </table>
+
+        <h4>Cost Comparison - Year 1 Total:</h4>
+        <ul>
+            <li>Infrastructure (Weeks 1-12): £5,361 (one-time)</li>
+            <li>Operational cloud costs: £360-540 (Year 1)</li>
+            <li><strong>Combined Year 1: £5,721-5,901</strong></li>
+        </ul>
+        <p><strong>Note:</strong> GCP $300 free credit covers most cloud experimentation in Year 1, keeping actual cloud spend minimal (£30/month backup only until production deployment).</p>
+
+        <hr>
+
+        <h2 id="evidence">📸 Evidence</h2>
+
+        <p><strong>[To be added with verified links and current pricing - February 2026]</strong></p>
+
+        <p><strong>Cloud Computing Documentation to Include:</strong></p>
+        <ul>
+            <li>GCP account setup screenshots</li>
+            <li>Free tier activation confirmation</li>
+            <li>Billing alert configuration</li>
+            <li>VM deployment example</li>
+            <li>Cloud Run deployment example</li>
+            <li>Cost calculator estimates</li>
+            <li>Architecture diagrams (current state vs future cloud state)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="written-commentary">✍️ Written Commentary</h2>
+
+        <h3>Week 12: Cloud Computing and Virtualization</h3>
+
+        <h4>Objective</h4>
+        <p>The objective was to establish cloud computing strategy and virtualization approach for NextGen TechWorks, evaluating cloud service providers, defining use cases for cloud infrastructure, estimating costs, and planning future migration to cloud-based hosting while leveraging free tiers and minimizing initial capital investment.</p>
+
+        <h4>Methodology</h4>
+        <p>Cloud strategy development focused on analyzing business requirements for cloud services, comparing major cloud providers (AWS, Azure, GCP) on capabilities and cost, defining virtualization approaches for development and production, estimating cloud service costs across growth phases, and planning phased migration from on-premise to cloud infrastructure. Research included cloud provider comparison studies, total cost of ownership analysis for cloud versus on-premise infrastructure, containerization best practices (Docker, 2025), and small business cloud adoption strategies.</p>
+
+        <h4>Analysis and Cloud Computing Strategy</h4>
+
+        <p><strong>Cloud Computing Business Justification</strong></p>
+        <p>The fundamental cloud computing decision—whether to adopt cloud services and to what extent—requires analyzing business needs against cloud capabilities and costs. For five-person software development startup, traditional on-premise server infrastructure (purchasing physical servers, installing in office or data center, managing hardware and software) presents several challenges: high upfront capital expense (£2,000-5,000 per server), ongoing maintenance burden (security patches, hardware failures, capacity planning), limited scalability (buying new servers takes weeks), and single point of failure risk (server failure means downtime until replacement).</p>
+
+        <p>Cloud computing addresses these challenges through different economic and operational model. Capital expense transforms to operational expense—instead of £5,000 upfront for server, pay £30-50 monthly for equivalent cloud resources. Maintenance burden transfers to cloud provider—no patching hypervisors, replacing failed drives, or configuring network switches. Scalability becomes instant—provision additional servers in minutes via web console or API. Reliability improves through redundancy—cloud providers operate multiple data centers with automatic failover.</p>
+
+        <p>However, cloud introduces ongoing costs that accumulate indefinitely. £50 monthly cloud bill equals £600 annually, £3,000 over five years—more than on-premise server purchase. The crossover point (where cloud becomes more expensive than on-premise) occurs around 2-3 years for always-on servers. For startup, this analysis favors cloud initially: capital preservation (£5,000 invested in product development or marketing rather than servers), flexibility (can shut down or scale resources as needs change), and reduced risk (if business fails, no stranded server assets).</p>
+
+        <p>The hybrid approach—on-premise workstations (Weeks 1-11) plus cloud services (Week 12)—captures benefits of both models. Workstations provide consistent local development environment, fast local storage, and zero ongoing compute costs. Cloud provides deployment platform, offsite backups, and elastic scaling for production workloads. This separation (development local, production cloud) is industry-standard architecture for software companies.</p>
+
+        <p><strong>Cloud Provider Selection: GCP vs AWS vs Azure</strong></p>
+        <p>The cloud provider selection among AWS (market leader, 32% share), Azure (Microsoft ecosystem, 23% share), and GCP (modern infrastructure, 10% share) involves evaluating service breadth, pricing complexity, free tier generosity, and technology stack alignment.</p>
+
+        <p>AWS offers most comprehensive service catalog (200+ services covering every conceivable use case) and largest user community (most Stack Overflow answers, most third-party tutorials, most job listings requiring AWS experience). However, this breadth comes with complexity—AWS console overwhelms new users with options, pricing calculator requires expertise to use accurately, and historical services coexist with modern alternatives creating decision paralysis. For team without cloud experience, AWS's learning curve is steepest.</p>
+
+        <p>Azure excels for organizations invested in Microsoft ecosystem—seamless Active Directory integration, favorable licensing for Windows Server and SQL Server, and unified management of on-premise and cloud Windows infrastructure. For NextGen TechWorks building Linux-based applications with Node.js and Python, Azure's Windows-centric advantages provide no value. Azure's pricing and service catalog complexity is comparable to AWS.</p>
+
+        <p>GCP provides simplest starting point: cleaner UI (fewer overwhelming options), more straightforward pricing (fewer hidden costs, more predictable monthly bills), and most generous free tier (Always Free resources plus $300 trial credit versus AWS's limited free tier and Azure's $200 credit). GCP's modern infrastructure—designed after AWS and Azure, learning from their complexity—provides better developer experience for contemporary application architectures (containers, Kubernetes, serverless). The service catalog, while smaller than AWS, covers all requirements for web application development and deployment.</p>
+
+        <p>The technology stack alignment matters: GCP pioneered Kubernetes (now industry standard for container orchestration), offers best-in-class managed Kubernetes (GKE), and optimized infrastructure for containerized workloads. Since NextGen's development environment (Week 10) includes Docker, and modern deployment best practices favor containers, GCP's container-native design provides technical advantage. For future machine learning initiatives, GCP's AI/ML capabilities (TensorFlow origin, Cloud AI Platform) exceed AWS and Azure.</p>
+
+        <p>The decision favors GCP for NextGen TechWorks based on: simplicity reducing learning curve, generous free tier minimizing initial costs, modern architecture aligned with contemporary development practices, and strong containerization support matching technical direction. AWS remains viable alternative if specific AWS-only services become required; migration between providers is feasible (containerized applications are portable) if future needs dictate.</p>
+
+        <p><strong>Free Tier Strategy and Cost Management</strong></p>
+        <p>Cloud providers offer free tiers to encourage adoption, reduce barriers to entry, and create path dependency (once infrastructure built on platform, switching costs discourage migration to competitors). Understanding free tier structure enables maximum value extraction during startup phase when capital constraints are tightest.</p>
+
+        <p>GCP's Always Free tier provides specific resources at no cost indefinitely (no time limit): one f1-micro VM instance (0.6GB RAM, burstable CPU) in US regions, 5GB Cloud Storage (Regional, US only), 2 million Cloud Functions invocations monthly, and modest bandwidth allowance. This represents approximately £6 monthly value if purchased. The f1-micro VM, while small, suffices for staging server or small production application serving limited traffic. The geographic restriction (US regions only) is acceptable—latency to US from UK is 80-100ms, noticeable but acceptable for development/staging.</p>
+
+        <p>The $300 free trial credit (£240 equivalent) valid for 12 months provides generous experimentation budget. Typical usage: experimenting with managed databases (£10/month × 6 months = £60), testing larger VM instances (£30/month × 3 months = £90), evaluating load balancers and advanced networking (£50 total), leaves £40+ for miscellaneous services. This credit covers most cloud infrastructure needs during first production deployment, deferring actual cloud spending until user base and revenue justify costs.</p>
+
+        <p>Cost control measures prevent surprise bills that plague inexperienced cloud users. Billing alerts (configured at £50, £100, £150 thresholds) email warnings as spending approaches limits, enabling intervention before costs exceed budget. Budget caps (set maximum monthly spend) automatically stop resource provisioning when limit reached, preventing runaway costs from misconfiguration or traffic spikes. Resource cleanup policies (delete VMs idle for 7 days, delete snapshots older than 30 days) prevent accumulation of forgotten billable resources.</p>
+
+        <p>The phased cost strategy—£30/month initially (backup only), £35-45/month when deploying first application (backup plus small VM or Cloud Run), £50-70/month with growing traffic (adding managed database and more compute), £100-200/month at maturity (production-grade infrastructure with high availability and load balancing)—aligns spending with business development stage. No cloud costs are incurred until actual need arises, and costs scale proportionally with business success (revenue enables covering costs).</p>
+
+        <p><strong>Virtualization Strategy: Containers vs Virtual Machines</strong></p>
+        <p>The virtualization approach—whether to use virtual machines (traditional full OS virtualization) or containers (lightweight process isolation)—fundamentally shapes deployment architecture and operational practices. Understanding the tradeoffs guides appropriate selection for different use cases.</p>
+
+        <p>Virtual machines provide complete isolation through hypervisor technology. Each VM runs full operating system (kernel, system libraries, utilities) on virtualized hardware. This enables running different operating systems on same physical host (Windows VM on Linux host, Ubuntu VM on Windows host) and provides strong security isolation (hypervisor ensures VMs cannot access each other's memory or storage). However, this completeness comes with overhead: each VM consumes gigabytes for OS, boots in minutes, and requires full OS maintenance (security patches, kernel updates, package management).</p>
+
+        <p>Containers provide application-level virtualization through OS kernel features (Linux namespaces and cgroups). Containers share host OS kernel while isolating processes, filesystem, and network. This sharing enables dramatic efficiency improvements: containers measure in megabytes (application code plus dependencies, no OS), start in seconds (process startup, not OS boot), and require minimal maintenance (update container image, not OS). Docker, the dominant container platform, provides standardized image format and runtime ensuring "build once, run anywhere" portability.</p>
+
+        <p>The container advantages align with modern development practices. Developers define application environment in Dockerfile (code as infrastructure), build container image (immutable artifact), test locally (exact same environment that will run in production), and deploy to cloud (same image runs on developer laptop and production servers). This eliminates "works on my machine" problems where application functions in development but fails in production due to environment differences.</p>
+
+        <p>For NextGen TechWorks, containers (Docker) serve as primary virtualization approach: applications developed in containers locally (Week 10 installation), tested in containers on staging (GCP Cloud Run or Compute Engine), and deployed in containers to production (Cloud Run for serverless scaling or Compute Engine for traditional servers). Virtual machines remain available (VirtualBox locally, Compute Engine in cloud) for specific use cases requiring different OS (Windows developer testing Linux deployment) or complete isolation (running untrusted code).</p>
+
+        <p><strong>Cloud Services Architecture and Selection</strong></p>
+        <p>The cloud services selection—which specific GCP services to use for different requirements—involves mapping business needs to appropriate service tiers (IaaS, PaaS, Serverless) based on management overhead, cost, and scalability requirements.</p>
+
+        <p>For backup requirements (Week 8's 3-2-1 strategy third copy), Backblaze Computer Backup provides superior simplicity over GCP Cloud Storage. Backblaze charges flat £6 per computer monthly for unlimited backup with continuous automatic sync—install software, it handles everything. Cloud Storage requires manual scripting (which files to backup, how often, retention policy), costs £20+ monthly for terabyte, and demands ongoing maintenance. The £30 monthly (five computers) represents best value for hassle-free offsite backup meeting business continuity requirements.</p>
+
+        <p>For static website hosting (company website, documentation, portfolios), Netlify free tier surpasses GCP Cloud Storage's static site hosting. Netlify provides continuous deployment (push to GitHub, site automatically rebuilds and deploys), automatic HTTPS certificates, CDN distribution, and form handling at zero cost. Cloud Storage static hosting requires manual upload, separate certificate management, and CDN configuration. Netlify's developer experience and zero cost make it obvious choice for static sites.</p>
+
+        <p>For application hosting, GCP Cloud Run provides modern serverless container platform superior to traditional VM approach. Cloud Run executes containers on-demand (HTTP request arrives, container starts, processes request, shuts down), billing per request rather than continuous server runtime. This pay-per-use model costs less for variable traffic (zero cost during nights/weekends when traffic is minimal) and automatically scales (provisions more containers during traffic spikes without manual intervention). Developers deploy containers without managing servers, OS patches, or scaling configuration.</p>
+
+        <p>Cloud Run's stateless architecture (containers don't persist data between requests) requires application design considerations. Session state moves to database or distributed cache (Redis), uploaded files save to Cloud Storage rather than local disk, and background jobs use separate service (Cloud Tasks, Cloud Scheduler). These architecture patterns are modern best practices regardless—stateless applications scale better and tolerate failures more gracefully than stateful traditional applications.</p>
+
+        <p>For applications requiring persistent connections (WebSockets for real-time features) or always-on background processing, traditional Compute Engine VMs remain appropriate. The e2-series instances (£7-30 monthly depending on size) provide Linux VM running continuously, accepting SSH connections for management, and supporting any application architecture. The management overhead (OS updates, security hardening, monitoring) returns but provides maximum flexibility.</p>
+
+        <p>Database hosting decision (self-hosted on VM versus Cloud SQL managed service) involves cost-convenience tradeoff. PostgreSQL installed on e2-small VM (£15/month total) requires manual backup configuration, security hardening, and upgrade management but avoids Cloud SQL's £10-45 monthly fee. Cloud SQL (starting £10/month for smallest instance) provides automatic backups, security patches, high availability option, and connection pooling but costs more. The recommendation—start self-hosted, migrate to Cloud SQL when revenue justifies reduced management burden—aligns costs with business maturity.</p>
+
+        <p><strong>Migration Path and Deployment Strategy</strong></p>
+        <p>The phased migration plan—current state (all local infrastructure), initial cloud adoption (backup and development), production deployment (containerized applications), and mature state (full cloud infrastructure)—provides structured path minimizing risk and cost while building cloud capabilities incrementally.</p>
+
+        <p>Phase 1 (Months 1-6, current): On-premise development infrastructure (Weeks 1-11 complete). All compute local (workstations), all storage local (SSDs), all networking local (office LAN). Developers build applications, commit to GitHub, test locally with Docker. Cloud services limited to backup (Backblaze £30/month) and version control (GitHub free). This phase establishes development practices and builds initial applications without cloud costs.</p>
+
+        <p>Phase 2 (Months 7-9): Initial cloud deployment begins with low-risk services. Company website deploys to Netlify (free static hosting), establishing cloud deployment practice without financial commitment. Staging environment (GCP f1-micro VM or Cloud Run free tier) enables testing deployments before production, building cloud operations experience. CI/CD pipeline (GitHub Actions triggering Cloud Run deployment) automates deployment process, establishing foundation for production workflows. This phase introduces cloud infrastructure while remaining within free tiers (zero additional cost beyond backup).</p>
+
+        <p>Phase 3 (Months 10-12): Production deployment launches first revenue-generating application. Cloud Run hosts application (£5-15/month based on traffic), managed database stores user data (£10/month Cloud SQL or self-hosted), and domain name points to cloud infrastructure. Monitoring (GCP Cloud Monitoring free tier) tracks application health and performance. This phase transitions from experimentation to production use, incurring modest cloud costs (£15-35/month beyond backup) justified by application revenue.</p>
+
+        <p>Phase 4 (Year 2 onward): Mature cloud infrastructure scales with business. Multiple applications deploy to cloud, traffic increases requiring larger instances or more Cloud Run invocations, high availability configurations add redundancy, and advanced services (load balancing, CDN, managed caching) optimize performance. Cloud costs grow to £100-200 monthly but represent small percentage of business revenue at this maturity level.</p>
+
+        <p>The infrastructure-as-code practice (defining cloud resources in configuration files rather than manual console clicking) ensures reproducibility and version control. Terraform or gcloud command scripts capture infrastructure configuration in Git, enabling disaster recovery (rebuild entire infrastructure from code if accidentally deleted), environment duplication (create staging environment identical to production), and team collaboration (infrastructure changes reviewed like application code changes).</p>
+
+        <p><strong>Disaster Recovery and Business Continuity</strong></p>
+        <p>The disaster recovery strategy builds on Week 8's backup framework, extending from local hardware failure scenarios to complete infrastructure loss scenarios (office fire, equipment theft, natural disaster). The 3-2-1 backup rule (three copies, two media types, one offsite) already provides data protection: primary SSD, secondary SSD, cloud backup. This protects against hardware failure (restore from secondary SSD), local disaster (restore from cloud backup), and accidental deletion (recover from backup).</p>
+
+        <p>Cloud infrastructure disaster recovery differs from data backup—instead of backing up servers, containerized applications and infrastructure-as-code enable rapid recreation. If production infrastructure is deleted or compromised, deployment process rebuilds: pull application code from GitHub, build container image, deploy to Cloud Run, restore database from automatic Cloud SQL backup. Recovery time objective (RTO) of four hours is achievable: database restore takes 15-30 minutes, container deployment takes minutes, DNS propagation takes up to two hours.</p>
+
+        <p>Recovery point objective (RPO) of 24 hours (maximum acceptable data loss) is achieved through daily database backups. Cloud SQL automatic backups run daily, retaining seven days of backup history. Custom backup scripts can reduce RPO to hours or minutes if business requirements justify additional backup frequency and storage costs.</p>
+
+        <p><strong>Real-World Application and Business Impact</strong></p>
+        <p>The cloud computing strategy directly supports business objectives: launching products quickly (deploy to cloud in minutes versus weeks to procure servers), scaling to meet demand (automatic scaling handles traffic growth), and maintaining reliability (cloud provider SLAs exceed single-server uptime). The capital efficiency (£5,361 infrastructure investment in Weeks 1-11, minimal cloud costs Year 1) maximizes resources available for product development and customer acquisition rather than infrastructure.</p>
+
+        <p>The phased approach manages risk appropriately—not committing to expensive cloud contracts before proving business model, but establishing cloud capabilities early enough to deploy products when ready. The free tier strategy (maximizing GCP Always Free and trial credit usage) extends runway, particularly valuable during startup phase when every pound of capital enables additional development time or marketing spend.</p>
+
+        <p><strong>Budget Planning and Total Cost Analysis</strong></p>
+        <p>Week 12's £0 infrastructure investment (all cloud services either free tier or operational expense) completes the 12-week infrastructure deployment without additional capital requirement. Total infrastructure capital investment across all weeks: £5,361. This represents complete development environment for five-person software company—significantly less than £10,000-15,000 typical for traditional server-based infrastructure.</p>
+
+        <p>The operational expense introduction (£30-60 monthly cloud costs in Year 1) represents new category distinct from capital infrastructure investment. These recurring costs (backup, hosting, managed services) are appropriately budgeted as operating expense, paid from monthly revenue once applications generate income. The phased cost growth (£30/month initially, £35-60/month after production deployment, £100-200/month at scale) aligns spending with business development and revenue generation.</p>
+
+        <p>The total first-year technology cost (£5,361 infrastructure + £360-720 operational cloud = £5,721-6,081) provides context for overall business budget. For comparison, single developer annual salary (£30,000-50,000) far exceeds technology infrastructure costs. The technology investment represents approximately 10-15% of first-year operating costs (assuming £40,000 average developer cost × 5 = £200,000 personnel costs), appropriate allocation demonstrating cost-effective infrastructure procurement without sacrificing capability or productivity.</p>
+
+        <h4>Conclusion</h4>
+        <p>Week 12's cloud computing and virtualization strategy completes NextGen TechWorks' IT infrastructure implementation through Google Cloud Platform selection, containerization-first deployment approach, and phased migration plan minimizing initial costs while establishing foundation for scalable production infrastructure. The combination of generous free tiers, strategic service selection, and incremental adoption enables zero infrastructure investment in Week 12 while positioning company for cloud-based product deployment, supporting business growth through elastic scaling, and maintaining capital efficiency during critical startup phase.</p>
+
+        <p>The complete 12-week infrastructure deployment (Weeks 1-12, total £5,361 capital investment plus £30-60/month operational costs) provides professional development environment, secure and reliable infrastructure, and cloud deployment capability appropriate for modern software development company at costs significantly below traditional infrastructure alternatives while delivering superior flexibility, scalability, and business continuity capabilities.</p>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <a href="week_11_mobile_ides.html">← Previous: Week 11 (Mobile & IDEs)</a> | 
+            <a href="../key_findings.html">Next: Key Findings →</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

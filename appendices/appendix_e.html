@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Appendix E: Network Architecture">
+    <meta name="keywords" content="Network Architecture, Network Topology, IP Allocation, VLAN, Network Equipment">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Appendix E: Network Architecture | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#appendices">Appendices</a> &gt; Appendix E: Network Architecture</small></p>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_d.html">← Previous: Appendix D (Peripherals)</a> | 
+            <a href="appendix_f.html">Next: Appendix F (Network Config) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#topology">Network Topology Diagram</a></li>
+            <li><a href="#ip-allocation">IP Address Allocation Scheme</a></li>
+            <li><a href="#vlan">VLAN Configuration</a></li>
+            <li><a href="#switch-ports">Switch Port Configuration</a></li>
+            <li><a href="#equipment">Network Equipment Details</a></li>
+            <li><a href="#cables">Cable Specifications</a></li>
+            <li><a href="#invoice">Hardware Invoice Documentation</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Appendix E: Network Architecture</h1>
+
+        <h2 id="topology">Network Topology Diagram</h2>
+        <pre>
+INTERNET
+    |
+ISP Modem/Router
+    |
+(WAN Connection)
+    |
+┌─────────────────────────────┐
+│   UniFi Dream Machine       │
+│   (Router/Firewall/AP)      │
+│   IP: 192.168.1.1           │
+│   - DHCP Server             │
+│   - DNS (8.8.8.8)           │
+│   - IDS/IPS                 │
+│   - VPN Server              │
+└─────────────┬───────────────┘
+              │ (LAN Connection)
+              │
+┌─────────────────────────────┐
+│  UniFi Switch Lite 16 PoE   │
+│  IP: 192.168.1.2            │
+│  - 16 Ports (8 PoE)         │
+│  - VLAN Support             │
+│  - Port Profiles            │
+└─────────────┬───────────────┘
+              │
+    ┌─────────┼─────────┐
+    │         │         │
+[Workstations] [Infrastructure] [WiFi]
+    │         │         │
+┌───┴───┐ ┌───┴───┐ ┌──┴──┐
+│       │ │       │ │     │
+Port 1-5  Port 6  Port 7  Port 8
+WS 1-5    Printer Uplink  U6 Lite
+.10-.14   .30     to UDM  .3 (PoE)
+          │                │
+      Port 9-16        WiFi Coverage
+      Available            │
+      (Future)      ┌──────┴──────┐
+                    │             │
+                Staff SSID    Guest SSID
+              "NextGen-Staff" "NextGen-Guest"
+              192.168.1.100+  192.168.2.100+
+              (VLAN 1)        (VLAN 2)
+              Full Access     Internet Only
+        </pre>
+
+        <hr>
+
+        <h2 id="ip-allocation">IP Address Allocation Scheme</h2>
+        <p><strong>Network:</strong> 192.168.1.0/24 (255.255.255.0)<br>
+        <strong>Usable IPs:</strong> 192.168.1.1 - 192.168.1.254 (254 addresses)</p>
+
+        <table border="1">
+            <tr>
+                <th>Range</th>
+                <th>Purpose</th>
+                <th>Type</th>
+                <th>Example</th>
+            </tr>
+            <tr>
+                <td>192.168.1.1</td>
+                <td>Network gateway (UDM)</td>
+                <td>Static</td>
+                <td>Router</td>
+            </tr>
+            <tr>
+                <td>192.168.1.2-9</td>
+                <td>Network infrastructure</td>
+                <td>Static</td>
+                <td>Switch, AP</td>
+            </tr>
+            <tr>
+                <td>192.168.1.10-19</td>
+                <td>Workstations</td>
+                <td>DHCP</td>
+                <td>Developer PCs</td>
+            </tr>
+            <tr>
+                <td>192.168.1.20-29</td>
+                <td>Reserved future workstations</td>
+                <td>DHCP</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>192.168.1.30-39</td>
+                <td>Printers & peripherals</td>
+                <td>Static</td>
+                <td>LaserJet</td>
+            </tr>
+            <tr>
+                <td>192.168.1.40-49</td>
+                <td>Servers (if deployed)</td>
+                <td>Static</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>192.168.1.50-99</td>
+                <td>Reserved infrastructure</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>192.168.1.100-199</td>
+                <td>WiFi DHCP pool (staff)</td>
+                <td>DHCP</td>
+                <td>Laptops, phones</td>
+            </tr>
+            <tr>
+                <td>192.168.1.200-254</td>
+                <td>Reserved</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+        </table>
+
+        <p><strong>Guest Network:</strong> 192.168.2.0/24 (VLAN 2, isolated)</p>
+
+        <hr>
+
+        <h2 id="vlan">VLAN Configuration</h2>
+
+        <h3>VLAN 1 (Default - Staff Network):</h3>
+        <ul>
+            <li><strong>Networks:</strong> 192.168.1.0/24</li>
+            <li><strong>Purpose:</strong> Internal business use</li>
+            <li><strong>Access:</strong> Full internal resources, internet</li>
+            <li><strong>Devices:</strong> Workstations, printers, staff WiFi</li>
+            <li><strong>Security:</strong> WPA3 encryption, firewall rules</li>
+        </ul>
+
+        <h3>VLAN 2 (Guest Network):</h3>
+        <ul>
+            <li><strong>Networks:</strong> 192.168.2.0/24</li>
+            <li><strong>Purpose:</strong> Visitor internet access</li>
+            <li><strong>Access:</strong> Internet ONLY (no internal resources)</li>
+            <li><strong>Firewall:</strong> Block access to 192.168.1.0/24</li>
+            <li><strong>Security:</strong> WPA3, bandwidth limit (10 Mbps per device)</li>
+            <li><strong>DHCP:</strong> 24-hour lease, auto-expiry</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="switch-ports">Switch Port Configuration</h2>
+
+        <table border="1">
+            <tr>
+                <th>Port</th>
+                <th>Device</th>
+                <th>VLAN</th>
+                <th>PoE</th>
+                <th>Profile</th>
+                <th>Notes</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Workstation 1</td>
+                <td>1</td>
+                <td>No</td>
+                <td>Desktop</td>
+                <td>Dev PC</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Workstation 2</td>
+                <td>1</td>
+                <td>No</td>
+                <td>Desktop</td>
+                <td>Dev PC</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Workstation 3</td>
+                <td>1</td>
+                <td>No</td>
+                <td>Desktop</td>
+                <td>Dev PC</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Workstation 4</td>
+                <td>1</td>
+                <td>No</td>
+                <td>Desktop</td>
+                <td>Dev PC</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Workstation 5</td>
+                <td>1</td>
+                <td>No</td>
+                <td>Desktop</td>
+                <td>Dev PC</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>HP Printer</td>
+                <td>1</td>
+                <td>No</td>
+                <td>Printer</td>
+                <td>Static IP .30</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>UDM Uplink</td>
+                <td>All</td>
+                <td>No</td>
+                <td>Trunk</td>
+                <td>To router</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>UniFi U6 Lite AP</td>
+                <td>All</td>
+                <td>Yes</td>
+                <td>AP</td>
+                <td>PoE 12W</td>
+            </tr>
+            <tr>
+                <td>9-16</td>
+                <td>Available</td>
+                <td>1</td>
+                <td>Varies</td>
+                <td>-</td>
+                <td>Future expansion</td>
+            </tr>
+        </table>
+
+        <p><strong>PoE Budget:</strong></p>
+        <ul>
+            <li><strong>Total available:</strong> 45W (802.3at)</li>
+            <li><strong>Port 8 (U6 Lite):</strong> 12W</li>
+            <li><strong>Remaining:</strong> 33W (supports 1-2 additional APs or IP phones)</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="equipment">Network Equipment Details</h2>
+
+        <h3>UniFi Dream Machine (UDM):</h3>
+        <ul>
+            <li><strong>Model:</strong> UDM (1st generation)</li>
+            <li><strong>Interfaces:</strong> 1× WAN (Gigabit), 4× LAN (Gigabit)</li>
+            <li><strong>WiFi:</strong> Integrated WiFi 5 (disabled, using U6 Lite instead)</li>
+            <li><strong>Controller:</strong> Built-in UniFi Network application</li>
+            <li><strong>Storage:</strong> None (UDM Pro has HDD bay, base UDM does not)</li>
+            <li><strong>PoE:</strong> No (requires external PoE switch)</li>
+            <li><strong>Management:</strong> https://192.168.1.1 or unifi.ui.com</li>
+        </ul>
+
+        <h3>UniFi Switch Lite 16 PoE:</h3>
+        <ul>
+            <li><strong>Model:</strong> USW-Lite-16-PoE</li>
+            <li><strong>Ports:</strong> 16× Gigabit Ethernet (8 PoE+)</li>
+            <li><strong>PoE Standard:</strong> 802.3at (PoE+), 25.5W per port</li>
+            <li><strong>Total PoE Budget:</strong> 45W</li>
+            <li><strong>Switching Capacity:</strong> 32 Gbps</li>
+            <li><strong>Forwarding Rate:</strong> 23.8 Mpps</li>
+            <li><strong>Fanless:</strong> Yes (silent operation)</li>
+            <li><strong>Managed:</strong> Yes (via UniFi Controller)</li>
+            <li><strong>Management:</strong> Via UDM controller</li>
+        </ul>
+
+        <h3>UniFi U6 Lite Access Point:</h3>
+        <ul>
+            <li><strong>Model:</strong> U6-Lite</li>
+            <li><strong>WiFi Standard:</strong> WiFi 6 (802.11ax)</li>
+            <li><strong>Bands:</strong> Dual-band (2.4 GHz + 5 GHz concurrent)</li>
+            <li><strong>Speed:</strong> 300 Mbps (2.4 GHz) + 1200 Mbps (5 GHz) = 1.5 Gbps total</li>
+            <li><strong>Clients:</strong> 300+ concurrent</li>
+            <li><strong>Coverage:</strong> Up to 75 m² (807 sq ft)</li>
+            <li><strong>PoE:</strong> 802.3af (12W consumption)</li>
+            <li><strong>Mounting:</strong> Ceiling or wall (kit included)</li>
+            <li><strong>Antenna:</strong> Internal 2×2 MIMO</li>
+            <li><strong>Management:</strong> Via UDM controller</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="cables">Cable Specifications</h2>
+
+        <h3>Cat6 Ethernet Cables (10× 5-meter lengths):</h3>
+        <ul>
+            <li><strong>Category:</strong> Cat6 UTP (Unshielded Twisted Pair)</li>
+            <li><strong>Bandwidth:</strong> 250 MHz</li>
+            <li><strong>Speed:</strong> 1 Gbps up to 100m, 10 Gbps up to 55m</li>
+            <li><strong>Connector:</strong> RJ-45 (8P8C)</li>
+            <li><strong>Wiring:</strong> TIA/EIA-568-B standard</li>
+            <li><strong>Color:</strong> Blue (standard network cable color)</li>
+            <li><strong>Length:</strong> 5 meters (16.4 feet)</li>
+            <li><strong>Use case:</strong> Desk to wall patch, workstation to switch</li>
+        </ul>
+
+        <h3>Cable Management:</h3>
+        <ul>
+            <li><strong>Cable ties:</strong> Velcro straps (reusable)</li>
+            <li><strong>Cable routing:</strong> Under desk, along wall baseboards</li>
+            <li><strong>Labeling:</strong> Both ends labeled (e.g., "WS1-Port1")</li>
+            <li><strong>Testing:</strong> Cable tester verification before deployment</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="invoice">Hardware Invoice Documentation</h2>
+
+        <h3>UniFi Equipment Pricing (ui.com, January 2026):</h3>
+        <table border="1">
+            <tr>
+                <th>Product</th>
+                <th>SKU</th>
+                <th>Unit Price (GBP)</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+            <tr>
+                <td>UniFi Dream Machine</td>
+                <td>UDM</td>
+                <td>£299.00</td>
+                <td>1</td>
+                <td>£299.00</td>
+            </tr>
+            <tr>
+                <td>UniFi Switch Lite 16 PoE</td>
+                <td>USW-Lite-16-PoE</td>
+                <td>£166.32</td>
+                <td>1</td>
+                <td>£166.32</td>
+            </tr>
+            <tr>
+                <td>UniFi U6 Lite</td>
+                <td>U6-Lite</td>
+                <td>£183.05</td>
+                <td>1</td>
+                <td>£183.05</td>
+            </tr>
+            <tr>
+                <td>Cat6 Ethernet Cable 5m</td>
+                <td>Generic</td>
+                <td>£9.99</td>
+                <td>10</td>
+                <td>£99.90</td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>SUBTOTAL</strong></td>
+                <td><strong>£748.27</strong></td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>Shipping</strong></td>
+                <td><strong>£0.00 (free over £100)</strong></td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>VAT (20%)</strong></td>
+                <td><strong>£149.65</strong></td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>TOTAL</strong></td>
+                <td><strong>£897.92</strong></td>
+            </tr>
+        </table>
+
+        <h3>Purchase Method:</h3>
+        <ul>
+            <li><strong>Vendor:</strong> ui.com (official Ubiquiti store)</li>
+            <li><strong>Payment:</strong> Business credit card</li>
+            <li><strong>Shipping:</strong> 3-5 business days (UK warehouse)</li>
+            <li><strong>Warranty:</strong> UniFi equipment 1-year manufacturer</li>
+        </ul>
+
+        <h3>Alternative Retailers (Price Comparison):</h3>
+        <ul>
+            <li><strong>Scan.co.uk:</strong> Similar pricing, £5-10 premium</li>
+            <li><strong>Amazon.co.uk:</strong> UDM £310, Switch £180, AP £195 (higher pricing)</li>
+            <li><strong>Recommendation:</strong> Purchase directly from ui.com for best pricing and genuine products</li>
+        </ul>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- PREVIOUS/NEXT NAVIGATION -->
+    <nav>
+        <p>
+            <a href="appendix_d.html">← Previous: Appendix D (Peripherals)</a> | 
+            <a href="appendix_f.html">Next: Appendix F (Network Config) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- APPENDIX NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <strong>Appendices:</strong>
+            <a href="appendix_a.html">A</a> | 
+            <a href="appendix_b.html">B</a> | 
+            <a href="appendix_c.html">C</a> | 
+            <a href="appendix_d.html">D</a> | 
+            <a href="appendix_e.html">E</a> | 
+            <a href="appendix_f.html">F</a> | 
+            <a href="appendix_g.html">G</a> | 
+            <a href="appendix_h.html">H</a> | 
+            <a href="appendix_i.html">I</a> | 
+            <a href="appendix_j.html">J</a> | 
+            <a href="appendix_k.html">K</a> | 
+            <a href="appendix_l.html">L</a> | 
+            <a href="appendix_m.html">M</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

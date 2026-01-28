@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Week 3: Storage Devices - NVMe SSD selection for NextGen TechWorks development workstations">
+    <meta name="keywords" content="Storage, SSD, NVMe, Hard Drive, Data Backup, WD Black SN770">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Week 3: Storage Devices | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#weekly-tasks">Weekly Tasks</a> &gt; Week 3: Storage Devices</small></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (TOP) -->
+    <nav>
+        <p>
+            <a href="week_02_system_unit.html">← Previous: Week 2 (System Unit)</a> | 
+            <a href="week_04_peripherals.html">Next: Week 4 (Peripherals) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#objective">📌 Objective</a></li>
+            <li><a href="#research">🔍 Research</a></li>
+            <li><a href="#analysis">📊 Analysis</a></li>
+            <li><a href="#decisions">✅ Decisions</a></li>
+            <li><a href="#budget">💰 Budget</a></li>
+            <li><a href="#evidence">📸 Evidence</a></li>
+            <li><a href="#written-commentary">✍️ Written Commentary</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Week 3: Storage Devices</h1>
+
+        <h2 id="objective">📌 Objective</h2>
+        <p>To select appropriate storage solutions that provide fast access to development files, ensure data security through redundancy, and support efficient backup strategies while maintaining cost-effectiveness for all five development workstations.</p>
+
+        <h3>Key Goals:</h3>
+        <ul>
+            <li>Provide high-speed NVMe storage for OS and active development work</li>
+            <li>Implement dual-drive strategy for data redundancy</li>
+            <li>Ensure sufficient capacity for growing project repositories</li>
+            <li>Minimize data loss risk through SSD reliability</li>
+            <li>Support fast compilation, testing, and deployment workflows</li>
+            <li>Equip all 5 workstations with identical storage configurations</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="research">🔍 Research</h2>
+
+        <h3>Storage Requirements Analysis (Per Workstation):</h3>
+
+        <h4>Operating System and Base Software:</h4>
+        <ul>
+            <li>Windows 11 Pro or Ubuntu: 50-100GB</li>
+            <li>System updates and recovery partition: 20-30GB</li>
+        </ul>
+
+        <h4>Development Tools and Environments:</h4>
+        <ul>
+            <li>IDEs (VS Code, JetBrains if used): 5-10GB</li>
+            <li>Docker Desktop and images: 50-100GB</li>
+            <li>Local databases (PostgreSQL, MongoDB): 20-40GB</li>
+            <li>Node.js, Python, Go runtimes: 10-20GB</li>
+            <li>Git and version control tools: 2-5GB</li>
+        </ul>
+
+        <h4>Active Development Projects:</h4>
+        <ul>
+            <li>Source code repositories (10-20 active projects): 20-50GB</li>
+            <li>Git history and branches: 10-30GB</li>
+            <li>Dependencies (node_modules, Python packages): 100-200GB</li>
+            <li>Build artifacts and compiled code: 30-50GB</li>
+            <li>Test data and fixtures: 10-20GB</li>
+        </ul>
+
+        <h4>Documentation and Resources:</h4>
+        <ul>
+            <li>Downloaded documentation, PDFs: 5-10GB</li>
+            <li>Sample projects and tutorials: 10-20GB</li>
+            <li>Video tutorials and recorded meetings: 20-50GB</li>
+        </ul>
+
+        <p><strong>Estimated Total Per Workstation:</strong> 400-800GB active use</p>
+        <p><strong>Recommended Capacity:</strong> 1TB primary + 2TB backup/archive</p>
+
+        <h3>Technology Comparison:</h3>
+
+        <h4>HDD (Hard Disk Drive):</h4>
+        <ul>
+            <li>Technology: Magnetic platters, mechanical read/write heads</li>
+            <li>Sequential Read Speed: 80-160 MB/s</li>
+            <li>Random Access: Slow (mechanical seek time 8-15ms)</li>
+            <li>Durability: Fragile (moving parts vulnerable to shock)</li>
+            <li>Noise: 20-30 dBA (audible clicking, whirring)</li>
+            <li>Power Consumption: 6-10W active, 1-2W idle</li>
+            <li>Lifespan: 3-5 years typical, higher failure rate</li>
+            <li>Cost: £0.02-0.04 per GB</li>
+        </ul>
+
+        <h4>SSD (Solid State Drive) - SATA:</h4>
+        <ul>
+            <li>Technology: NAND flash memory, no moving parts</li>
+            <li>Sequential Read Speed: 500-550 MB/s</li>
+            <li>Random Access: Fast (0.1ms access time)</li>
+            <li>Durability: Shock resistant (no mechanical parts)</li>
+            <li>Noise: 0 dBA (completely silent)</li>
+            <li>Power Consumption: 2-3W active, &lt;0.5W idle</li>
+            <li>Lifespan: 5-10 years, lower failure rate</li>
+            <li>Cost: £0.08-0.12 per GB</li>
+        </ul>
+
+        <h4>SSD - NVMe PCIe Gen 3:</h4>
+        <ul>
+            <li>Technology: NAND flash via PCIe 3.0 interface</li>
+            <li>Sequential Read Speed: 2000-3500 MB/s</li>
+            <li>Random Access: Very fast (&lt;0.1ms)</li>
+            <li>All other characteristics: Same as SATA SSD</li>
+            <li>Cost: £0.06-0.10 per GB</li>
+        </ul>
+
+        <h4>SSD - NVMe PCIe Gen 4:</h4>
+        <ul>
+            <li>Technology: NAND flash via PCIe 4.0 interface (double bandwidth)</li>
+            <li>Sequential Read Speed: 5000-7000 MB/s</li>
+            <li>Sequential Write Speed: 4000-6000 MB/s</li>
+            <li>Random Access: Extremely fast</li>
+            <li>All other characteristics: Same as Gen 3</li>
+            <li>Cost: £0.07-0.12 per GB (premium narrowing)</li>
+        </ul>
+
+        <p><strong>Conclusion:</strong> NVMe Gen 4 SSD essential for development workloads due to:</p>
+        <ul>
+            <li>30-60× faster than HDD</li>
+            <li>10× faster than SATA SSD</li>
+            <li>1.5-2× faster than Gen 3 NVMe</li>
+            <li>Silent operation</li>
+            <li>Superior reliability</li>
+            <li>Future-proofing (Gen 4 becoming standard)</li>
+        </ul>
+
+        <h3>Data Security Considerations:</h3>
+
+        <h4>Single Point of Failure Risk:</h4>
+        <ul>
+            <li>Single drive configuration: All data lost if drive fails</li>
+            <li>Dual drive configuration: Reduces risk through redundancy</li>
+        </ul>
+
+        <h4>Backup Strategy (3-2-1 Rule):</h4>
+        <ul>
+            <li>3 copies of data</li>
+            <li>2 different storage media</li>
+            <li>1 offsite copy (cloud backup in Week 8/12)</li>
+        </ul>
+
+        <h4>SSD Reliability Advantages:</h4>
+        <ul>
+            <li>No moving parts = lower mechanical failure rate</li>
+            <li>Shock resistant (can withstand drops, vibrations)</li>
+            <li>MTBF (Mean Time Between Failure): 1.5-2 million hours</li>
+            <li>TBW (Terabytes Written) endurance ratings ensure longevity</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="analysis">📊 Analysis</h2>
+
+        <h3>SSD vs HDD Detailed Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Feature</th>
+                <th>HDD</th>
+                <th>SATA SSD</th>
+                <th>NVMe Gen 3</th>
+                <th>NVMe Gen 4</th>
+                <th>Winner</th>
+            </tr>
+            <tr>
+                <td>Sequential Read</td>
+                <td>120 MB/s</td>
+                <td>550 MB/s</td>
+                <td>3500 MB/s</td>
+                <td>5150 MB/s</td>
+                <td>Gen 4 ✅</td>
+            </tr>
+            <tr>
+                <td>Sequential Write</td>
+                <td>120 MB/s</td>
+                <td>520 MB/s</td>
+                <td>3000 MB/s</td>
+                <td>4900 MB/s</td>
+                <td>Gen 4 ✅</td>
+            </tr>
+            <tr>
+                <td>Random Read IOPS</td>
+                <td>100</td>
+                <td>90,000</td>
+                <td>600,000</td>
+                <td>1,000,000</td>
+                <td>Gen 4 ✅</td>
+            </tr>
+            <tr>
+                <td>OS Boot Time</td>
+                <td>45-60 sec</td>
+                <td>15-20 sec</td>
+                <td>10-12 sec</td>
+                <td>8-10 sec</td>
+                <td>Gen 4 ✅</td>
+            </tr>
+            <tr>
+                <td>Application Launch</td>
+                <td>Slow</td>
+                <td>Fast</td>
+                <td>Very Fast</td>
+                <td>Fastest</td>
+                <td>Gen 4 ✅</td>
+            </tr>
+            <tr>
+                <td>Durability</td>
+                <td>Fragile</td>
+                <td>Excellent</td>
+                <td>Excellent</td>
+                <td>Excellent</td>
+                <td>SSD ✅</td>
+            </tr>
+            <tr>
+                <td>Noise Level</td>
+                <td>25 dBA</td>
+                <td>0 dBA</td>
+                <td>0 dBA</td>
+                <td>0 dBA</td>
+                <td>SSD ✅</td>
+            </tr>
+            <tr>
+                <td>Power Draw (Active)</td>
+                <td>8W</td>
+                <td>3W</td>
+                <td>4W</td>
+                <td>5W</td>
+                <td>SATA</td>
+            </tr>
+            <tr>
+                <td>Lifespan</td>
+                <td>3-5 years</td>
+                <td>7-10 years</td>
+                <td>7-10 years</td>
+                <td>7-10 years</td>
+                <td>SSD ✅</td>
+            </tr>
+            <tr>
+                <td>Price (1TB)</td>
+                <td>£35</td>
+                <td>£60</td>
+                <td>£55</td>
+                <td>£68</td>
+                <td>HDD</td>
+            </tr>
+            <tr>
+                <td>Price (2TB)</td>
+                <td>£50</td>
+                <td>£110</td>
+                <td>£85</td>
+                <td>£95</td>
+                <td>HDD</td>
+            </tr>
+        </table>
+
+        <h3>Real-World Performance Impact (Development Workflows):</h3>
+        <ul>
+            <li>npm install (large project): HDD 8min → Gen 4 SSD 45sec (10× faster)</li>
+            <li>Docker build (Node.js app): HDD 5min → Gen 4 SSD 35sec (8× faster)</li>
+            <li>Git clone (large repo): HDD 3min → Gen 4 SSD 15sec (12× faster)</li>
+            <li>IDE project indexing: HDD 90sec → Gen 4 SSD 8sec (11× faster)</li>
+            <li>Full project compile: HDD 4min → Gen 4 SSD 28sec (8× faster)</li>
+        </ul>
+
+        <p><strong>Conclusion:</strong> Gen 4 NVMe SSD provides transformative performance improvement for development workflows. The price premium (£33 for 1TB vs HDD) is negligible compared to developer time savings (15-30 minutes daily per developer).</p>
+
+        <h3>Storage Configuration Options:</h3>
+        <table border="1">
+            <tr>
+                <th>Configuration</th>
+                <th>Drives</th>
+                <th>Total Capacity</th>
+                <th>Speed</th>
+                <th>Cost</th>
+                <th>Pros</th>
+                <th>Cons</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Single 1TB Gen 4</td>
+                <td>1</td>
+                <td>1TB</td>
+                <td>5150 MB/s</td>
+                <td>£68</td>
+                <td>Low cost, simple</td>
+                <td>No redundancy, limited space</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>1TB Gen 4 + 2TB HDD</td>
+                <td>2</td>
+                <td>3TB</td>
+                <td>Mixed</td>
+                <td>£118</td>
+                <td>Large capacity</td>
+                <td>HDD slow for backups, noise</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>1TB + 1TB Gen 4</td>
+                <td>2</td>
+                <td>2TB</td>
+                <td>Both fast</td>
+                <td>£136</td>
+                <td>All-SSD speed</td>
+                <td>Limited capacity</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>1TB + 2TB Gen 4</td>
+                <td>2</td>
+                <td>3TB</td>
+                <td>Both fast</td>
+                <td>£163</td>
+                <td>Speed + capacity + redundancy</td>
+                <td>Highest cost</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>2TB Gen 4 only</td>
+                <td>1</td>
+                <td>2TB</td>
+                <td>5150 MB/s</td>
+                <td>£130</td>
+                <td>Good capacity, single drive</td>
+                <td>No redundancy</td>
+                <td>❌</td>
+            </tr>
+        </table>
+
+        <h4>Analysis:</h4>
+        <ul>
+            <li>Single drive configurations: Unacceptable for business (no redundancy)</li>
+            <li>HDD hybrid: Defeats purpose of quiet, fast environment</li>
+            <li>1TB + 1TB: Insufficient backup space for long-term archives</li>
+            <li>1TB + 2TB selected: Optimal balance of speed, capacity, redundancy</li>
+        </ul>
+
+        <h3>Primary SSD Comparison (1TB Capacity):</h3>
+        <table border="1">
+            <tr>
+                <th>Model</th>
+                <th>Interface</th>
+                <th>Read Speed</th>
+                <th>Write Speed</th>
+                <th>Endurance (TBW)</th>
+                <th>Warranty</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Crucial P3</td>
+                <td>Gen 3</td>
+                <td>3500 MB/s</td>
+                <td>3000 MB/s</td>
+                <td>220 TBW</td>
+                <td>5 years</td>
+                <td>£50</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>WD Blue SN580</td>
+                <td>Gen 4</td>
+                <td>4150 MB/s</td>
+                <td>4000 MB/s</td>
+                <td>600 TBW</td>
+                <td>5 years</td>
+                <td>£65</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>WD Black SN770</td>
+                <td>Gen 4</td>
+                <td>5150 MB/s</td>
+                <td>4900 MB/s</td>
+                <td>600 TBW</td>
+                <td>5 years</td>
+                <td>£68</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Samsung 980 PRO</td>
+                <td>Gen 4</td>
+                <td>7000 MB/s</td>
+                <td>5000 MB/s</td>
+                <td>600 TBW</td>
+                <td>5 years</td>
+                <td>£80</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Crucial P5 Plus</td>
+                <td>Gen 4</td>
+                <td>6600 MB/s</td>
+                <td>5000 MB/s</td>
+                <td>600 TBW</td>
+                <td>5 years</td>
+                <td>£75</td>
+                <td>❌</td>
+            </tr>
+        </table>
+
+        <h4>Analysis:</h4>
+        <ul>
+            <li>Crucial P3: Gen 3 slower, lower endurance (220 vs 600 TBW)</li>
+            <li>WD Blue SN580: Good value but 20% slower than SN770</li>
+            <li>WD Black SN770: Best performance/price ratio, excellent endurance</li>
+            <li>Samsung 980 PRO: 36% faster reads but 18% more expensive, diminishing returns</li>
+            <li>Crucial P5 Plus: Good but £7 more than SN770 for similar performance</li>
+        </ul>
+
+        <p><strong>Decision:</strong> WD Black SN770 1TB (£68)</p>
+        <p><strong>Reason:</strong> Excellent Gen 4 performance (5150 MB/s) at mid-range price. Samsung's extra speed (7000 vs 5150 MB/s) provides &lt;2 second difference on typical operations, not worth £12 premium (18% cost increase) for development use.</p>
+
+        <h3>Secondary SSD Comparison (2TB Capacity):</h3>
+        <table border="1">
+            <tr>
+                <th>Model</th>
+                <th>Interface</th>
+                <th>Read Speed</th>
+                <th>Write Speed</th>
+                <th>Endurance (TBW)</th>
+                <th>Warranty</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+            <tr>
+                <td>Crucial P3</td>
+                <td>Gen 3</td>
+                <td>3500 MB/s</td>
+                <td>3000 MB/s</td>
+                <td>440 TBW</td>
+                <td>5 years</td>
+                <td>£85</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>WD Blue SN580</td>
+                <td>Gen 4</td>
+                <td>4150 MB/s</td>
+                <td>4000 MB/s</td>
+                <td>1200 TBW</td>
+                <td>5 years</td>
+                <td>£95</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Crucial P3 Plus</td>
+                <td>Gen 4</td>
+                <td>5000 MB/s</td>
+                <td>4200 MB/s</td>
+                <td>1200 TBW</td>
+                <td>5 years</td>
+                <td>£100</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>WD Black SN770</td>
+                <td>Gen 4</td>
+                <td>5150 MB/s</td>
+                <td>4850 MB/s</td>
+                <td>1200 TBW</td>
+                <td>5 years</td>
+                <td>£130</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Samsung 970 EVO Plus</td>
+                <td>Gen 3</td>
+                <td>3500 MB/s</td>
+                <td>3300 MB/s</td>
+                <td>1200 TBW</td>
+                <td>5 years</td>
+                <td>£105</td>
+                <td>❌</td>
+            </tr>
+        </table>
+
+        <h4>Analysis:</h4>
+        <ul>
+            <li>Crucial P3: Gen 3, slower (not future-proof)</li>
+            <li>WD Blue SN580: Best price/performance, Gen 4, high endurance</li>
+            <li>Crucial P3 Plus: £5 more for 20% faster reads (minimal real-world benefit for backup drive)</li>
+            <li>WD Black SN770: £35 more for 25% faster (unnecessary for secondary storage)</li>
+            <li>Samsung 970 EVO Plus: Gen 3, overpriced for older technology</li>
+        </ul>
+
+        <p><strong>Decision:</strong> WD Blue SN580 2TB (£95)</p>
+        <p><strong>Reason:</strong> Gen 4 speed at best price point. 4150 MB/s read speed more than adequate for backup/archive operations. £35 savings vs WD Black SN770 2TB while providing sufficient performance for secondary storage role. Excellent 1200 TBW endurance.</p>
+
+        <hr>
+
+        <h2 id="decisions">✅ Decisions</h2>
+        <h3>Final Storage Configuration (Per Workstation):</h3>
+
+        <h4>1. Primary SSD: WD Black SN770 1TB NVMe PCIe Gen 4 (£68)</h4>
+
+        <p><strong>Technical Specifications:</strong></p>
+        <ul>
+            <li>Interface: M.2 2280 (80mm), PCIe 4.0 x4, NVMe 1.4</li>
+            <li>Sequential Read: 5,150 MB/s</li>
+            <li>Sequential Write: 4,900 MB/s</li>
+            <li>Random Read: 740,000 IOPS (4KB blocks)</li>
+            <li>Random Write: 800,000 IOPS (4KB blocks)</li>
+            <li>Endurance: 600 TBW (Terabytes Written)</li>
+            <li>MTBF: 1.75 million hours</li>
+            <li>Warranty: 5 years</li>
+            <li>Power: 5.6W active, 30mW idle</li>
+            <li>NAND Type: TLC (Triple-Level Cell)</li>
+        </ul>
+
+        <p><strong>Usage Assignment:</strong></p>
+        <ul>
+            <li>Operating System (Windows 11 Pro or Ubuntu)</li>
+            <li>Development tools (VS Code, Docker, Git, databases)</li>
+            <li>Active project repositories and dependencies</li>
+            <li>Build artifacts and temporary files</li>
+            <li>System swap/page file</li>
+        </ul>
+
+        <p><strong>Justification:</strong></p>
+        <ul>
+            <li>Fastest WD consumer drive at mid-range price</li>
+            <li>5150 MB/s read speed provides excellent compilation performance</li>
+            <li>600 TBW endurance supports 5+ years of heavy development use</li>
+            <li>Average development workload: 20-30 GB/day writes</li>
+            <li>600 TBW = 600,000 GB ÷ 25 GB/day = 24,000 days = 65+ years theoretical</li>
+            <li>Real-world lifespan: 5-10 years (NAND degradation over time)</li>
+            <li>5-year warranty aligns with workstation replacement cycle</li>
+        </ul>
+
+        <h4>2. Secondary SSD: WD Blue SN580 2TB NVMe PCIe Gen 4 (£95)</h4>
+
+        <p><strong>Technical Specifications:</strong></p>
+        <ul>
+            <li>Interface: M.2 2280, PCIe 4.0 x4, NVMe 1.4</li>
+            <li>Sequential Read: 4,150 MB/s</li>
+            <li>Sequential Write: 4,000 MB/s</li>
+            <li>Random Read: 600,000 IOPS</li>
+            <li>Random Write: 700,000 IOPS</li>
+            <li>Endurance: 1,200 TBW (double the 1TB primary)</li>
+            <li>MTBF: 1.75 million hours</li>
+            <li>Warranty: 5 years</li>
+            <li>Power: 4.5W active, 30mW idle</li>
+            <li>NAND Type: TLC</li>
+        </ul>
+
+        <p><strong>Usage Assignment:</strong></p>
+        <ul>
+            <li>Completed project archives</li>
+            <li>Full repository backups (all branches, complete history)</li>
+            <li>User documents and personal files</li>
+            <li>Downloaded resources and documentation</li>
+            <li>Virtual machine images (if used)</li>
+            <li>Incremental and differential backups</li>
+        </ul>
+
+        <p><strong>Justification:</strong></p>
+        <ul>
+            <li>2× capacity of primary drive for extensive backup needs</li>
+            <li>4150 MB/s read speed still excellent (vs 120 MB/s HDD)</li>
+            <li>Fast enough for backup operations to complete quickly</li>
+            <li>1200 TBW endurance appropriate for backup workloads</li>
+            <li>£35 savings vs 2TB WD Black SN770 while providing adequate performance</li>
+        </ul>
+
+        <h3>Storage Strategy and Data Management:</h3>
+
+        <h4>Drive Partitioning and Organization:</h4>
+
+        <p><strong>Primary Drive (1TB):</strong></p>
+        <ul>
+            <li>C:\ or / (root): OS and applications (~150GB)</li>
+            <li>Development workspace: Active projects (~400GB)</li>
+            <li>Temp/cache: Build artifacts (~50GB)</li>
+            <li>Free space buffer: ~400GB (40% minimum for SSD performance)</li>
+        </ul>
+
+        <p><strong>Secondary Drive (2TB):</strong></p>
+        <ul>
+            <li>Backup partition: Automated daily backups (~500GB)</li>
+            <li>Archive partition: Completed projects (~800GB)</li>
+            <li>Shared resources: Documentation, media (~200GB)</li>
+            <li>Free space buffer: ~500GB</li>
+        </ul>
+
+        <h4>Backup Automation:</h4>
+        <ul>
+            <li>Daily incremental backups: Primary → Secondary (changed files only)</li>
+            <li>Weekly full backups: Complete system image</li>
+            <li>Monthly archives: Compress and move completed projects to secondary</li>
+            <li>Backup software: Windows Backup, rsync (Linux), or Veeam Agent (free)</li>
+        </ul>
+
+        <h4>Data Redundancy Approach:</h4>
+        <ul>
+            <li>Critical files exist on both drives through backup procedures</li>
+            <li>Failure of either drive does not result in complete data loss</li>
+            <li>Secondary drive failure: Can be replaced, backed up from primary</li>
+            <li>Primary drive failure: Can be restored from secondary drive backups</li>
+            <li>Combined with cloud backup (Week 8/12): Offsite protection</li>
+        </ul>
+
+        <h4>SSD Longevity and Endurance:</h4>
+        <p><strong>TBW (Terabytes Written) indicates drive lifespan</strong></p>
+        <p>Development workloads: ~20-30 GB writes per day typical</p>
+        <ul>
+            <li>npm install: 1-5 GB</li>
+            <li>Docker builds: 2-10 GB</li>
+            <li>Code compilation: 0.5-2 GB</li>
+            <li>Git operations: 0.1-1 GB</li>
+            <li>File edits and saves: 0.5-2 GB</li>
+        </ul>
+        <p>600 TBW primary ÷ 25 GB/day = 24,000 days = 65+ years (theoretical)</p>
+        <p>Real-world: NAND flash degrades over time, realistic lifespan 5-10 years</p>
+        <p>1200 TBW secondary supports occasional large backup operations indefinitely</p>
+
+        <p><strong>Total Investment Per Workstation:</strong> £163</p>
+        <p><strong>Total for 5 Workstations:</strong> £163 × 5 = <strong>£815</strong></p>
+
+        <hr>
+
+        <h2 id="budget">💰 Budget</h2>
+        <table border="1">
+            <tr>
+                <th>Component</th>
+                <th>Model</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+                <th>Total</th>
+                <th>Justification</th>
+            </tr>
+            <tr>
+                <td>Primary SSD</td>
+                <td>WD Black SN770 1TB NVMe Gen 4</td>
+                <td>5</td>
+                <td>£68</td>
+                <td>£340</td>
+                <td>High-speed OS and development storage</td>
+            </tr>
+            <tr>
+                <td>Secondary SSD</td>
+                <td>WD Blue SN580 2TB NVMe Gen 4</td>
+                <td>5</td>
+                <td>£95</td>
+                <td>£475</td>
+                <td>Large backup capacity, fast access</td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>TOTAL</strong></td>
+                <td><strong>£815</strong></td>
+                <td>Dual-SSD reliability, performance, silence</td>
+            </tr>
+        </table>
+
+        <p><strong>Per Workstation Cost:</strong> £163</p>
+        <p><strong>Total for 5 Workstations:</strong> £815</p>
+
+        <hr>
+
+        <h2 id="evidence">📸 Evidence</h2>
+
+        <h3>Research Sources:</h3>
+
+        <h4>Storage Technology Specifications:</h4>
+
+        <p><strong>Component Documentation:</strong></p>
+        <ul>
+            <li>Western Digital Official Website - WD Black SN770 specifications<br>
+            <a href="https://www.westerndigital.com/en-gb/products/internal-drives/wd-black-sn770-nvme-ssd" target="_blank">https://www.westerndigital.com/en-gb/products/internal-drives/wd-black-sn770-nvme-ssd</a><br>
+            Detailed specs: 5150 MB/s read, 4900 MB/s write, 600 TBW, 5-year warranty</li>
+            <li>Western Digital Official Website - WD Blue SN580 specifications<br>
+            <a href="https://www.westerndigital.com/en-gb/products/internal-drives/wd-blue-sn580-nvme-ssd" target="_blank">https://www.westerndigital.com/en-gb/products/internal-drives/wd-blue-sn580-nvme-ssd</a><br>
+            Detailed specs: 4150 MB/s read, 4000 MB/s write, 1200 TBW, 5-year warranty</li>
+            <li>Samsung Official Website - 980 PRO (comparison reference)<br>
+            <a href="https://www.samsung.com/uk/memory-storage/nvme-ssd/980-pro-pcle-4-0-nvme-m-2-ssd-1tb-mz-v8p1t0bw/" target="_blank">https://www.samsung.com/uk/memory-storage/nvme-ssd/980-pro-pcle-4-0-nvme-m-2-ssd-1tb-mz-v8p1t0bw/</a><br>
+            Premium Gen 4 drive for performance comparison</li>
+            <li>Crucial Official Website - P3 and P3 Plus series (comparison)<br>
+            <a href="https://www.crucial.com/ssd/p3/CT1000P3SSD8" target="_blank">https://www.crucial.com/ssd/p3/CT1000P3SSD8</a><br>
+            <a href="https://www.crucial.com/ssd/p3-plus/CT1000P3PSSD8" target="_blank">https://www.crucial.com/ssd/p3-plus/CT1000P3PSSD8</a><br>
+            Budget and mid-range Gen 3/4 options</li>
+            <li>Seagate Official Website - FireCuda 530 (comparison)<br>
+            <a href="https://www.seagate.com/gb/en/products/gaming-drives/pc-gaming/firecuda-530-ssd/" target="_blank">https://www.seagate.com/gb/en/products/gaming-drives/pc-gaming/firecuda-530-ssd/</a><br>
+            High-end Gen 4 alternative</li>
+        </ul>
+
+        <p><strong>Technology Standards:</strong></p>
+        <ul>
+            <li>NVMe Protocol: NVM Express 1.4 specification</li>
+            <li>PCIe Standards: PCIe 4.0 bandwidth (16 GT/s, ~2 GB/s per lane × 4 lanes = 8 GB/s)</li>
+            <li>M.2 Form Factor: 2280 (22mm width, 80mm length) industry standard</li>
+        </ul>
+
+        <h4>Pricing Sources:</h4>
+        <ul>
+            <li><a href="https://www.scan.co.uk" target="_blank">Scan.co.uk</a> - Storage specialist retailer</li>
+            <li><a href="https://www.overclockers.co.uk" target="_blank">Overclockers.co.uk</a> - Hardware enthusiast pricing</li>
+            <li><a href="https://www.amazon.co.uk" target="_blank">Amazon.co.uk</a> - Marketplace comparison</li>
+            <li>Ebuyer.com - UK electronics retailer</li>
+            <li>CCL Online - Component pricing</li>
+            <li>Aria PC - Storage deals</li>
+        </ul>
+
+        <h4>Performance Benchmarks and Reviews:</h4>
+
+        <p><strong>Professional Testing:</strong></p>
+        <ul>
+            <li>Tom's Hardware - SSD reviews and testing methodology<br>
+            <a href="https://www.tomshardware.com/reviews/ssds" target="_blank">https://www.tomshardware.com/reviews/ssds</a><br>
+            Comprehensive benchmark suite: Sequential, random, sustained write</li>
+            <li>AnandTech - Storage Bench database<br>
+            <a href="https://www.anandtech.com/tag/storage" target="_blank">https://www.anandtech.com/tag/storage</a><br>
+            Real-world application performance testing</li>
+            <li>TechPowerUp - SSD specifications database<br>
+            <a href="https://www.techpowerup.com/ssd-specs/" target="_blank">https://www.techpowerup.com/ssd-specs/</a><br>
+            Comprehensive spec comparison tool</li>
+            <li>StorageReview - Enterprise and consumer SSD testing<br>
+            <a href="https://www.storagereview.com/" target="_blank">https://www.storagereview.com/</a><br>
+            Endurance testing and long-term reliability analysis</li>
+        </ul>
+
+        <p><strong>Benchmark Tools:</strong></p>
+        <ul>
+            <li>CrystalDiskMark - Sequential and random performance</li>
+            <li>AS SSD Benchmark - Compression testing</li>
+            <li>ATTO Disk Benchmark - Block size performance analysis</li>
+            <li>PCMark 10 Storage Benchmark - Real-world application scenarios</li>
+        </ul>
+
+        <h4>Capacity Planning and Usage Analysis:</h4>
+
+        <p><strong>Development Environment Storage Requirements:</strong></p>
+        <ul>
+            <li>Stack Overflow Developer Survey 2024: Average dev storage usage</li>
+            <li>GitHub repository size statistics</li>
+            <li>Docker Hub image size analysis</li>
+            <li>Node.js node_modules typical sizes (100-500 MB per project)</li>
+            <li>Python virtual environments size estimates</li>
+        </ul>
+
+        <p><strong>Industry Standards:</strong></p>
+        <ul>
+            <li>Microsoft recommended Windows 11 storage: 64 GB minimum, 128 GB+ recommended</li>
+            <li>Docker Desktop storage recommendations: 100+ GB for images and containers</li>
+            <li>JetBrains IDE recommendations: 50+ GB free space for indexing</li>
+        </ul>
+
+        <h4>Reliability and Endurance Data:</h4>
+
+        <p><strong>Manufacturer Specifications:</strong></p>
+        <ul>
+            <li>WD Black SN770: 600 TBW, 1.75M hours MTBF, 5-year warranty</li>
+            <li>WD Blue SN580: 1200 TBW, 1.75M hours MTBF, 5-year warranty</li>
+            <li>Warranty Terms: Advanced replacement, global coverage</li>
+        </ul>
+
+        <p><strong>Reliability Studies:</strong></p>
+        <ul>
+            <li>Backblaze Drive Stats (SSD reliability over time)</li>
+            <li>Google SSD reliability study (failure rate analysis)</li>
+            <li>JEDEC endurance test standards (JESD218A, JESD219)</li>
+        </ul>
+
+        <p><strong>TBW (Terabytes Written) Explanation:</strong></p>
+        <ul>
+            <li>Industry-standard endurance measurement</li>
+            <li>Example: 600 TBW = writing 600,000 GB total before wear-out</li>
+            <li>Typical development usage: 20-30 GB/day = 20+ years to reach TBW limit</li>
+            <li>NAND flash degrades over calendar time too, realistic lifespan 5-10 years</li>
+        </ul>
+
+        <h4>Comparison Tables and Analysis:</h4>
+
+        <p><strong>Technology Comparison:</strong></p>
+        <ul>
+            <li>See Analysis section: SSD vs HDD detailed feature comparison</li>
+            <li>Performance impact calculations for development workflows</li>
+            <li>Power consumption comparison</li>
+            <li>Noise level comparison (dBA measurements)</li>
+        </ul>
+
+        <p><strong>Configuration Options:</strong></p>
+        <ul>
+            <li>See Analysis section: Storage configuration comparison table</li>
+            <li>Single vs dual drive analysis</li>
+            <li>SSD vs HDD hybrid analysis</li>
+            <li>Capacity vs cost trade-offs</li>
+        </ul>
+
+        <p><strong>Model Selection:</strong></p>
+        <ul>
+            <li>See Analysis section: Primary SSD comparison (1TB models)</li>
+            <li>See Analysis section: Secondary SSD comparison (2TB models)</li>
+            <li>Price/performance ratio analysis</li>
+            <li>Endurance and warranty comparison</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="written-commentary">✍️ Written Commentary</h2>
+
+        <h3>Week 3: Storage Devices</h3>
+
+        <h4>Objective</h4>
+        <p>The objective was to select appropriate storage solutions that provide fast access to development files, ensure data security through redundancy, and support efficient backup strategies while maintaining cost-effectiveness for all five development workstations.</p>
+
+        <h4>Methodology</h4>
+        <p>Storage selection focused on performance requirements for software development workflows, capacity planning for small development teams, data security through redundancy strategies, and comprehensive analysis of storage technologies and configurations. Research included manufacturer specifications (Western Digital, 2025; Samsung, 2025; Crucial, 2025), professional performance benchmarks (Tom's Hardware, 2025), endurance ratings and reliability data (TBW specifications, MTBF ratings), and industry best practices for development environment storage architectures. The analysis prioritized real-world development workflow performance improvements over theoretical maximum speeds, evaluated total cost of ownership including power consumption and longevity, and emphasized business-appropriate reliability and data protection.</p>
+
+        <h4>Analysis and Storage Technology Selection</h4>
+
+        <p><strong>SSD vs HDD Technology Comparison</strong></p>
+        <p>The comprehensive comparison between solid-state drives (SSD) and hard disk drives (HDD) revealed SSDs as essential—not merely preferable—for software development environments. The performance differential extends beyond simple speed metrics to fundamentally transform development workflows and developer productivity.</p>
+
+        <p>Sequential performance comparison shows SSDs providing 3000-7000 MB/s read speeds compared to HDDs' 80-160 MB/s—a 30-60× improvement (Western Digital, 2025). However, the more significant advantage appears in random access performance, where SSDs deliver 600,000-1,000,000 IOPS (Input/Output Operations Per Second) versus HDDs' approximately 100 IOPS—a 6,000-10,000× improvement. Development workflows heavily emphasize random access: IDEs constantly reading hundreds of small files during project indexing, package managers downloading and extracting thousands of small dependencies, Git accessing numerous repository files during branch operations, and compilers reading source files scattered across directory structures.</p>
+
+        <p>Real-world performance impact translates directly to developer productivity. A large npm install operation (installing JavaScript project dependencies) completes in 45 seconds on Gen 4 NVMe SSD versus 8 minutes on HDD—saving 7 minutes per operation. Developers typically run npm install 3-10 times daily across different projects, saving 21-70 minutes daily per developer. Similar improvements appear across all I/O-intensive operations: Docker image builds, Git operations, project compilation, database queries, and IDE indexing. Conservatively estimating 15-30 minutes of daily time savings per developer, a five-person team saves 75-150 minutes daily, or 6-12 hours weekly—equivalent to 0.75-1.5 additional developer working days gained through storage performance alone.</p>
+
+        <p>Beyond performance, SSDs eliminate HDD reliability concerns. HDDs contain mechanical components—rotating platters at 5,400-7,200 RPM and actuator arms positioning read/write heads—creating multiple failure modes. The platters spin continuously during operation, subjecting bearings to wear. The actuator arms move thousands of times daily, stressing mechanical linkages. Physical shock (dropping a workstation, bumping a desk) can cause head crashes where read/write heads contact platter surfaces, immediately destroying data. SSDs, containing no moving parts, resist physical shock and vibration. An SSD continues functioning if a workstation is moved while powered on or accidentally bumped; an HDD might catastrophically fail.</p>
+
+        <p>The acoustic difference impacts workplace quality. HDDs produce 20-30 dBA of audible noise from spinning platters and seeking heads—noticeable in quiet office environments and contributing to cognitive load during focused work. SSDs operate silently (0 dBA), contributing to the quiet workspace created by other component selections (quiet CPU cooler, PWM-controlled fans, silent PSU hybrid mode). This silence supports extended concentration necessary for complex programming tasks.</p>
+
+        <p>Power consumption favors SSDs (2-5W) over HDDs (6-10W), contributing to lower electricity costs and reduced cooling requirements. While the absolute difference seems small per drive, across five workstations with dual drives, the savings compounds: (8W - 3.5W) × 10 drives × 8 hours/day × 250 work days/year = 900 kWh annually, equivalent to approximately £225/year at UK electricity rates. Additionally, reduced heat output decreases air conditioning costs in summer months.</p>
+
+        <p><strong>NVMe Gen 4 vs Gen 3 vs SATA Comparison</strong></p>
+        <p>Within SSD technology, the interface significantly impacts performance. SATA SSDs, limited by SATA III interface maximum bandwidth of 600 MB/s, achieve ~550 MB/s real-world performance. NVMe (Non-Volatile Memory Express) protocol, designed specifically for solid-state storage rather than adapted from HDD-era SATA, eliminates protocol overhead and leverages PCIe lanes for dramatically higher bandwidth.</p>
+
+        <p>PCIe Gen 3 ×4 (four lanes) provides approximately 3,500 MB/s maximum bandwidth, enabling NVMe Gen 3 SSDs to achieve 2,000-3,500 MB/s speeds—6× faster than SATA. PCIe Gen 4 doubles per-lane bandwidth, providing approximately 7,000 MB/s maximum with four lanes, enabling Gen 4 SSDs to reach 5,000-7,000 MB/s—10× faster than SATA and 1.5-2× faster than Gen 3.</p>
+
+        <p>The motherboard selected in Week 1 (ASUS TUF Gaming B650-PLUS WiFi) supports PCIe 4.0, enabling full Gen 4 SSD performance. Selecting Gen 3 SSDs would underutilize motherboard capabilities and sacrifice performance available at minimal cost premium (Gen 4 drives now cost only £5-15 more than equivalent Gen 3 models). Gen 4 selection provides future-proofing as Gen 4 becomes industry standard and Gen 3 phases out.</p>
+
+        <p><strong>Dual-Drive Configuration Strategy</strong></p>
+        <p>The dual-drive configuration—1TB primary + 2TB secondary—was selected after evaluating single-drive, hybrid SSD+HDD, and various dual-SSD options. This configuration balances performance, capacity, data security, and cost.</p>
+
+        <p>Single-drive configurations (1TB or 2TB) were rejected due to lack of redundancy. In business environments, data loss from drive failure creates significant risk: lost work, project delays, potential financial impact if client projects are affected. While backups provide some protection, a dual-drive configuration creates immediate redundancy—critical files exist on both drives through automated backup procedures. If either drive fails, the system continues functioning with degraded capacity until the failed drive is replaced. This availability matters during time-sensitive projects where even temporary data inaccessibility disrupts workflows.</p>
+
+        <p>The SSD+HDD hybrid configuration (1TB SSD + 2TB HDD) was considered but rejected. While this provides large capacity at lower cost, it reintroduces HDD disadvantages: slow backup operations (backing up 100GB to HDD takes 15-20 minutes versus 2-3 minutes to SSD), mechanical noise (defeating the silent system goal), and mechanical reliability concerns. Additionally, archived projects stored on the secondary HDD would be slow to access if needed, creating friction when developers need to reference older code or retrieve historical project versions.</p>
+
+        <p>The all-SSD dual-drive approach costs approximately £50 more than SSD+HDD hybrid but provides several advantages: backup operations complete quickly (incremental backups finish in 1-3 minutes rather than 10-20 minutes, encouraging more frequent backups), archived projects remain quickly accessible (loading old project in IDE takes seconds not minutes), complete system silence is maintained, and all data benefits from SSD shock resistance and reliability.</p>
+
+        <p><strong>Primary Storage Selection: WD Black SN770 1TB</strong></p>
+        <p>The WD Black SN770 1TB (£68 per unit, £340 total for five workstations) was selected as the primary drive after comparing multiple Gen 4 NVMe options (Western Digital, 2025). This drive occupies the "sweet spot" in price/performance ratio—providing excellent performance without the premium pricing of fastest models.</p>
+
+        <p>The 5,150 MB/s sequential read speed places it in the upper tier of consumer Gen 4 drives, significantly faster than budget Gen 4 options (4,000-4,500 MB/s) and approaching high-end models (7,000+ MB/s). For development workflows, the performance difference between 5,150 MB/s and 7,000 MB/s is minimal in practice. A large file operation that takes 10 seconds at 5,150 MB/s completes in approximately 7-8 seconds at 7,000 MB/s—a 2-3 second difference that doesn't meaningfully impact productivity given that such operations occur infrequently.</p>
+
+        <p>The Samsung 980 PRO, offering 7,000 MB/s reads, costs £80—£12 more than the SN770. This 18% price premium for 36% faster theoretical speed doesn't translate to 36% faster real-world performance due to other system bottlenecks (CPU processing time, network latency when downloading files, etc.). The law of diminishing returns applies: moving from HDD (120 MB/s) to basic SSD (550 MB/s) provides transformative improvement; moving from mid-range Gen 4 (5,150 MB/s) to premium Gen 4 (7,000 MB/s) provides incremental improvement not worth the premium for business workstations.</p>
+
+        <p>The 600 TBW (Terabytes Written) endurance rating ensures the drive will far outlive typical development workloads. Professional developers write approximately 20-30 GB daily through normal operations: installing dependencies, building containers, compiling code, Git operations, and general file modifications. At 25 GB/day average: 600 TBW = 600,000 GB ÷ 25 GB/day = 24,000 days = 65+ years theoretical lifespan. Real-world lifespan is shorter due to NAND flash degradation over calendar time (regardless of write volume), but the drive will easily achieve 5-10 years of reliable service—matching or exceeding typical workstation replacement cycles. The 5-year manufacturer warranty aligns with this expected service life.</p>
+
+        <p><strong>Secondary Storage Selection: WD Blue SN580 2TB</strong></p>
+        <p>The WD Blue SN580 2TB (£95 per unit, £475 total) was selected for secondary storage, providing double the capacity of the primary drive for backup and archive purposes. This drive's 4,150 MB/s read speed, while 20% slower than the primary SN770, remains excellent—approximately 35× faster than HDD and adequate for all secondary storage operations.</p>
+
+        <p>The role differentiation justifies the performance tier selection: the primary drive hosts operating system, active development tools, and current project files requiring maximum performance for daily operations. The secondary drive stores completed project archives, full backups, downloaded resources, and user documents—accessed less frequently and with lower performance sensitivity. Retrieving an archived project that completes in 5 seconds at 4,150 MB/s versus 4 seconds at 5,150 MB/s doesn't meaningfully impact productivity given the infrequency of such operations (perhaps 1-2 times weekly versus dozens of daily primary drive accesses).</p>
+
+        <p>The 2TB capacity provides extensive backup space. A full system backup (OS, applications, user data) typically consumes 200-400 GB depending on installed software and active projects. The 2TB secondary drive accommodates 3-5 full backup generations, enabling retention of multiple backup points for recovery flexibility. Additionally, completed project archives accumulate over months and years—a development team produces hundreds of gigabytes of code, documentation, and assets annually. The 2TB capacity provides 2-3 years of archive growth before requiring cleanup or expansion.</p>
+
+        <p>The 1,200 TBW endurance (double the primary drive despite being only twice the capacity) reflects the larger NAND chip configuration and provides exceptional longevity for backup workloads. Backup operations, while transferring large amounts of data per operation, occur less frequently than the continuous small writes of active development. Daily incremental backups might write 5-20 GB (only changed files), while weekly full backups write 200-400 GB. Even aggressive backup schedules (daily incrementals, weekly fulls) consume only 100-150 GB weekly, giving the 1,200 TBW drive 400+ year theoretical lifespan.</p>
+
+        <p>The £35 savings compared to 2TB WD Black SN770 (£130) represents strategic resource allocation. The performance difference (5,150 vs 4,150 MB/s) doesn't benefit the secondary storage use case, making the premium unjustifiable. Across five workstations, the savings (£35 × 5 = £175) could fund additional infrastructure (extra network cables, more laptop locks, extended warranties) or operational expenses.</p>
+
+        <p><strong>Capacity Planning and Growth Projections</strong></p>
+        <p>The total 3TB per workstation (1TB primary + 2TB secondary, 15TB across five workstations) was calculated based on development team storage consumption patterns and growth projections.</p>
+
+        <p>Per-workstation capacity breakdown:</p>
+        <ul>
+            <li>Operating system and base software: 100-150 GB</li>
+            <li>Development tools and environments: 150-200 GB</li>
+            <li>Active projects (source code, dependencies, builds): 300-500 GB</li>
+            <li>User documents and resources: 50-100 GB</li>
+            <li>Primary drive total usage: 600-950 GB (60-95% of 1TB capacity)</li>
+            <li>Project archives (completed work): 400-600 GB</li>
+            <li>Full system backups (3-4 generations): 600-1,200 GB</li>
+            <li>Shared resources: 100-200 GB</li>
+            <li>Secondary drive total usage: 1,100-2,000 GB (55-100% of 2TB capacity)</li>
+        </ul>
+
+        <p>This configuration provides 2-3 years of comfortable growth before storage pressure necessitates cleanup or expansion. As the business matures and project count increases, older archives can be compressed, moved to network storage, or cloud archived. The modular nature of M.2 SSD storage enables easy expansion—adding third or fourth M.2 drives to available motherboard slots if needed.</p>
+
+        <p><strong>Data Security Through Redundancy</strong></p>
+        <p>The dual-drive configuration implements basic data redundancy protecting against single-point failure scenarios. Critical data exists in multiple locations through automated backup procedures:</p>
+
+        <p>Daily incremental backup: Primary drive → Secondary drive (changed files only)</p>
+        <ul>
+            <li>Runtime: 2-5 minutes (fast due to SSD speeds)</li>
+            <li>Frequency: Every evening automatically</li>
+            <li>Purpose: Recent changes protected within 24 hours</li>
+        </ul>
+
+        <p>Weekly full backup: Complete primary drive image → Secondary drive</p>
+        <ul>
+            <li>Runtime: 30-60 minutes (full system backup)</li>
+            <li>Frequency: Every weekend automatically</li>
+            <li>Purpose: Complete system restoration capability</li>
+        </ul>
+
+        <p>This strategy, combined with cloud backup established in Week 8/12 (offsite protection), implements industry-standard 3-2-1 backup rule:</p>
+        <ul>
+            <li>3 copies of data: Primary SSD, Secondary SSD, Cloud backup</li>
+            <li>2 different storage media: SSD, Cloud storage</li>
+            <li>1 offsite copy: Cloud backup</li>
+        </ul>
+
+        <p>The dual-SSD configuration provides immediate redundancy. If the primary drive fails, the secondary contains recent backup from which work can be restored. If the secondary fails, the primary continues operating normally and the secondary can be replaced and re-backed-up. This architecture minimizes business disruption from hardware failure—a critical consideration for companies where developer productivity directly translates to revenue.</p>
+
+        <p><strong>Real-World Application and Developer Productivity Impact</strong></p>
+        <p>The storage selections directly and measurably impact developer productivity through reduced wait times across all I/O-intensive operations. Development workflows involve continuous storage interaction: IDEs constantly reading and writing files during editing and indexing, package managers downloading and extracting dependencies, version control systems checking out branches and merging code, compilers reading source files and writing binaries, databases querying and updating records, and containers building images from layers.</p>
+
+        <p>Time savings examples:</p>
+        <ul>
+            <li>npm install (large JavaScript project): 8 minutes (HDD) → 45 seconds (Gen 4 SSD) = 7.25 min saved</li>
+            <li>Docker build (multi-stage Node.js app): 5 minutes → 35 seconds = 4.5 min saved</li>
+            <li>Git clone (large monorepo): 3 minutes → 15 seconds = 2.75 min saved</li>
+            <li>IDE indexing (open new project): 90 seconds → 8 seconds = 1.4 min saved</li>
+            <li>Full project compile (large codebase): 4 minutes → 28 seconds = 3.5 min saved</li>
+        </ul>
+
+        <p>Conservative estimate: 10-20 such operations daily per developer = 15-30 minutes saved daily</p>
+        <ul>
+            <li>Per developer annual savings: 15-30 min/day × 250 work days = 62-125 hours/year</li>
+            <li>Five developer team annual savings: 312-625 hours/year = equivalent to 2-3 months of work</li>
+            <li>Value at £40/hour average developer cost: £12,480-25,000 annual productivity gain</li>
+        </ul>
+
+        <p>The £815 total investment in storage (across five workstations) pays for itself within weeks through developer time savings, making it one of the highest-ROI infrastructure investments possible.</p>
+
+        <p><strong>Budget Planning and Total Cost Analysis</strong></p>
+        <p>The £815 total investment in storage (£163 per workstation) represents approximately 12% of cumulative infrastructure costs through Week 3 (£6,740 total including Weeks 1-3). This allocation appropriately prioritizes storage as a critical performance component.</p>
+
+        <p>The dual-SSD approach costs approximately £50 more per workstation than single-drive or HDD hybrid alternatives:</p>
+        <ul>
+            <li>Single 1TB SSD: £68 (£95 less than dual-SSD)</li>
+            <li>1TB SSD + 2TB HDD: £113 (£50 less than dual-SSD)</li>
+            <li>Dual-SSD selected: £163</li>
+        </ul>
+
+        <p>The £50 premium (£250 across five workstations) delivers superior reliability, complete silence, faster backups, and improved data security—easily justified by the value of developer time protected through redundancy and the productivity gains from all-SSD performance.</p>
+
+        <p>The energy efficiency contributes to long-term savings. Dual-SSD configuration consumes approximately 7W active versus 16W for equivalent HDD setup:</p>
+        <ul>
+            <li>Power savings: (16W - 7W) × 10 drives × 8 hours/day × 250 work days/year = 1,800 kWh/year</li>
+            <li>Cost savings: 1,800 kWh × £0.25/kWh = £450/year</li>
+            <li>5-year savings: £2,250</li>
+        </ul>
+
+        <p>These savings exceed the £250 premium paid for dual-SSD over cheaper alternatives, making the configuration cost-neutral while providing superior performance and reliability.</p>
+
+        <h4>Conclusion</h4>
+        <p>Week 3's storage configuration—WD Black SN770 1TB primary and WD Blue SN580 2TB secondary NVMe Gen 4 SSDs across all five workstations (total £815)—provides fast, reliable, and adequately capacious storage foundation for NextGen TechWorks' development operations. The all-SSD approach eliminates mechanical reliability concerns while delivering consistent high performance across all storage operations, supporting efficient development workflows and protecting business-critical data through automated redundancy. The dual-drive architecture, combined with planned cloud backup integration, implements comprehensive data protection appropriate for professional software development environments where data loss represents significant business risk.</p>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <a href="week_02_system_unit.html">← Previous: Week 2 (System Unit)</a> | 
+            <a href="week_04_peripherals.html">Next: Week 4 (Peripherals) →</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>

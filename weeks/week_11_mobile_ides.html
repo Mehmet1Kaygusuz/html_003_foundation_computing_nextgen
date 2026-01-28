@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Week 11: Mobile Devices and IDEs - BYOD policy, VS Code, development tools">
+    <meta name="keywords" content="Mobile Devices, BYOD, IDEs, VS Code, Development Tools, Extensions">
+    <meta name="author" content="Mehmet Kaygusuz">
+    <title>Week 11: Mobile Devices & IDEs | QHO308 Project</title>
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <p>
+            <a href="../index.html">Home</a> | 
+            <a href="../company_profile.html">Company Profile</a> | 
+            <a href="../introduction.html">Introduction</a> | 
+            <a href="../objectives.html">Objectives</a> | 
+            <a href="../methodology.html">Methodology</a> | 
+            <a href="../index.html#weekly-tasks">Weekly Tasks</a> | 
+            <a href="../key_findings.html">Key Findings</a> | 
+            <a href="../conclusion.html">Conclusion</a> | 
+            <a href="../references.html">References</a> | 
+            <a href="../index.html#appendices">Appendices</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- BREADCRUMB -->
+    <p><small><a href="../index.html">Home</a> &gt; <a href="../index.html#weekly-tasks">Weekly Tasks</a> &gt; Week 11: Mobile Devices and IDEs</small></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (TOP) -->
+    <nav>
+        <p>
+            <a href="week_10_operating_systems.html">← Previous: Week 10 (Operating Systems)</a> | 
+            <a href="week_12_cloud_virtualization.html">Next: Week 12 (Cloud & Virtualization) →</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- LAST UPDATED -->
+    <p><small><strong>Last Updated:</strong> January 2026</small></p>
+
+    <hr>
+
+    <!-- CONTENTS -->
+    <section>
+        <h3>Contents</h3>
+        <ul>
+            <li><a href="#objective">📌 Objective</a></li>
+            <li><a href="#research">🔍 Research</a></li>
+            <li><a href="#analysis">📊 Analysis</a></li>
+            <li><a href="#decisions">✅ Decisions</a></li>
+            <li><a href="#budget">💰 Budget</a></li>
+            <li><a href="#evidence">📸 Evidence</a></li>
+            <li><a href="#written-commentary">✍️ Written Commentary</a></li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Week 11: Mobile Devices and IDEs</h1>
+
+        <h2 id="objective">📌 Objective</h2>
+        <p>To establish mobile device management policies, configure productivity applications for business use, select and deploy integrated development environments (IDEs), and set up essential development tools that support NextGen TechWorks' software development workflows while minimizing costs through BYOD approach and free/open-source tooling.</p>
+
+        <h3>Key Goals:</h3>
+        <ul>
+            <li>Define mobile device management strategy (BYOD vs company-provided)</li>
+            <li>Establish mobile security policies and procedures</li>
+            <li>Configure work applications on personal devices</li>
+            <li>Select appropriate IDE for software development</li>
+            <li>Install and configure development environment</li>
+            <li>Set up version control, database tools, and API testing tools</li>
+            <li>Document tool installation and configuration procedures</li>
+            <li>Minimize licensing costs through strategic tool selection</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="research">🔍 Research</h2>
+
+        <h3>Mobile Device Management Requirements:</h3>
+
+        <h4>Business Mobile Needs:</h4>
+        <ul>
+            <li>Email access (Google Workspace)</li>
+            <li>Calendar and scheduling</li>
+            <li>Team communication (Slack)</li>
+            <li>File access (Google Drive)</li>
+            <li>Two-factor authentication</li>
+            <li>Password management</li>
+            <li>VPN access for remote work</li>
+        </ul>
+
+        <h4>Mobile Device Options:</h4>
+        <ul>
+            <li>Company-provided devices (full control, high cost)</li>
+            <li>BYOD (Bring Your Own Device) - employee devices (low cost, less control)</li>
+            <li>Hybrid approach (executives get company devices, others BYOD)</li>
+        </ul>
+
+        <h4>Mobile Security Considerations:</h4>
+        <ul>
+            <li>Device encryption</li>
+            <li>Screen lock policies</li>
+            <li>Remote wipe capability</li>
+            <li>Work/personal data separation</li>
+            <li>App management and restrictions</li>
+            <li>Lost/stolen device procedures</li>
+        </ul>
+
+        <h4>BYOD Policy Requirements:</h4>
+        <ul>
+            <li>Acceptable device types and OS versions</li>
+            <li>Mandatory security settings</li>
+            <li>Prohibited modifications (jailbreak/root)</li>
+            <li>Company support boundaries</li>
+            <li>Employee privacy protections</li>
+        </ul>
+
+        <h4>IDE Selection Criteria:</h4>
+        <ul>
+            <li>Language support (JavaScript, Python, etc.)</li>
+            <li>Platform compatibility (Windows, Linux)</li>
+            <li>Performance and resource usage</li>
+            <li>Cost (free vs paid)</li>
+            <li>Learning curve and documentation</li>
+            <li>Extension ecosystem</li>
+            <li>Industry adoption and community support</li>
+        </ul>
+
+        <h4>Development Tool Ecosystem:</h4>
+        <ul>
+            <li>Version control (Git clients)</li>
+            <li>Database management tools</li>
+            <li>API testing tools</li>
+            <li>Terminal emulators</li>
+            <li>Code formatting and linting</li>
+            <li>Debugging tools</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="analysis">📊 Analysis</h2>
+
+        <h3>Mobile Device Management Strategy Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Approach</th>
+                <th>Initial Cost</th>
+                <th>Monthly Cost</th>
+                <th>Control</th>
+                <th>Security</th>
+                <th>Admin Burden</th>
+                <th>Recommendation</th>
+            </tr>
+            <tr>
+                <td>Company Devices</td>
+                <td>£2,000 (5 phones)</td>
+                <td>£150 (5 SIM plans)</td>
+                <td>High</td>
+                <td>High</td>
+                <td>High</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>BYOD</td>
+                <td>£0</td>
+                <td>£100 (allowance)</td>
+                <td>Medium</td>
+                <td>Medium</td>
+                <td>Low</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Hybrid (2+3)</td>
+                <td>£800</td>
+                <td>£110</td>
+                <td>Mixed</td>
+                <td>Mixed</td>
+                <td>Medium</td>
+                <td>❌</td>
+            </tr>
+        </table>
+        <p><strong>Analysis:</strong> For 5-person startup, BYOD provides optimal cost/benefit ratio. Company devices (£2,000 upfront + £1,800/year SIM) represent substantial investment with limited benefit over BYOD with proper policies. Employees already own smartphones; leveraging these reduces costs while providing needed mobile access.</p>
+
+        <h3>BYOD Security Risk Assessment:</h3>
+        <table border="1">
+            <tr>
+                <th>Risk</th>
+                <th>Probability</th>
+                <th>Impact</th>
+                <th>Mitigation</th>
+                <th>Residual Risk</th>
+            </tr>
+            <tr>
+                <td>Lost/stolen device with company data</td>
+                <td>Medium</td>
+                <td>High</td>
+                <td>Remote wipe, encryption, screen lock</td>
+                <td>Low</td>
+            </tr>
+            <tr>
+                <td>Malware from personal apps</td>
+                <td>Low</td>
+                <td>Medium</td>
+                <td>Separate work profile (Android), app restrictions</td>
+                <td>Low</td>
+            </tr>
+            <tr>
+                <td>Employee leaves with company data</td>
+                <td>Medium</td>
+                <td>Medium</td>
+                <td>Remote wipe on termination, account revocation</td>
+                <td>Low</td>
+            </tr>
+            <tr>
+                <td>Device compromised (jailbreak/root)</td>
+                <td>Low</td>
+                <td>High</td>
+                <td>Policy prohibits, periodic compliance checks</td>
+                <td>Medium</td>
+            </tr>
+            <tr>
+                <td>Personal data mixed with work</td>
+                <td>High</td>
+                <td>Low</td>
+                <td>Work profile separation, user training</td>
+                <td>Low</td>
+            </tr>
+        </table>
+        <p><strong>Conclusion:</strong> BYOD risks are manageable through policy, technical controls (remote wipe, encryption), and user education. Benefits (£2,000 savings, employee convenience) outweigh controlled risks.</p>
+
+        <h3>Mobile Platform Comparison:</h3>
+        <table border="1">
+            <tr>
+                <th>Feature</th>
+                <th>iOS (iPhone)</th>
+                <th>Android</th>
+                <th>Recommendation</th>
+            </tr>
+            <tr>
+                <td>Security</td>
+                <td>Excellent (default encryption, controlled ecosystem)</td>
+                <td>Good (encryption available, open ecosystem)</td>
+                <td>Both acceptable</td>
+            </tr>
+            <tr>
+                <td>Enterprise Features</td>
+                <td>Good (MDM support, work profiles via third-party)</td>
+                <td>Excellent (Android Enterprise, native work profiles)</td>
+                <td>Android slightly better</td>
+            </tr>
+            <tr>
+                <td>User Base</td>
+                <td>~50% UK market</td>
+                <td>~50% UK market</td>
+                <td>Support both</td>
+            </tr>
+            <tr>
+                <td>Update Longevity</td>
+                <td>5-7 years</td>
+                <td>2-3 years (varies by manufacturer)</td>
+                <td>iOS better for older devices</td>
+            </tr>
+            <tr>
+                <td>Cost (if buying)</td>
+                <td>£400-1200</td>
+                <td>£150-1000</td>
+                <td>Varies widely</td>
+            </tr>
+        </table>
+        <p><strong>Decision:</strong> Support both iOS and Android. Most employees already own one or the other. Requiring specific platform would force personal device changes (unreasonable for BYOD).</p>
+
+        <h3>IDE Comparison for Web/Cloud Development:</h3>
+        <table border="1">
+            <tr>
+                <th>IDE</th>
+                <th>Cost (per user/year)</th>
+                <th>Languages</th>
+                <th>Performance</th>
+                <th>Learning Curve</th>
+                <th>Extensions</th>
+                <th>Total (5 users)</th>
+            </tr>
+            <tr>
+                <td>VS Code</td>
+                <td>£0</td>
+                <td>All</td>
+                <td>Fast</td>
+                <td>Easy</td>
+                <td>Huge</td>
+                <td>£0</td>
+            </tr>
+            <tr>
+                <td>JetBrains WebStorm</td>
+                <td>£149</td>
+                <td>JS/TS</td>
+                <td>Medium</td>
+                <td>Medium</td>
+                <td>Built-in features</td>
+                <td>£745</td>
+            </tr>
+            <tr>
+                <td>JetBrains PyCharm Pro</td>
+                <td>£199</td>
+                <td>Python</td>
+                <td>Medium</td>
+                <td>Medium</td>
+                <td>Built-in features</td>
+                <td>£995</td>
+            </tr>
+            <tr>
+                <td>Sublime Text</td>
+                <td>£80 (one-time)</td>
+                <td>All</td>
+                <td>Very Fast</td>
+                <td>Easy</td>
+                <td>Good</td>
+                <td>£400</td>
+            </tr>
+            <tr>
+                <td>Atom</td>
+                <td>£0 (discontinued 2022)</td>
+                <td>All</td>
+                <td>Slow</td>
+                <td>Easy</td>
+                <td>Good</td>
+                <td>N/A</td>
+            </tr>
+        </table>
+        <p><strong>Analysis:</strong> VS Code provides 90% of paid IDE functionality at zero cost. JetBrains IDEs offer superior refactoring and built-in tools but £745-995 annual cost difficult to justify for startup. VS Code's extension ecosystem fills feature gaps. Industry trend: VS Code has 50%+ market share (Stack Overflow Survey 2024), indicating strong community and long-term viability.</p>
+
+        <h3>Development Tool Ecosystem Cost Analysis:</h3>
+        <table border="1">
+            <tr>
+                <th>Tool Category</th>
+                <th>Commercial Option</th>
+                <th>Cost</th>
+                <th>Free Alternative</th>
+                <th>Cost</th>
+                <th>Recommendation</th>
+            </tr>
+            <tr>
+                <td>Git GUI</td>
+                <td>GitKraken Pro</td>
+                <td>£49/user/yr</td>
+                <td>GitHub Desktop / Built-in VS Code</td>
+                <td>£0</td>
+                <td>Free ✅</td>
+            </tr>
+            <tr>
+                <td>Database Client</td>
+                <td>TablePlus</td>
+                <td>£59/user</td>
+                <td>DBeaver / VS Code extensions</td>
+                <td>£0</td>
+                <td>Free ✅</td>
+            </tr>
+            <tr>
+                <td>API Testing</td>
+                <td>Postman Pro</td>
+                <td>£12/user/mo</td>
+                <td>Postman Free / Insomnia</td>
+                <td>£0</td>
+                <td>Free ✅</td>
+            </tr>
+            <tr>
+                <td>Terminal</td>
+                <td>Windows Terminal Pro</td>
+                <td>N/A</td>
+                <td>Windows Terminal (free)</td>
+                <td>£0</td>
+                <td>Free ✅</td>
+            </tr>
+            <tr>
+                <td>Code Formatter</td>
+                <td>N/A</td>
+                <td>N/A</td>
+                <td>Prettier (extension)</td>
+                <td>£0</td>
+                <td>Free ✅</td>
+            </tr>
+        </table>
+        <p><strong>Total commercial stack:</strong> ~£150/user/year = £750/year for 5 users</p>
+        <p><strong>Total free stack:</strong> £0</p>
+        <p><strong>Conclusion:</strong> Free/open-source alternatives provide professional-grade functionality across entire development toolchain. No commercial tools necessary for current needs.</p>
+
+        <h3>Mobile App Development Considerations:</h3>
+        <table border="1">
+            <tr>
+                <th>Platform</th>
+                <th>IDE</th>
+                <th>Cost</th>
+                <th>Device for Testing</th>
+                <th>Additional Costs</th>
+            </tr>
+            <tr>
+                <td>iOS</td>
+                <td>Xcode (macOS only)</td>
+                <td>£0</td>
+                <td>iPhone (employee BYOD)</td>
+                <td>£99/yr Apple Developer</td>
+            </tr>
+            <tr>
+                <td>Android</td>
+                <td>Android Studio</td>
+                <td>£0</td>
+                <td>Android phone (employee BYOD)</td>
+                <td>£25 one-time Google Play</td>
+            </tr>
+        </table>
+        <p><strong>Analysis:</strong> Mobile app development not currently planned but could be added later at minimal cost (Android Studio free, Android devices already available via BYOD). iOS development requires Mac computer (not currently owned), making Android more accessible path if mobile development becomes priority.</p>
+
+        <h3>VS Code Extension Ecosystem Analysis:</h3>
+
+        <h4>Essential Extensions (Free):</h4>
+        <ul>
+            <li>Language Support: Python, C/C++, Go (official extensions, free)</li>
+            <li>Code Quality: ESLint, Prettier, SonarLint (free)</li>
+            <li>Git Integration: GitLens, Git Graph (free, enhance built-in Git)</li>
+            <li>Productivity: Path Intellisense, Auto Rename Tag, Bracket Pair (free)</li>
+            <li>Docker: Official Docker extension (free)</li>
+            <li>Database: SQLTools, MongoDB (free)</li>
+            <li>Live Preview: Live Server, Live Share (free)</li>
+        </ul>
+        <p><strong>Total extension cost:</strong> £0</p>
+        <p>Market share data: VS Code has 74% adoption among professional developers (Stack Overflow 2024 survey), indicating robust extension ecosystem and community support.</p>
+
+        <hr>
+
+        <h2 id="decisions">✅ Decisions</h2>
+        <h3>Final Mobile and Development Environment Configuration:</h3>
+
+        <h4>1. Mobile Device Management Strategy: BYOD (Bring Your Own Device)</h4>
+
+        <p><strong>Policy Overview:</strong></p>
+        <ul>
+            <li>Employees use personal smartphones for business access</li>
+            <li>Company provides £20/month phone allowance (internet/calls)</li>
+            <li>Total operational cost: £100/month (£20 × 5 employees)</li>
+            <li>Infrastructure cost: £0 (no device purchases)</li>
+        </ul>
+
+        <p><strong>Acceptable Devices:</strong></p>
+        <ul>
+            <li>iOS devices: iPhone running iOS 16 or later</li>
+            <li>Android devices: Phones running Android 12 or later</li>
+            <li>Devices must receive security updates from manufacturer</li>
+            <li>Tablets acceptable for specific use cases (optional)</li>
+        </ul>
+
+        <p><strong>Prohibited Devices:</strong></p>
+        <ul>
+            <li>Jailbroken (iOS) or rooted (Android) devices</li>
+            <li>Devices no longer receiving security updates</li>
+            <li>Devices without screen lock capability</li>
+            <li>Non-smartphones (basic feature phones)</li>
+        </ul>
+
+        <h4>2. BYOD Security Requirements:</h4>
+
+        <p><strong>Mandatory Security Settings:</strong></p>
+
+        <p><strong>A. Screen Lock and Encryption:</strong></p>
+        <ul>
+            <li>Screen lock required: Minimum 6-digit PIN or biometric (fingerprint/face)</li>
+            <li>Auto-lock timeout: Maximum 2 minutes of inactivity</li>
+            <li>Device encryption: Enabled (iOS default, Android must enable in Settings)</li>
+            <li>Failed attempt lockout: 10 attempts maximum before wipe (optional but recommended)</li>
+        </ul>
+
+        <p><strong>B. Operating System Updates:</strong></p>
+        <ul>
+            <li>Automatic OS updates: Enabled</li>
+            <li>Install security patches within 7 days of release</li>
+            <li>Major OS updates: Install within 30 days (after stability confirmed)</li>
+        </ul>
+
+        <p><strong>C. Find My Device / Tracking:</strong></p>
+        <ul>
+            <li>iOS: Find My iPhone enabled</li>
+            <li>Android: Find My Device enabled</li>
+            <li>Purpose: Locate lost device, remote wipe if stolen</li>
+        </ul>
+
+        <p><strong>D. Two-Factor Authentication:</strong></p>
+        <ul>
+            <li>Authenticator app required: Google Authenticator, Microsoft Authenticator, or Authy</li>
+            <li>SMS 2FA acceptable as backup (not primary)</li>
+            <li>Hardware keys (YubiKey) supported but not required</li>
+        </ul>
+
+        <p><strong>E. Work/Personal Separation:</strong></p>
+        <ul>
+            <li>Android: Use Android Enterprise Work Profile (separates work apps in container)</li>
+            <li>iOS: Use separate work Apple ID for work apps (or rely on app-level security)</li>
+            <li>Do not save work passwords in personal password managers</li>
+            <li>Do not upload work files to personal cloud storage</li>
+        </ul>
+
+        <p><strong>Lost or Stolen Device Procedure:</strong></p>
+        <ol>
+            <li>Employee immediately notifies Technical Lead or CEO</li>
+            <li>IT remotely revokes access to Google Workspace, Slack, VPN</li>
+            <li>IT initiates remote wipe if device cannot be recovered</li>
+            <li>Employee uses Find My Device to locate or wipe personal data</li>
+            <li>Employee obtains replacement device</li>
+            <li>IT re-provisions work accounts on new device</li>
+        </ol>
+
+        <h4>3. Work Applications on Mobile Devices:</h4>
+
+        <p><strong>Required Work Apps (All Platforms):</strong></p>
+        <table border="1">
+            <tr>
+                <th>App</th>
+                <th>Purpose</th>
+                <th>Platform</th>
+                <th>Cost</th>
+                <th>Configuration</th>
+            </tr>
+            <tr>
+                <td>Gmail</td>
+                <td>Business email</td>
+                <td>iOS/Android</td>
+                <td>£0</td>
+                <td>Add work Google Workspace account</td>
+            </tr>
+            <tr>
+                <td>Google Calendar</td>
+                <td>Meetings/scheduling</td>
+                <td>iOS/Android</td>
+                <td>£0</td>
+                <td>Sync with work account</td>
+            </tr>
+            <tr>
+                <td>Google Drive</td>
+                <td>File access</td>
+                <td>iOS/Android</td>
+                <td>£0</td>
+                <td>Work account, download for offline access</td>
+            </tr>
+            <tr>
+                <td>Slack</td>
+                <td>Team communication</td>
+                <td>iOS/Android</td>
+                <td>£0</td>
+                <td>Free tier sufficient</td>
+            </tr>
+            <tr>
+                <td>Microsoft Authenticator</td>
+                <td>2FA codes</td>
+                <td>iOS/Android</td>
+                <td>£0</td>
+                <td>Add work accounts</td>
+            </tr>
+            <tr>
+                <td>Bitwarden</td>
+                <td>Password manager</td>
+                <td>iOS/Android</td>
+                <td>£50/yr (team)</td>
+                <td>From Week 8 budget</td>
+            </tr>
+            <tr>
+                <td>VPN Client</td>
+                <td>Secure remote access</td>
+                <td>iOS/Android</td>
+                <td>£0</td>
+                <td>Configure UDM VPN (Week 5)</td>
+            </tr>
+        </table>
+
+        <p><strong>Optional Productivity Apps:</strong></p>
+        <ul>
+            <li>Google Meet (video calls)</li>
+            <li>Google Docs/Sheets (mobile editing)</li>
+            <li>GitHub mobile (repository management)</li>
+            <li>Notion (documentation access)</li>
+        </ul>
+
+        <p><strong>App Installation Process:</strong></p>
+        <ol>
+            <li>Download from official app store (App Store / Google Play)</li>
+            <li>Sign in with work Google Workspace account (user@nextgentech.local)</li>
+            <li>Enable notifications for critical apps (email, Slack)</li>
+            <li>Configure sync settings (WiFi-only for large files to save data)</li>
+            <li>Enable biometric login where supported (fingerprint/face unlock)</li>
+        </ol>
+
+        <h4>4. IDE Selection: Visual Studio Code</h4>
+
+        <p><strong>Justification:</strong></p>
+        <ul>
+            <li>Cost: £0 (free and open source)</li>
+            <li>Languages: Supports JavaScript, TypeScript, Python, Go, Rust, C++, Java, etc.</li>
+            <li>Performance: Lightweight, fast startup (~2 seconds vs 10+ seconds for IntelliJ)</li>
+            <li>Cross-platform: Works identically on Windows and Ubuntu (consistent team experience)</li>
+            <li>Extensions: 30,000+ extensions in marketplace</li>
+            <li>Industry standard: 74% market share among professional developers</li>
+            <li>Git integration: Built-in Git support plus GitLens extension</li>
+            <li>Remote development: SSH, containers, WSL support</li>
+            <li>Live collaboration: Live Share extension for pair programming</li>
+        </ul>
+
+        <p><strong>Installation Procedure:</strong></p>
+
+        <p><strong>Windows:</strong></p>
+        <ol>
+            <li>Download: https://code.visualstudio.com/</li>
+            <li>Run installer: VSCodeUserSetup-x64-1.XX.X.exe</li>
+            <li>Installation options:
+                <ul>
+                    <li>✓ Add "Open with Code" to Windows Explorer context menu</li>
+                    <li>✓ Add to PATH (enables code command in terminal)</li>
+                    <li>✓ Register Code as an editor for supported file types</li>
+                    <li>✓ Create a desktop icon</li>
+                </ul>
+            </li>
+            <li>Install completes in ~5 minutes</li>
+            <li>Launch VS Code</li>
+        </ol>
+
+        <p><strong>Ubuntu:</strong></p>
+        <pre># Method 1: Snap (recommended - always latest version)
+sudo snap install code --classic
+
+# Method 2: APT repository (if snap not preferred)
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
+sudo install -o root -g root -m 644 packages.microsoft.gpg /etc/apt/trusted.gpg.d/
+sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
+sudo apt update
+sudo apt install code</pre>
+
+        <p><strong>First Launch Configuration:</strong></p>
+        <ol>
+            <li>Welcome screen appears</li>
+            <li>Select theme: Dark+ (default dark theme) or preferred</li>
+            <li>Enable Settings Sync:
+                <ul>
+                    <li>Sign in with GitHub account</li>
+                    <li>Sync settings, extensions, keybindings across devices</li>
+                    <li>Useful when switching between workstations</li>
+                </ul>
+            </li>
+            <li>Privacy settings:
+                <ul>
+                    <li>Disable telemetry: Settings → Telemetry Level → Off</li>
+                    <li>Crash reporting: Optional (helps Microsoft improve VS Code)</li>
+                </ul>
+            </li>
+            <li>Configure auto-save:
+                <ul>
+                    <li>Settings → Files: Auto Save → afterDelay</li>
+                    <li>Auto Save Delay: 1000ms (1 second)</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h4>5. Essential VS Code Extensions:</h4>
+
+        <p><strong>Must-Have Extensions (All Developers):</strong></p>
+
+        <p><strong>Code Quality and Formatting:</strong></p>
+        <ol>
+            <li><strong>ESLint</strong> (Microsoft)
+                <ul>
+                    <li>JavaScript/TypeScript linting</li>
+                    <li>Catches errors before runtime</li>
+                    <li>Install: Ctrl+Shift+X → Search "ESLint" → Install</li>
+                </ul>
+            </li>
+            <li><strong>Prettier - Code formatter</strong> (Prettier)
+                <ul>
+                    <li>Automatic code formatting</li>
+                    <li>Consistent style across team</li>
+                    <li>Config: Settings → Default Formatter → Prettier</li>
+                    <li>Format On Save: Enabled</li>
+                </ul>
+            </li>
+            <li><strong>SonarLint</strong> (SonarSource)
+                <ul>
+                    <li>Code quality and security analysis</li>
+                    <li>Detects bugs and vulnerabilities</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p><strong>Git and Version Control:</strong></p>
+        <ol start="4">
+            <li><strong>GitLens</strong> (GitKraken)
+                <ul>
+                    <li>Supercharges built-in Git</li>
+                    <li>Blame annotations, commit history, file history</li>
+                    <li>Free for public and private repos</li>
+                </ul>
+            </li>
+            <li><strong>Git Graph</strong> (mhutchie)
+                <ul>
+                    <li>Visual commit history</li>
+                    <li>Branch visualization</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p><strong>Productivity:</strong></p>
+        <ol start="6">
+            <li><strong>Path Intellisense</strong> (Christian Kohler)
+                <ul>
+                    <li>Autocomplete file paths in imports</li>
+                </ul>
+            </li>
+            <li><strong>Auto Rename Tag</strong> (Jun Han)
+                <ul>
+                    <li>Automatically rename paired HTML/XML tags</li>
+                </ul>
+            </li>
+            <li><strong>Bracket Pair Colorizer 2</strong> (CoenraadS)
+                <ul>
+                    <li>Color-code matching brackets</li>
+                    <li>Easier to read nested code</li>
+                </ul>
+            </li>
+            <li><strong>Live Server</strong> (Ritwick Dey)
+                <ul>
+                    <li>Local development server with live reload</li>
+                    <li>Launch with right-click → "Open with Live Server"</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p><strong>Development Environment:</strong></p>
+        <ol start="10">
+            <li><strong>Docker</strong> (Microsoft)
+                <ul>
+                    <li>Manage containers from VS Code</li>
+                    <li>View images, containers, registries</li>
+                </ul>
+            </li>
+            <li><strong>Remote - SSH</strong> (Microsoft)
+                <ul>
+                    <li>Connect to remote servers via SSH</li>
+                    <li>Edit files on server as if local</li>
+                </ul>
+            </li>
+            <li><strong>Live Share</strong> (Microsoft)
+                <ul>
+                    <li>Real-time collaborative editing</li>
+                    <li>Pair programming, code reviews</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p><strong>Language-Specific Extensions:</strong></p>
+        <ol start="13">
+            <li><strong>Python</strong> (Microsoft)
+                <ul>
+                    <li>IntelliSense, debugging, linting</li>
+                    <li>Jupyter notebook support</li>
+                </ul>
+            </li>
+            <li><strong>JavaScript (ES6) code snippets</strong> (charalampos karypidis)
+                <ul>
+                    <li>Shortcuts for common JS patterns</li>
+                </ul>
+            </li>
+            <li><strong>C/C++</strong> (Microsoft)
+                <ul>
+                    <li>IntelliSense, debugging for C/C++</li>
+                </ul>
+            </li>
+            <li><strong>Go</strong> (Go Team at Google)
+                <ul>
+                    <li>Official Go language support</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p><strong>Database:</strong></p>
+        <ol start="17">
+            <li><strong>SQLTools</strong> (Matheus Teixeira)
+                <ul>
+                    <li>Database management</li>
+                    <li>Supports MySQL, PostgreSQL, SQLite, SQL Server</li>
+                </ul>
+            </li>
+            <li><strong>MongoDB for VS Code</strong> (MongoDB)
+                <ul>
+                    <li>Official MongoDB extension</li>
+                    <li>Query, manage collections</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p><strong>Theme and Icons:</strong></p>
+        <ol start="19">
+            <li><strong>Material Icon Theme</strong> (Philipp Kief)
+                <ul>
+                    <li>Beautiful file icons</li>
+                    <li>Easy to distinguish file types</li>
+                </ul>
+            </li>
+            <li><strong>One Dark Pro</strong> (binaryify)
+                <ul>
+                    <li>Popular color theme</li>
+                    <li>Based on Atom's One Dark</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p><strong>Total extensions cost:</strong> £0 (all free)</p>
+
+        <p><strong>Extension Installation:</strong></p>
+        <ol>
+            <li>Open Extensions view: Ctrl+Shift+X (Windows/Linux)</li>
+            <li>Search extension name</li>
+            <li>Click Install</li>
+            <li>Some extensions require reload</li>
+        </ol>
+
+        <p><strong>Recommended Extensions Configuration:</strong></p>
+        <p>Create .vscode/extensions.json in project root:</p>
+        <pre>{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "eamodio.gitlens",
+    "ms-python.python",
+    "ms-azuretools.vscode-docker"
+  ]
+}</pre>
+        <p>Team members opening project see recommended extensions</p>
+
+        <h4>6. Development Tools Ecosystem:</h4>
+
+        <p><strong>Version Control (Git):</strong></p>
+
+        <p><strong>Installation:</strong></p>
+        <ul>
+            <li>Windows: Included with WSL2, or download Git for Windows (https://git-scm.com/)</li>
+            <li>Ubuntu: Pre-installed, or sudo apt install git</li>
+        </ul>
+
+        <p><strong>Configuration:</strong></p>
+        <pre>git config --global user.name "Developer Full Name"
+git config --global user.email "developer@nextgentech.local"
+git config --global init.defaultBranch main
+git config --global core.editor "code --wait"  # Use VS Code as Git editor</pre>
+
+        <p><strong>Git GUI Client:</strong> Not needed (VS Code built-in Git + GitLens sufficient)</p>
+        <p>Alternative if preferred: GitHub Desktop (free) or Sourcetree (free)</p>
+
+        <p><strong>Database Tools:</strong></p>
+
+        <p><strong>Option 1: VS Code Extensions (Recommended):</strong></p>
+        <ul>
+            <li>SQLTools extension (installed above)</li>
+            <li>MongoDB for VS Code extension (installed above)</li>
+            <li>Advantages: Integrated into IDE, no separate application</li>
+        </ul>
+
+        <p><strong>Option 2: Standalone Tools (if needed):</strong></p>
+        <ul>
+            <li>DBeaver Community (free): Universal database tool
+                <ul>
+                    <li>Download: https://dbeaver.io/</li>
+                    <li>Supports MySQL, PostgreSQL, SQLite, SQL Server, Oracle, etc.</li>
+                </ul>
+            </li>
+            <li>pgAdmin 4 (free): PostgreSQL-specific</li>
+        </ul>
+        <p><strong>Cost:</strong> £0</p>
+
+        <p><strong>API Testing and Development:</strong></p>
+
+        <p><strong>Postman (Free tier):</strong></p>
+        <ul>
+            <li>Download: https://www.postman.com/downloads/</li>
+            <li>Free tier includes:
+                <ul>
+                    <li>Unlimited requests</li>
+                    <li>Collections and environments</li>
+                    <li>Mock servers</li>
+                    <li>Basic collaboration (3 team members)</li>
+                </ul>
+            </li>
+            <li>Sufficient for small team needs</li>
+            <li>Upgrade to paid ($12/user/month) only if advanced features needed</li>
+        </ul>
+        <p>Alternative: Insomnia (free, simpler interface)</p>
+        <p>Alternative: Thunder Client (VS Code extension, lightweight)</p>
+
+        <p><strong>Terminal Emulators:</strong></p>
+
+        <p><strong>Windows:</strong></p>
+        <ul>
+            <li>Windows Terminal (free from Microsoft Store)</li>
+            <li>Features: Tabs, split panes, Unicode support, GPU acceleration</li>
+            <li>Integrated with WSL2, PowerShell, Command Prompt</li>
+        </ul>
+
+        <p><strong>Ubuntu:</strong></p>
+        <ul>
+            <li>Gnome Terminal (default, pre-installed)</li>
+            <li>Sufficient for most use cases</li>
+            <li>Alternative: Terminator (split panes, advanced) - sudo apt install terminator</li>
+        </ul>
+
+        <p><strong>Package Managers and Runtimes:</strong></p>
+
+        <p><strong>Node.js and npm:</strong></p>
+        <ul>
+            <li>Windows: Download from https://nodejs.org/ (LTS version)</li>
+            <li>Ubuntu:
+                <pre>curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo apt install nodejs</pre>
+            </li>
+            <li>Verify: node --version and npm --version</li>
+        </ul>
+
+        <p><strong>Python:</strong></p>
+        <ul>
+            <li>Windows 11: Python 3.11+ available in Microsoft Store</li>
+            <li>Ubuntu: Pre-installed (Python 3.10+)</li>
+            <li>Package manager: pip (included with Python)</li>
+        </ul>
+
+        <p><strong>Docker:</strong></p>
+        <ul>
+            <li>Windows: Docker Desktop (free for small companies &lt;250 employees, &lt;$10M revenue)</li>
+            <li>Ubuntu: Installed in Week 10 configuration</li>
+        </ul>
+
+        <p><strong>Code Formatting and Linting:</strong></p>
+        <ul>
+            <li>Prettier (VS Code extension) - installed above</li>
+            <li>ESLint (VS Code extension) - installed above</li>
+            <li>Configuration files in project root (.prettierrc, .eslintrc.json)</li>
+        </ul>
+
+        <p><strong>Total Investment:</strong> <strong>£0</strong> (All free/open-source tools)</p>
+
+        <hr>
+
+        <h2 id="budget">💰 Budget</h2>
+        <table border="1">
+            <tr>
+                <th>Item</th>
+                <th>Description</th>
+                <th>Quantity</th>
+                <th>Unit Cost</th>
+                <th>Total</th>
+                <th>Justification</th>
+            </tr>
+            <tr>
+                <td>Mobile Devices</td>
+                <td>BYOD (employee-owned)</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>£0</td>
+                <td>Zero infrastructure cost</td>
+            </tr>
+            <tr>
+                <td>VS Code</td>
+                <td>IDE (free/open-source)</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>£0</td>
+                <td>Professional-grade free tool</td>
+            </tr>
+            <tr>
+                <td>VS Code Extensions</td>
+                <td>All extensions free</td>
+                <td>N/A</td>
+                <td>£0</td>
+                <td>£0</td>
+                <td>Community-developed</td>
+            </tr>
+            <tr>
+                <td>Git</td>
+                <td>Version control</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>£0</td>
+                <td>Free/open-source</td>
+            </tr>
+            <tr>
+                <td>Database Tools</td>
+                <td>DBeaver, SQLTools</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>£0</td>
+                <td>Free alternatives</td>
+            </tr>
+            <tr>
+                <td>API Testing</td>
+                <td>Postman Free</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>£0</td>
+                <td>Free tier sufficient</td>
+            </tr>
+            <tr>
+                <td>Terminal</td>
+                <td>Windows Terminal, Gnome</td>
+                <td>5</td>
+                <td>£0</td>
+                <td>£0</td>
+                <td>Built-in/free</td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>TOTAL</strong></td>
+                <td><strong>£0</strong></td>
+                <td>Zero infrastructure investment</td>
+            </tr>
+        </table>
+
+        <h4>Operational Expenses (Monthly - not infrastructure budget):</h4>
+        <table border="1">
+            <tr>
+                <th>Item</th>
+                <th>Description</th>
+                <th>Monthly</th>
+                <th>Annual</th>
+            </tr>
+            <tr>
+                <td>Phone Allowance</td>
+                <td>£20/employee × 5</td>
+                <td>£100</td>
+                <td>£1,200</td>
+            </tr>
+            <tr>
+                <td>Password Manager</td>
+                <td>Bitwarden (from Week 8)</td>
+                <td>£4</td>
+                <td>£50</td>
+            </tr>
+            <tr>
+                <td colspan="2"><strong>TOTAL</strong></td>
+                <td><strong>£104</strong></td>
+                <td><strong>£1,250</strong></td>
+            </tr>
+        </table>
+        <p><strong>Note:</strong> Operational expenses are recurring costs, not capital infrastructure investment.</p>
+
+        <hr>
+
+        <h2 id="evidence">📸 Evidence</h2>
+
+        <p><strong>[To be added with verified links and current pricing - February 2026]</strong></p>
+
+        <p><strong>Mobile and Development Environment Documentation to Include:</strong></p>
+        <ul>
+            <li>BYOD policy document</li>
+            <li>Mobile security settings screenshots (iOS and Android)</li>
+            <li>VS Code installation screenshots</li>
+            <li>Extension installation guide</li>
+            <li>Git configuration verification</li>
+            <li>Database tool connection screenshots</li>
+        </ul>
+
+        <hr>
+
+        <h2 id="written-commentary">✍️ Written Commentary</h2>
+
+        <h3>Week 11: Mobile Devices and IDEs</h3>
+
+        <h4>Objective</h4>
+        <p>The objective was to establish mobile device management policies, configure productivity applications for business use, select and deploy integrated development environments (IDEs), and set up essential development tools that support NextGen TechWorks' software development workflows while minimizing costs through BYOD approach and free/open-source tooling.</p>
+
+        <h4>Methodology</h4>
+        <p>Mobile device and development environment planning focused on analyzing BYOD versus company-provided device tradeoffs, establishing security policies for personal devices accessing business data, selecting appropriate IDE for modern web development, and assembling free/open-source development toolchain. Research included mobile device management best practices (NIST Mobile Device Security, 2025), BYOD policy frameworks, IDE comparison studies, and development tool ecosystem analysis for JavaScript/Python workflows.</p>
+
+        <h4>Analysis and Mobile Device Management Strategy</h4>
+
+        <p><strong>BYOD Cost-Benefit Analysis</strong></p>
+        <p>The mobile device strategy decision—company-provided versus BYOD (Bring Your Own Device)—represents fundamental cost and control tradeoff. Company-provided devices offer maximum control: centralized Mobile Device Management (MDM), uniform security policies, standardized hardware, and clear separation between personal and business use. However, this control comes at substantial cost: £400-500 per device (£2,000 for five employees), monthly SIM plans (£25-30 per line, £1,500-1,800 annually), device management overhead, and repair/replacement logistics.</p>
+
+        <p>BYOD eliminates upfront hardware costs and reduces monthly expenses to phone allowances (£20 per employee, £1,200 annually versus £1,800 for company SIM plans). The £2,000 capital savings plus £600 annual savings compound over 3-year device lifecycle to approximately £3,800 total savings. For five-person startup, this represents significant capital preservation—£2,000 could alternatively fund additional development tools, cloud infrastructure, or marketing initiatives with higher ROI than marginal mobile device control improvements.</p>
+
+        <p>The BYOD approach does sacrifice control. Employees use diverse devices (iPhone vs Android, various OS versions, different security configurations). IT cannot remotely configure all settings or enforce all policies. However, modern smartphones provide adequate built-in security (device encryption, biometric authentication, remote wipe) that mitigates most risks when combined with clear policies and user training. The residual risk (employee uses jailbroken device, installs malicious apps, loses phone without reporting) is acceptable given cost savings and that business data primarily resides in cloud services (Google Workspace) with access revocable regardless of device state.</p>
+
+        <p><strong>BYOD Security Framework</strong></p>
+        <p>The BYOD security framework balances protection with practicality. Mandatory requirements (screen lock, encryption, OS updates, Find My Device) address high-probability threats (lost device, unauthorized access) through features all modern smartphones support. Optional but recommended features (remote wipe after 10 failed attempts, work profile separation) provide additional protection without creating barriers to adoption.</p>
+
+        <p>The screen lock requirement (minimum 6-digit PIN or biometric) protects against opportunistic access—phone left on desk, stolen from bag, lost in taxi. Six digits provide 1 million combinations, adequate against casual attackers but vulnerable to determined adversaries. Biometric authentication (fingerprint, face recognition) provides stronger security (extremely difficult to spoof) with better user experience (unlock in &lt;1 second versus typing 6-10 digits). The policy allows either method, recognizing that older devices may lack biometric capability.</p>
+
+        <p>Device encryption renders data unreadable without authentication credentials. iOS enables encryption by default when screen lock is set—no user action required. Android requires explicit enablement in Security settings. The policy mandates encryption for both platforms. If device is stolen and attacker extracts storage chip, encrypted data is cryptographically protected. Without encryption, attacker with physical access can read all data.</p>
+
+        <p>The two-minute auto-lock timeout balances security against usability. Shorter timeout (30 seconds) provides better security (less time for unauthorized access if phone left unattended) but frustrates users (constant unlocking during active use). Longer timeout (10 minutes) improves convenience but increases exposure window. Two minutes represents reasonable compromise—brief enough to protect against typical unauthorized access scenarios, long enough to avoid constant re-authentication during active work sessions.</p>
+
+        <p><strong>Work/Personal Separation Strategies</strong></p>
+        <p>Android Enterprise Work Profile provides robust separation between personal and business apps and data. Work apps install in containerized profile, appearing with briefcase badge in launcher. Work profile has separate encryption key, separate app store, and independent data storage. IT administrator can enforce policies on work profile (required screen lock, disabled screenshot) without affecting personal profile. If employee leaves company, IT wipes only work profile, preserving personal photos, contacts, and apps.</p>
+
+        <p>iOS lacks native work profile equivalent. Apps themselves must implement data separation. Google Workspace apps (Gmail, Drive, Calendar) handle this through account-based isolation—work account data doesn't mix with personal account data. However, this relies on app vendor implementation rather than OS-enforced separation. The alternative—requiring separate work Apple ID—creates friction (switching between accounts, separate app purchases) that reduces usability. The documented approach accepts iOS's weaker separation, relying on app-level controls and user training.</p>
+
+        <p>The prohibition on saving work passwords in personal password managers protects credentials. If employee's personal password manager is compromised (weak master password, malware, vendor breach), business credentials could leak. The company password manager (Bitwarden from Week 8) provides separate vault with business-appropriate security. This separation also simplifies offboarding—when employee leaves, IT removes their access to company password vault; work credentials aren't scattered across personal tools.</p>
+
+        <p><strong>Mobile Application Ecosystem</strong></p>
+        <p>The required work apps (Gmail, Calendar, Drive, Slack, Authenticator, Password Manager, VPN) provide core business functionality: email, scheduling, file access, team communication, authentication, and secure remote access. These apps are free (included with Google Workspace subscription or inherently free like Slack's basic tier), reducing operational costs. The apps are available on both iOS and Android, supporting platform diversity in BYOD environment.</p>
+
+        <p>The VPN client configuration (using UniFi Dream Machine's built-in VPN server from Week 5) enables secure remote access when employees work from home, coffee shops, or travel. Without VPN, traffic from public WiFi networks (airport, hotel, coffee shop) transmits unencrypted or with weak encryption. Attackers on same network can intercept traffic, capturing passwords, session cookies, or sensitive data. VPN creates encrypted tunnel from device to office network, protecting traffic from local interception. This capability supports flexible work arrangements without compromising security.</p>
+
+        <p>The phone allowance (£20 per employee monthly) compensates employees for business use of personal device and data plan. While specific business data usage (email sync, Slack messages) is minimal (&lt;100 MB monthly), calls to clients, video meetings on mobile data, and general work-related usage justify compensation. The £20 amount is modest—less than typical mobile plan cost—but acknowledges business use of personal resource. This is operational expense (ongoing monthly cost) rather than infrastructure capital expense, appropriately budgeted separately.</p>
+
+        <p><strong>IDE Selection and Development Environment</strong></p>
+
+        <p><strong>Visual Studio Code Strategic Choice</strong></p>
+        <p>The IDE selection—Visual Studio Code versus commercial alternatives (JetBrains IDEs, Sublime Text)—prioritizes cost-effectiveness without sacrificing capability. VS Code provides professional-grade development environment at zero cost. The free price point isn't compromise or "good enough for now"—VS Code has 74% market share among professional developers (Stack Overflow Survey 2024), indicating it's competitive with paid alternatives on features and performance.</p>
+
+        <p>VS Code's extension architecture enables customization for diverse workflows. Base editor provides text editing, file management, and integrated terminal. Extensions add language support (Python IntelliSense, Go debugging), tooling integration (Docker management, Git visualization), and productivity enhancements (code snippets, auto-formatting). This modularity allows developers to configure exactly the features they need without bloat from unused capabilities. In contrast, traditional IDEs (Eclipse, IntelliJ) bundle all features, consuming more resources even when features go unused.</p>
+
+        <p>The cross-platform consistency (identical experience on Windows and Ubuntu from Week 10) reduces training overhead and enables seamless workflow across systems. Developers can work on Windows workstation in office, SSH into Linux server with Remote-SSH extension, and maintain identical editor experience. Keybindings, extensions, and settings sync via GitHub account (Settings Sync feature), ensuring consistent environment regardless of device.</p>
+
+        <p>The commercial alternative—JetBrains WebStorm (£149/year) or PyCharm Professional (£199/year)—offers superior built-in refactoring, more intelligent code completion, and integrated database tools. However, these advantages don't justify £745-995 annual cost for five developers at current company stage. VS Code with appropriate extensions (ESLint, Prettier, GitLens, SQLTools) closes feature gap to acceptable level. As company grows and profitability increases, commercial IDE licenses can be reconsidered. The zero switching cost (both use industry-standard file formats and version control) makes future migration painless if needs change.</p>
+
+        <p><strong>Essential Extension Selection Rationale</strong></p>
+        <p>The essential extensions list (20 extensions totaling £0) transforms base VS Code into full-featured IDE. The selection prioritizes three categories: code quality (ESLint, Prettier, SonarLint), productivity (GitLens, Path Intellisense, Live Server), and language support (Python, C/C++, Go).</p>
+
+        <p>ESLint and Prettier together enforce code quality and consistency. ESLint performs static analysis, identifying bugs (using undefined variable, incorrect API usage) and style violations (inconsistent indentation, missing semicolons) before code runs. This "shift-left" approach catches errors early when they're cheap to fix—during initial development rather than in testing or production. Prettier automatically formats code according to team standards, eliminating formatting debates ("tabs vs spaces," "where do braces go") through opinionated auto-formatting. The combination ensures all code meets consistent quality bar regardless of which developer wrote it.</p>
+
+        <p>GitLens enhances VS Code's built-in Git integration with blame annotations (who wrote each line, when, why), commit history visualization, and file history tracking. This context is invaluable during debugging ("this code stopped working, what changed?") and code review ("why was this written this way?"). The free tier (all features for public and private repositories) makes it accessible to small teams without enterprise budget.</p>
+
+        <p>Live Server extension provides local development server with live reload—save HTML/CSS/JavaScript file, browser automatically refreshes. This instant feedback loop accelerates frontend development compared to manual save-switch-refresh cycle. The feature is standard in modern development workflows but requires separate tool installation or complex configuration without extension. Live Server provides it with single-click activation.</p>
+
+        <p>The language-specific extensions (Python, JavaScript snippets, C/C++, Go) provide IDE-like features for respective languages: IntelliSense (intelligent code completion based on context), debugging (set breakpoints, inspect variables), linting (language-specific error detection), and snippets (code templates for common patterns). These official extensions from Microsoft and Google ensure quality and ongoing maintenance, unlike third-party alternatives that may become abandoned.</p>
+
+        <p><strong>Development Tools Ecosystem Integration</strong></p>
+        <p>The development tools ecosystem—Git, database clients, API testing, terminals—integrates with VS Code to create unified workflow. Developers can edit code, commit changes, query databases, and test APIs without leaving editor. This consolidation reduces context switching (Alt-Tab between multiple applications) that disrupts flow state.</p>
+
+        <p>Git configuration (setting user name, email, default branch, editor) ensures consistent commit attribution and workflow. The user.name and user.email appear in commit history, identifying who made each change. Accurate attribution supports accountability and enables contacting author with questions about specific code. The init.defaultBranch setting (main instead of historical master) aligns with industry trend toward more inclusive terminology. The core.editor setting (VS Code) makes commit messages and interactive rebase operations open in familiar editor rather than command-line vim (which confuses developers unfamiliar with vim).</p>
+
+        <p>The database tool selection—VS Code SQLTools extension versus standalone DBeaver—demonstrates integration versus capability tradeoff. SQLTools provides basic database management (query execution, schema browsing, simple data editing) within VS Code. DBeaver offers advanced features (ER diagrams, query planning, import/export wizards) as separate application. For typical development workflow (write query, test against development database, incorporate into code), SQLTools suffices. Complex database administration tasks (schema migrations, performance tuning) might benefit from DBeaver's advanced features, available as free download when needed.</p>
+
+        <p>Postman free tier provides API development and testing without cost limitations that would affect small team. The free tier includes unlimited requests (paid tiers cap at certain volumes), collections for organizing endpoints, environments for managing different deployment stages (development, staging, production), and basic collaboration (three team members). The five-person team exceeds collaboration limit, but developers can share collections via export/import rather than built-in sharing, working around restriction. If collaboration features become essential (real-time updates, team workspaces), paid tier ($12/user/month) can be justified at that point.</p>
+
+        <p><strong>Performance and Resource Considerations</strong></p>
+        <p>VS Code's lightweight architecture (Electron-based but well-optimized) consumes significantly fewer resources than traditional IDEs. Typical VS Code session uses 200-400 MB RAM versus 1-2 GB for IntelliJ IDEA. On 16 GB RAM systems, this difference is negligible. However, resource efficiency allows running VS Code alongside Docker containers, local databases, and web browsers—typical development workflow—without memory pressure. Startup time (2-3 seconds for VS Code versus 10-15 seconds for IntelliJ) means less waiting when opening projects.</p>
+
+        <p>Ubuntu's lighter OS footprint (from Week 10 analysis) compounds with VS Code's efficiency. Ubuntu workstation with VS Code leaves approximately 12-13 GB RAM free for development tools and applications. Windows workstation with same tools leaves approximately 11-12 GB free (higher OS overhead). This margin supports resource-intensive workflows (compiling large codebases, running multiple microservices locally, browser with many tabs) without swapping to disk.</p>
+
+        <p>The Node.js and Python runtime installations complete the development environment for modern web development. Node.js provides JavaScript runtime for backend services (Express, Next.js) and build tools (webpack, Vite). Python supports machine learning libraries (TensorFlow, PyTorch), data analysis (pandas, NumPy), and automation scripts. Both languages are free, cross-platform, and have extensive package ecosystems (npm for Node.js, pip for Python) enabling rapid application development.</p>
+
+        <p><strong>Mobile Development Considerations</strong></p>
+        <p>The mobile development analysis (iOS requiring Mac, Android requiring only Android Studio) reveals asymmetric platform requirements. iOS development exclusively requires macOS and Xcode—Apple prohibits iOS app development on non-Apple hardware through technical and legal restrictions. This closed ecosystem means iOS development is inaccessible without Mac purchase (minimum £999 for Mac mini, £1,299 for MacBook Air). For company not currently planning mobile app development, this represents unnecessary capital expense.</p>
+
+        <p>Android development runs on any platform (Windows, Linux, macOS) using free Android Studio. Combined with Android devices already available via BYOD, Android development could begin with zero additional investment beyond developer time. This asymmetry suggests that if mobile app development becomes priority, Android-first approach maximizes capital efficiency. Cross-platform frameworks (Flutter, React Native) could then target iOS without requiring Mac for development (though Mac still needed for App Store submission and testing).</p>
+
+        <p><strong>Real-World Application</strong></p>
+        <p>The mobile and development environment configuration directly supports daily development work. Developers access email, calendar, and team communication from any location (office, home, travel) via BYOD devices. The development environment (VS Code, Git, databases, API tools) provides complete toolchain for building modern web applications. The zero-cost approach maximizes resources available for product development, cloud infrastructure, and customer acquisition rather than tool licensing.</p>
+
+        <p>The BYOD approach also supports work flexibility. Developers can check critical emails or respond to urgent Slack messages outside office hours without carrying separate work phone. This occasional after-hours accessibility (responding to production incident, answering client question) provides business value without requiring full 24/7 on-call arrangement.</p>
+
+        <p><strong>Budget Planning</strong></p>
+        <p>Week 11's £0 infrastructure investment (versus potential £2,000+ for company devices and £750+ for commercial IDEs) demonstrates strategic procurement achieving full functionality without capital expense. The operational expense (£100/month phone allowance, £1,200 annually) is modest relative to employee compensation and provides tangible value (compensating personal device usage for business purposes).</p>
+
+        <p>The cumulative infrastructure budget (£5,361 through Week 10 + £0 Week 11 = £5,361) remains well-controlled. Week 11's zero spend doesn't indicate lack of capability—comprehensive mobile access and professional development environment were delivered through strategic selection of free/open-source tools and BYOD policy rather than commercial solutions and company-provided hardware.</p>
+
+        <h4>Conclusion</h4>
+        <p>Week 11's mobile device and development environment configuration establishes BYOD framework with appropriate security controls, deploys professional-grade IDE and development toolchain at zero cost, and positions team for productive software development through strategic tool selection prioritizing capability and cost-effectiveness. The combination of personal devices for mobile access, Visual Studio Code for development, and free/open-source supporting tools delivers complete development infrastructure without capital investment while maintaining security, productivity, and professional capabilities appropriate for modern software development workflows.</p>
+
+    </main>
+
+    <hr>
+
+    <!-- SCROLL TO TOP -->
+    <p><a href="#top">↑ Back to Top</a></p>
+
+    <hr>
+
+    <!-- WEEK NAVIGATION (BOTTOM) -->
+    <nav>
+        <p>
+            <a href="week_10_operating_systems.html">← Previous: Week 10 (Operating Systems)</a> | 
+            <a href="week_12_cloud_virtualization.html">Next: Week 12 (Cloud & Virtualization) →</a>
+        </p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </nav>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h4>About the Author</h4>
+        <p><strong>Mehmet Kaygusuz</strong></p>
+        <p>Computer Science | Solent University</p>
+
+        <h4>Connect</h4>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehmet1kaygusuz@gmail.com">mehmet1kaygusuz@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet1kaygusuz/" target="_blank">linkedin.com/in/mehmet1kaygusuz</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Mehmet1Kaygusuz" target="_blank">github.com/Mehmet1Kaygusuz</a></li>
+        </ul>
+
+        <h4>Project Information</h4>
+        <p><strong>Module:</strong> QHO308 Foundation Computing</p>
+        <p><strong>Institution:</strong> Solent University</p>
+        <p><strong>Academic Year:</strong> 2025/26</p>
+        <p><strong>Last Updated:</strong> January 2026</p>
+
+        <p><small>&copy; 2026 Mehmet Kaygusuz. All rights reserved.</small></p>
+        <p><small>This project is part of academic coursework. Built with HTML. Hosted on Netlify.</small></p>
+    </footer>
+
+</body>
+</html>
