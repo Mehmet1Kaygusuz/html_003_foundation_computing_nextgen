@@ -4,7 +4,7 @@
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Status](https://img.shields.io/badge/status-complete-success)
 
-**Live Demo:** [View Project](https://your-project-url.netlify.app)
+**Live Demo:** [View Project](https://html-003-foundation-computing-nextgen.netlify.app)
 
 A comprehensive IT infrastructure planning project demonstrating professional technology specification and documentation for a startup software development company using HTML5.
 
